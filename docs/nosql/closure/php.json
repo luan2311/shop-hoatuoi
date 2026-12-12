@@ -1,0 +1,2026 @@
+{
+  "ExampleTest.test_that_true_is_true": {
+    "file": "tests/Unit/ExampleTest.php",
+    "method": "test_that_true_is_true",
+    "assertions": 1,
+    "seconds": 0.001465,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_source_dataset_has_real_expected_counts_and_consistent_embedded_categories": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_source_dataset_has_real_expected_counts_and_consistent_embedded_categories",
+    "assertions": 324,
+    "seconds": 0.059585,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"missing code\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"missing code\"",
+    "assertions": 1,
+    "seconds": 0.01373,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"missing name\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"missing name\"",
+    "assertions": 1,
+    "seconds": 0.013928,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"negative price\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"negative price\"",
+    "assertions": 1,
+    "seconds": 0.012937,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"fractional price\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"fractional price\"",
+    "assertions": 1,
+    "seconds": 0.012655,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"formatted price\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"formatted price\"",
+    "assertions": 1,
+    "seconds": 0.012957,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"too large price\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"too large price\"",
+    "assertions": 1,
+    "seconds": 0.013535,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"negative stock\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"negative stock\"",
+    "assertions": 1,
+    "seconds": 0.013214,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"fractional stock\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"fractional stock\"",
+    "assertions": 1,
+    "seconds": 0.014268,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"invalid status\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"invalid status\"",
+    "assertions": 1,
+    "seconds": 0.013049,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"missing category\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"missing category\"",
+    "assertions": 1,
+    "seconds": 0.012474,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"unknown category\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"unknown category\"",
+    "assertions": 1,
+    "seconds": 0.014368,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"unsafe image\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"unsafe image\"",
+    "assertions": 1,
+    "seconds": 0.01298,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"external image\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"external image\"",
+    "assertions": 1,
+    "seconds": 0.013492,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"invalid slug\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"invalid slug\"",
+    "assertions": 1,
+    "seconds": 0.014251,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"injected identifier\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"injected identifier\"",
+    "assertions": 1,
+    "seconds": 0.015402,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"injected ownership\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"injected ownership\"",
+    "assertions": 1,
+    "seconds": 0.012694,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"missing post content\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"missing post content\"",
+    "assertions": 1,
+    "seconds": 0.013385,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"invalid post date\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"invalid post date\"",
+    "assertions": 1,
+    "seconds": 0.013239,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"category string\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"category string\"",
+    "assertions": 1,
+    "seconds": 0.012929,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"oversized name\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"oversized name\"",
+    "assertions": 1,
+    "seconds": 0.013135,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"invalid utf8 name\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"invalid utf8 name\"",
+    "assertions": 1,
+    "seconds": 0.013515,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"control character name\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"control character name\"",
+    "assertions": 1,
+    "seconds": 0.014899,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"oversized description\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"oversized description\"",
+    "assertions": 1,
+    "seconds": 0.013511,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"description wrong type\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"description wrong type\"",
+    "assertions": 1,
+    "seconds": 0.014435,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"brand wrong type\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"brand wrong type\"",
+    "assertions": 1,
+    "seconds": 0.013355,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"oversized code\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"oversized code\"",
+    "assertions": 1,
+    "seconds": 0.012895,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"oversized slug\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"oversized slug\"",
+    "assertions": 1,
+    "seconds": 0.012487,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"windows reserved image\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"windows reserved image\"",
+    "assertions": 1,
+    "seconds": 0.014335,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_invalid_dataset_is_rejected_before_an_import with data set \"post date wrong type\"": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_invalid_dataset_is_rejected_before_an_import with data set \"post date wrong type\"",
+    "assertions": 1,
+    "seconds": 0.013759,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_duplicate_codes_and_slugs_are_rejected": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_duplicate_codes_and_slugs_are_rejected",
+    "assertions": 2,
+    "seconds": 0.017809,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FlowerDatasetTest.test_manifest_reports_missing_assets_without_claiming_image_completion": {
+    "file": "tests/Unit/FlowerDatasetTest.php",
+    "method": "test_manifest_reports_missing_assets_without_claiming_image_completion",
+    "assertions": 405,
+    "seconds": 0.023777,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlReadCacheTest.test_disabled_cache_returns_original_product_and_does_not_resolve_redis": {
+    "file": "tests/Unit/NoSqlReadCacheTest.php",
+    "method": "test_disabled_cache_returns_original_product_and_does_not_resolve_redis",
+    "assertions": 2,
+    "seconds": 0.018172,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductImageLibraryTest.test_preview_apply_and_fresh_checkout_audit_keep_source_asset_rights_separate_from_runtime": {
+    "file": "tests/Unit/ProductImageLibraryTest.php",
+    "method": "test_preview_apply_and_fresh_checkout_audit_keep_source_asset_rights_separate_from_runtime",
+    "assertions": 14,
+    "seconds": 0.079379,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductImageLibraryTest.test_install_assets_replaces_only_the_registered_project_placeholder": {
+    "file": "tests/Unit/ProductImageLibraryTest.php",
+    "method": "test_install_assets_replaces_only_the_registered_project_placeholder",
+    "assertions": 3,
+    "seconds": 0.096672,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductImageLibraryTest.test_product_photos_must_be_verified_for_every_code_sharing_the_filename": {
+    "file": "tests/Unit/ProductImageLibraryTest.php",
+    "method": "test_product_photos_must_be_verified_for_every_code_sharing_the_filename",
+    "assertions": 1,
+    "seconds": 0.012861,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductImageLibraryTest.test_unregistered_repository_asset_is_never_overwritten": {
+    "file": "tests/Unit/ProductImageLibraryTest.php",
+    "method": "test_unregistered_repository_asset_is_never_overwritten",
+    "assertions": 1,
+    "seconds": 0.056625,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductModelTest.test_image_url_resolves_external_urls": {
+    "file": "tests/Unit/ProductModelTest.php",
+    "method": "test_image_url_resolves_external_urls",
+    "assertions": 2,
+    "seconds": 0.012398,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductModelTest.test_image_url_resolves_products_prefix": {
+    "file": "tests/Unit/ProductModelTest.php",
+    "method": "test_image_url_resolves_products_prefix",
+    "assertions": 1,
+    "seconds": 0.010825,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductModelTest.test_image_url_resolves_a_bundled_legacy_filename": {
+    "file": "tests/Unit/ProductModelTest.php",
+    "method": "test_image_url_resolves_a_bundled_legacy_filename",
+    "assertions": 2,
+    "seconds": 0.011598,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductModelTest.test_image_url_returns_null_when_empty": {
+    "file": "tests/Unit/ProductModelTest.php",
+    "method": "test_image_url_returns_null_when_empty",
+    "assertions": 2,
+    "seconds": 0.010549,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductModelTest.test_category_attribute_returns_embedded_array": {
+    "file": "tests/Unit/ProductModelTest.php",
+    "method": "test_category_attribute_returns_embedded_array",
+    "assertions": 5,
+    "seconds": 0.010181,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductModelTest.test_category_record_relation_is_defined": {
+    "file": "tests/Unit/ProductModelTest.php",
+    "method": "test_category_record_relation_is_defined",
+    "assertions": 1,
+    "seconds": 0.016765,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductModelTest.test_resolve_item_image_url_resolves_image_and_fallback": {
+    "file": "tests/Unit/ProductModelTest.php",
+    "method": "test_resolve_item_image_url_resolves_image_and_fallback",
+    "assertions": 3,
+    "seconds": 0.019463,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherServiceTest.test_existing_codes_use_integer_vnd_and_discount_is_capped": {
+    "file": "tests/Unit/VoucherServiceTest.php",
+    "method": "test_existing_codes_use_integer_vnd_and_discount_is_capped",
+    "assertions": 8,
+    "seconds": 0.010116,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherServiceTest.test_unknown_code_cannot_discount_an_order": {
+    "file": "tests/Unit/VoucherServiceTest.php",
+    "method": "test_unknown_code_cannot_discount_an_order",
+    "assertions": 1,
+    "seconds": 0.011129,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "AcceptanceBoundaryTest.test_last_admin_cannot_lock_demote_or_delete_self": {
+    "file": "tests/Feature/AcceptanceBoundaryTest.php",
+    "method": "test_last_admin_cannot_lock_demote_or_delete_self",
+    "assertions": 8,
+    "seconds": 1.002349,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AcceptanceBoundaryTest.test_two_admins_cannot_concurrently_disable_each_other": {
+    "file": "tests/Feature/AcceptanceBoundaryTest.php",
+    "method": "test_two_admins_cannot_concurrently_disable_each_other",
+    "assertions": 5,
+    "seconds": 2.913142,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AcceptanceBoundaryTest.test_structured_inputs_and_unlisted_filters_are_rejected_before_queries": {
+    "file": "tests/Feature/AcceptanceBoundaryTest.php",
+    "method": "test_structured_inputs_and_unlisted_filters_are_rejected_before_queries",
+    "assertions": 43,
+    "seconds": 0.817379,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AcceptanceBoundaryTest.test_catalog_and_cart_enforce_numeric_and_identifier_boundaries": {
+    "file": "tests/Feature/AcceptanceBoundaryTest.php",
+    "method": "test_catalog_and_cart_enforce_numeric_and_identifier_boundaries",
+    "assertions": 38,
+    "seconds": 0.788937,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AcceptanceBoundaryTest.test_public_post_preserves_safe_formatting_without_raw_markup_or_attributes": {
+    "file": "tests/Feature/AcceptanceBoundaryTest.php",
+    "method": "test_public_post_preserves_safe_formatting_without_raw_markup_or_attributes",
+    "assertions": 6,
+    "seconds": 0.614252,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminDashboardTest.test_admin_can_view_dashboard": {
+    "file": "tests/Feature/AdminDashboardTest.php",
+    "method": "test_admin_can_view_dashboard",
+    "assertions": 3,
+    "seconds": 0.971526,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminDashboardTest.test_admin_dashboard_displays_statistic_counts": {
+    "file": "tests/Feature/AdminDashboardTest.php",
+    "method": "test_admin_dashboard_displays_statistic_counts",
+    "assertions": 8,
+    "seconds": 0.669678,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminDashboardTest.test_admin_can_fetch_revenue_chart_data": {
+    "file": "tests/Feature/AdminDashboardTest.php",
+    "method": "test_admin_can_fetch_revenue_chart_data",
+    "assertions": 67,
+    "seconds": 0.635366,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminDashboardTest.test_revenue_buckets_completed_orders_by_vietnam_day": {
+    "file": "tests/Feature/AdminDashboardTest.php",
+    "method": "test_revenue_buckets_completed_orders_by_vietnam_day",
+    "assertions": 3,
+    "seconds": 0.677559,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminDashboardTest.test_non_admin_cannot_fetch_revenue_chart_data": {
+    "file": "tests/Feature/AdminDashboardTest.php",
+    "method": "test_non_admin_cannot_fetch_revenue_chart_data",
+    "assertions": 2,
+    "seconds": 0.541737,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminOrderManagementTest.test_only_admin_can_manage_orders_and_transition_in_sequence": {
+    "file": "tests/Feature/AdminOrderManagementTest.php",
+    "method": "test_only_admin_can_manage_orders_and_transition_in_sequence",
+    "assertions": 19,
+    "seconds": 0.610772,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminOrderManagementTest.test_cancel_restores_stock_once_and_final_states_are_immutable": {
+    "file": "tests/Feature/AdminOrderManagementTest.php",
+    "method": "test_cancel_restores_stock_once_and_final_states_are_immutable",
+    "assertions": 7,
+    "seconds": 0.586328,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminOrderManagementTest.test_filter_search_pagination_invalid_status_and_missing_order": {
+    "file": "tests/Feature/AdminOrderManagementTest.php",
+    "method": "test_filter_search_pagination_invalid_status_and_missing_order",
+    "assertions": 12,
+    "seconds": 0.649288,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminOrderManagementTest.test_cancellation_rolls_back_if_stock_cannot_be_restored": {
+    "file": "tests/Feature/AdminOrderManagementTest.php",
+    "method": "test_cancellation_rolls_back_if_stock_cannot_be_restored",
+    "assertions": 5,
+    "seconds": 0.619434,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminPaginationTest.test_sizes_pages_and_filter_preservation with data set #0": {
+    "file": "tests/Feature/AdminPaginationTest.php",
+    "method": "test_sizes_pages_and_filter_preservation with data set #0",
+    "assertions": 24,
+    "seconds": 0.456502,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminPaginationTest.test_sizes_pages_and_filter_preservation with data set #1": {
+    "file": "tests/Feature/AdminPaginationTest.php",
+    "method": "test_sizes_pages_and_filter_preservation with data set #1",
+    "assertions": 27,
+    "seconds": 0.204698,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminPaginationTest.test_sizes_pages_and_filter_preservation with data set #2": {
+    "file": "tests/Feature/AdminPaginationTest.php",
+    "method": "test_sizes_pages_and_filter_preservation with data set #2",
+    "assertions": 24,
+    "seconds": 0.118666,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminPaginationTest.test_sizes_pages_and_filter_preservation with data set #3": {
+    "file": "tests/Feature/AdminPaginationTest.php",
+    "method": "test_sizes_pages_and_filter_preservation with data set #3",
+    "assertions": 24,
+    "seconds": 0.090632,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminPaginationTest.test_sizes_pages_and_filter_preservation with data set #4": {
+    "file": "tests/Feature/AdminPaginationTest.php",
+    "method": "test_sizes_pages_and_filter_preservation with data set #4",
+    "assertions": 24,
+    "seconds": 0.102798,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminPaginationTest.test_sizes_pages_and_filter_preservation with data set #5": {
+    "file": "tests/Feature/AdminPaginationTest.php",
+    "method": "test_sizes_pages_and_filter_preservation with data set #5",
+    "assertions": 24,
+    "seconds": 0.097533,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminPaginationTest.test_invalid_sizes_and_page_are_rejected_on_every_list": {
+    "file": "tests/Feature/AdminPaginationTest.php",
+    "method": "test_invalid_sizes_and_page_are_rejected_on_every_list",
+    "assertions": 26,
+    "seconds": 0.06936,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminPaginationTest.test_empty_list_still_has_summary_and_size_selector": {
+    "file": "tests/Feature/AdminPaginationTest.php",
+    "method": "test_empty_list_still_has_summary_and_size_selector",
+    "assertions": 5,
+    "seconds": 0.035791,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminProductBrowseTest.test_product_forms_share_one_confirm_component_and_fail_closed_until_js_initializes": {
+    "file": "tests/Feature/AdminProductBrowseTest.php",
+    "method": "test_product_forms_share_one_confirm_component_and_fail_closed_until_js_initializes",
+    "assertions": 31,
+    "seconds": 0.285965,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminProductBrowseTest.test_stats_are_global_overlapping_and_page_has_ten_records": {
+    "file": "tests/Feature/AdminProductBrowseTest.php",
+    "method": "test_stats_are_global_overlapping_and_page_has_ten_records",
+    "assertions": 13,
+    "seconds": 0.211924,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminProductBrowseTest.test_partial_literal_case_insensitive_name_and_code_search": {
+    "file": "tests/Feature/AdminProductBrowseTest.php",
+    "method": "test_partial_literal_case_insensitive_name_and_code_search",
+    "assertions": 11,
+    "seconds": 0.277202,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminProductBrowseTest.test_category_and_state_filters_can_combine_and_keep_query_in_pagination": {
+    "file": "tests/Feature/AdminProductBrowseTest.php",
+    "method": "test_category_and_state_filters_can_combine_and_keep_query_in_pagination",
+    "assertions": 17,
+    "seconds": 0.376772,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminProductBrowseTest.test_sorts_use_numeric_values_and_allowed_columns_only": {
+    "file": "tests/Feature/AdminProductBrowseTest.php",
+    "method": "test_sorts_use_numeric_values_and_allowed_columns_only",
+    "assertions": 20,
+    "seconds": 0.715426,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminProductBrowseTest.test_empty_state_reset_and_new_assets_are_scoped_to_product_page": {
+    "file": "tests/Feature/AdminProductBrowseTest.php",
+    "method": "test_empty_state_reset_and_new_assets_are_scoped_to_product_page",
+    "assertions": 14,
+    "seconds": 0.198635,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AdminProductBrowseTest.test_existing_delete_reason_is_only_rendered_in_accessible_popover": {
+    "file": "tests/Feature/AdminProductBrowseTest.php",
+    "method": "test_existing_delete_reason_is_only_rendered_in_accessible_popover",
+    "assertions": 10,
+    "seconds": 0.233551,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_login_screen_can_be_rendered": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_login_screen_can_be_rendered",
+    "assertions": 2,
+    "seconds": 0.550774,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_users_can_authenticate_using_the_login_screen": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_users_can_authenticate_using_the_login_screen",
+    "assertions": 4,
+    "seconds": 1.444277,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_users_can_authenticate_using_shopflower_csharp_fields": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_users_can_authenticate_using_shopflower_csharp_fields",
+    "assertions": 4,
+    "seconds": 0.795437,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_user_with_role_user_is_redirected_to_home_after_login": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_user_with_role_user_is_redirected_to_home_after_login",
+    "assertions": 4,
+    "seconds": 0.737117,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_dashboard_url_redirects_role_user_to_home": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_dashboard_url_redirects_role_user_to_home",
+    "assertions": 3,
+    "seconds": 0.714972,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_dashboard_url_redirects_admin_to_admin_dashboard": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_dashboard_url_redirects_admin_to_admin_dashboard",
+    "assertions": 3,
+    "seconds": 0.642736,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_admin_is_redirected_to_admin_dashboard_after_login": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_admin_is_redirected_to_admin_dashboard_after_login",
+    "assertions": 4,
+    "seconds": 0.645456,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_user_demo_is_redirected_to_home_after_login_with_username": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_user_demo_is_redirected_to_home_after_login_with_username",
+    "assertions": 4,
+    "seconds": 0.621906,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_user_demo_is_redirected_to_home_after_login_with_email": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_user_demo_is_redirected_to_home_after_login_with_email",
+    "assertions": 4,
+    "seconds": 0.618347,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_user_demo_is_redirected_to_home_using_shopflower_csharp_fields": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_user_demo_is_redirected_to_home_using_shopflower_csharp_fields",
+    "assertions": 4,
+    "seconds": 0.65093,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_user_demo_is_redirected_to_home_even_with_session_intended_dashboard": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_user_demo_is_redirected_to_home_even_with_session_intended_dashboard",
+    "assertions": 4,
+    "seconds": 0.579446,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_admin_is_redirected_to_admin_dashboard_even_with_session_intended_url": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_admin_is_redirected_to_admin_dashboard_even_with_session_intended_url",
+    "assertions": 4,
+    "seconds": 0.580701,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_users_can_not_authenticate_with_invalid_password": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_users_can_not_authenticate_with_invalid_password",
+    "assertions": 2,
+    "seconds": 0.725268,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_users_can_logout": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_users_can_logout",
+    "assertions": 4,
+    "seconds": 0.665607,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_deactivated_user_cannot_authenticate": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_deactivated_user_cannot_authenticate",
+    "assertions": 4,
+    "seconds": 1.000189,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_deactivated_user_cannot_authenticate_by_username": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_deactivated_user_cannot_authenticate_by_username",
+    "assertions": 4,
+    "seconds": 1.221295,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "AuthenticationTest.test_already_authenticated_deactivated_user_is_logged_out_by_middleware": {
+    "file": "tests/Feature/Auth/AuthenticationTest.php",
+    "method": "test_already_authenticated_deactivated_user_is_logged_out_by_middleware",
+    "assertions": 6,
+    "seconds": 0.653197,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "EmailVerificationTest.test_email_verification_screen_can_be_rendered": {
+    "file": "tests/Feature/Auth/EmailVerificationTest.php",
+    "method": "test_email_verification_screen_can_be_rendered",
+    "assertions": 2,
+    "seconds": 0.780435,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "EmailVerificationTest.test_email_can_be_verified": {
+    "file": "tests/Feature/Auth/EmailVerificationTest.php",
+    "method": "test_email_can_be_verified",
+    "assertions": 5,
+    "seconds": 1.180772,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "EmailVerificationTest.test_email_is_not_verified_with_invalid_hash": {
+    "file": "tests/Feature/Auth/EmailVerificationTest.php",
+    "method": "test_email_is_not_verified_with_invalid_hash",
+    "assertions": 2,
+    "seconds": 1.52909,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PasswordConfirmationTest.test_confirm_password_screen_can_be_rendered": {
+    "file": "tests/Feature/Auth/PasswordConfirmationTest.php",
+    "method": "test_confirm_password_screen_can_be_rendered",
+    "assertions": 2,
+    "seconds": 0.699421,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PasswordConfirmationTest.test_password_can_be_confirmed": {
+    "file": "tests/Feature/Auth/PasswordConfirmationTest.php",
+    "method": "test_password_can_be_confirmed",
+    "assertions": 3,
+    "seconds": 0.707411,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PasswordConfirmationTest.test_password_is_not_confirmed_with_invalid_password": {
+    "file": "tests/Feature/Auth/PasswordConfirmationTest.php",
+    "method": "test_password_is_not_confirmed_with_invalid_password",
+    "assertions": 2,
+    "seconds": 0.930175,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PasswordResetTest.test_reset_password_link_screen_can_be_rendered": {
+    "file": "tests/Feature/Auth/PasswordResetTest.php",
+    "method": "test_reset_password_link_screen_can_be_rendered",
+    "assertions": 2,
+    "seconds": 0.567507,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "PasswordResetTest.test_reset_password_link_can_be_requested": {
+    "file": "tests/Feature/Auth/PasswordResetTest.php",
+    "method": "test_reset_password_link_can_be_requested",
+    "assertions": 2,
+    "seconds": 0.763851,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "PasswordResetTest.test_reset_password_screen_can_be_rendered": {
+    "file": "tests/Feature/Auth/PasswordResetTest.php",
+    "method": "test_reset_password_screen_can_be_rendered",
+    "assertions": 3,
+    "seconds": 1.13187,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "PasswordResetTest.test_password_can_be_reset_with_valid_token": {
+    "file": "tests/Feature/Auth/PasswordResetTest.php",
+    "method": "test_password_can_be_reset_with_valid_token",
+    "assertions": 5,
+    "seconds": 1.001317,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "PasswordUpdateTest.test_password_can_be_updated": {
+    "file": "tests/Feature/Auth/PasswordUpdateTest.php",
+    "method": "test_password_can_be_updated",
+    "assertions": 5,
+    "seconds": 0.608213,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PasswordUpdateTest.test_correct_password_must_be_provided_to_update_password": {
+    "file": "tests/Feature/Auth/PasswordUpdateTest.php",
+    "method": "test_correct_password_must_be_provided_to_update_password",
+    "assertions": 5,
+    "seconds": 0.563543,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "RegistrationTest.test_registration_screen_can_be_rendered": {
+    "file": "tests/Feature/Auth/RegistrationTest.php",
+    "method": "test_registration_screen_can_be_rendered",
+    "assertions": 2,
+    "seconds": 0.702544,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "RegistrationTest.test_new_users_can_register": {
+    "file": "tests/Feature/Auth/RegistrationTest.php",
+    "method": "test_new_users_can_register",
+    "assertions": 4,
+    "seconds": 0.826479,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "RegistrationTest.test_users_can_register_using_shopflower_csharp_fields": {
+    "file": "tests/Feature/Auth/RegistrationTest.php",
+    "method": "test_users_can_register_using_shopflower_csharp_fields",
+    "assertions": 4,
+    "seconds": 0.72924,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "CartOperationsTest.test_add_accumulate_update_remove_and_clear_persist_in_mongodb": {
+    "file": "tests/Feature/CartOperationsTest.php",
+    "method": "test_add_accumulate_update_remove_and_clear_persist_in_mongodb",
+    "assertions": 22,
+    "seconds": 1.115584,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CartOperationsTest.test_validation_rejects_invalid_quantities_ids_and_stock_overflow": {
+    "file": "tests/Feature/CartOperationsTest.php",
+    "method": "test_validation_rejects_invalid_quantities_ids_and_stock_overflow",
+    "assertions": 26,
+    "seconds": 0.595766,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CartOperationsTest.test_guests_are_blocked_and_carts_are_isolated": {
+    "file": "tests/Feature/CartOperationsTest.php",
+    "method": "test_guests_are_blocked_and_carts_are_isolated",
+    "assertions": 8,
+    "seconds": 0.662624,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CartOperationsTest.test_unavailable_or_deleted_product_is_handled_without_hiding_cart": {
+    "file": "tests/Feature/CartOperationsTest.php",
+    "method": "test_unavailable_or_deleted_product_is_handled_without_hiding_cart",
+    "assertions": 6,
+    "seconds": 0.657833,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CartOperationsTest.test_ajax_update_quantity_calculates_subtotal_for_new_and_custom_products": {
+    "file": "tests/Feature/CartOperationsTest.php",
+    "method": "test_ajax_update_quantity_calculates_subtotal_for_new_and_custom_products",
+    "assertions": 10,
+    "seconds": 0.756841,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryAdminUsageTest.test_mixed_references_counts_stats_and_no_double_count": {
+    "file": "tests/Feature/CategoryAdminUsageTest.php",
+    "method": "test_mixed_references_counts_stats_and_no_double_count",
+    "assertions": 11,
+    "seconds": 0.110483,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryAdminUsageTest.test_used_category_cannot_be_deleted_and_empty_can": {
+    "file": "tests/Feature/CategoryAdminUsageTest.php",
+    "method": "test_used_category_cannot_be_deleted_and_empty_can",
+    "assertions": 8,
+    "seconds": 0.175015,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryAdminUsageTest.test_unknown_reference_and_other_dependency_block_empty_delete": {
+    "file": "tests/Feature/CategoryAdminUsageTest.php",
+    "method": "test_unknown_reference_and_other_dependency_block_empty_delete",
+    "assertions": 5,
+    "seconds": 0.190381,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryAdminUsageTest.test_search_filter_sort_and_validation": {
+    "file": "tests/Feature/CategoryAdminUsageTest.php",
+    "method": "test_search_filter_sort_and_validation",
+    "assertions": 14,
+    "seconds": 0.236349,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_admin_can_view_category_list": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_admin_can_view_category_list",
+    "assertions": 3,
+    "seconds": 0.691106,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_admin_can_view_create_category_page": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_admin_can_view_create_category_page",
+    "assertions": 3,
+    "seconds": 0.748211,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_admin_can_create_category": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_admin_can_create_category",
+    "assertions": 4,
+    "seconds": 0.847224,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_admin_can_create_category_with_auto_generated_slug": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_admin_can_create_category_with_auto_generated_slug",
+    "assertions": 4,
+    "seconds": 0.605998,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_category_validation_requires_name": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_category_validation_requires_name",
+    "assertions": 3,
+    "seconds": 0.716085,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_admin_can_view_edit_category_page": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_admin_can_view_edit_category_page",
+    "assertions": 3,
+    "seconds": 1.459211,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_admin_can_update_category": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_admin_can_update_category",
+    "assertions": 5,
+    "seconds": 1.270446,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_admin_can_delete_empty_category": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_admin_can_delete_empty_category",
+    "assertions": 4,
+    "seconds": 0.982991,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "CategoryCrudTest.test_non_admin_cannot_access_categories": {
+    "file": "tests/Feature/CategoryCrudTest.php",
+    "method": "test_non_admin_cannot_access_categories",
+    "assertions": 2,
+    "seconds": 0.546402,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ContactAndPostTest.test_user_can_submit_contact_form": {
+    "file": "tests/Feature/ContactAndPostTest.php",
+    "method": "test_user_can_submit_contact_form",
+    "assertions": 5,
+    "seconds": 0.54718,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ContactAndPostTest.test_contact_success_message_is_shown_and_codes_increase": {
+    "file": "tests/Feature/ContactAndPostTest.php",
+    "method": "test_contact_success_message_is_shown_and_codes_increase",
+    "assertions": 3,
+    "seconds": 0.77445,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ContactAndPostTest.test_contact_page_shows_form_and_google_map": {
+    "file": "tests/Feature/ContactAndPostTest.php",
+    "method": "test_contact_page_shows_form_and_google_map",
+    "assertions": 4,
+    "seconds": 0.548167,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ContactAndPostTest.test_contact_form_validates_required_fields": {
+    "file": "tests/Feature/ContactAndPostTest.php",
+    "method": "test_contact_form_validates_required_fields",
+    "assertions": 9,
+    "seconds": 0.836028,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ContactAndPostTest.test_contact_form_rejects_invalid_email_and_phone": {
+    "file": "tests/Feature/ContactAndPostTest.php",
+    "method": "test_contact_form_rejects_invalid_email_and_phone",
+    "assertions": 5,
+    "seconds": 0.587014,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ContactAndPostTest.test_guest_can_view_post_list_and_detail": {
+    "file": "tests/Feature/ContactAndPostTest.php",
+    "method": "test_guest_can_view_post_list_and_detail",
+    "assertions": 7,
+    "seconds": 0.556044,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ContactAndPostTest.test_post_list_is_paginated_10_per_page": {
+    "file": "tests/Feature/ContactAndPostTest.php",
+    "method": "test_post_list_is_paginated_10_per_page",
+    "assertions": 7,
+    "seconds": 0.603131,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ContactAndPostTest.test_unknown_post_returns_404": {
+    "file": "tests/Feature/ContactAndPostTest.php",
+    "method": "test_unknown_post_returns_404",
+    "assertions": 2,
+    "seconds": 0.571956,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ExampleTest.test_the_application_returns_a_successful_response": {
+    "file": "tests/Feature/ExampleTest.php",
+    "method": "test_the_application_returns_a_successful_response",
+    "assertions": 1,
+    "seconds": 0.029646,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "HomePageTest.test_homepage_loads_successfully_with_header_and_banners": {
+    "file": "tests/Feature/HomePageTest.php",
+    "method": "test_homepage_loads_successfully_with_header_and_banners",
+    "assertions": 3,
+    "seconds": 0.531771,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "HomePageTest.test_homepage_shows_products_categories_and_news_from_mongodb": {
+    "file": "tests/Feature/HomePageTest.php",
+    "method": "test_homepage_shows_products_categories_and_news_from_mongodb",
+    "assertions": 6,
+    "seconds": 0.715002,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlIntegrationTest.test_real_checkout_and_projection_replay": {
+    "file": "tests/Feature/NoSqlIntegrationTest.php",
+    "method": "test_real_checkout_and_projection_replay",
+    "assertions": 65,
+    "seconds": 4.000447,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlIntegrationTest.test_live_secondary_outages_fall_back_and_retry_committed_events": {
+    "file": "tests/Feature/NoSqlIntegrationTest.php",
+    "method": "test_live_secondary_outages_fall_back_and_retry_committed_events",
+    "assertions": 25,
+    "seconds": 65.676855,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlSrsTest.test_order_and_stream_denials_record_route_without_exposing_order_identity": {
+    "file": "tests/Feature/NoSqlSrsTest.php",
+    "method": "test_order_and_stream_denials_record_route_without_exposing_order_identity",
+    "assertions": 4,
+    "seconds": 0.916064,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlSrsTest.test_selling_projection_invalidates_recommendations_after_the_graph_write": {
+    "file": "tests/Feature/NoSqlSrsTest.php",
+    "method": "test_selling_projection_invalidates_recommendations_after_the_graph_write",
+    "assertions": 5,
+    "seconds": 0.904887,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlSrsTest.test_analytics_ranks_seven_utc_days_of_views_when_cassandra_is_unavailable": {
+    "file": "tests/Feature/NoSqlSrsTest.php",
+    "method": "test_analytics_ranks_seven_utc_days_of_views_when_cassandra_is_unavailable",
+    "assertions": 5,
+    "seconds": 1.117879,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlSrsTest.test_order_graph_combines_quantities_for_repeated_product_codes": {
+    "file": "tests/Feature/NoSqlSrsTest.php",
+    "method": "test_order_graph_combines_quantities_for_repeated_product_codes",
+    "assertions": 4,
+    "seconds": 0.632394,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlSrsTest.test_graph_rebuild_keeps_wishlist_revisions_and_inactive_snapshots": {
+    "file": "tests/Feature/NoSqlSrsTest.php",
+    "method": "test_graph_rebuild_keeps_wishlist_revisions_and_inactive_snapshots",
+    "assertions": 4,
+    "seconds": 0.623906,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlSrsTest.test_outbox_retains_delivered_targets_when_an_event_exhausts_its_retries": {
+    "file": "tests/Feature/NoSqlSrsTest.php",
+    "method": "test_outbox_retains_delivered_targets_when_an_event_exhausts_its_retries",
+    "assertions": 14,
+    "seconds": 0.765715,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "OrderCheckoutTest.test_checkout_uses_database_prices_snapshots_stock_and_embedded_items": {
+    "file": "tests/Feature/OrderCheckoutTest.php",
+    "method": "test_checkout_uses_database_prices_snapshots_stock_and_embedded_items",
+    "assertions": 23,
+    "seconds": 0.844736,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "OrderCheckoutTest.test_partial_stock_changes_are_rolled_back_if_later_item_fails": {
+    "file": "tests/Feature/OrderCheckoutTest.php",
+    "method": "test_partial_stock_changes_are_rolled_back_if_later_item_fails",
+    "assertions": 6,
+    "seconds": 0.634776,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "OrderCheckoutTest.test_database_rejection_rolls_back_order_stock_and_cart": {
+    "file": "tests/Feature/OrderCheckoutTest.php",
+    "method": "test_database_rejection_rolls_back_order_stock_and_cart",
+    "assertions": 6,
+    "seconds": 0.678813,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "OrderCheckoutTest.test_empty_cart_deleted_product_and_invalid_delivery_are_rejected": {
+    "file": "tests/Feature/OrderCheckoutTest.php",
+    "method": "test_empty_cart_deleted_product_and_invalid_delivery_are_rejected",
+    "assertions": 21,
+    "seconds": 0.637524,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "OrderCheckoutTest.test_current_price_is_used_and_invalid_price_cannot_create_an_order": {
+    "file": "tests/Feature/OrderCheckoutTest.php",
+    "method": "test_current_price_is_used_and_invalid_price_cannot_create_an_order",
+    "assertions": 6,
+    "seconds": 0.667064,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "OrderCheckoutTest.test_history_is_owned_paginated_and_supports_legacy_string_user_ids": {
+    "file": "tests/Feature/OrderCheckoutTest.php",
+    "method": "test_history_is_owned_paginated_and_supports_legacy_string_user_ids",
+    "assertions": 10,
+    "seconds": 0.685766,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "OrderCheckoutTest.test_csrf_is_enforced_for_cart_and_checkout": {
+    "file": "tests/Feature/OrderCheckoutTest.php",
+    "method": "test_csrf_is_enforced_for_cart_and_checkout",
+    "assertions": 3,
+    "seconds": 0.544966,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_concurrent_delete_with_cart_wishlist_and_checkout_is_safe": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_concurrent_delete_with_cart_wishlist_and_checkout_is_safe",
+    "assertions": 23,
+    "seconds": 4.064913,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_catalog_filter_sort_pagination_and_ajax_keep_working": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_catalog_filter_sort_pagination_and_ajax_keep_working",
+    "assertions": 12,
+    "seconds": 0.794789,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_admin_upload_replace_validation_and_safe_delete_still_work": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_admin_upload_replace_validation_and_safe_delete_still_work",
+    "assertions": 12,
+    "seconds": 0.848614,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_lifecycle_mutations_require_csrf": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_lifecycle_mutations_require_csrf",
+    "assertions": 7,
+    "seconds": 0.638414,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_stop_and_resume_preserve_identity_stock_price_image_and_history": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_stop_and_resume_preserve_identity_stock_price_image_and_history",
+    "assertions": 10,
+    "seconds": 0.596125,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_order_states_and_legacy_references_block_direct_delete": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_order_states_and_legacy_references_block_direct_delete",
+    "assertions": 103,
+    "seconds": 0.931517,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_unknown_order_shape_and_reference_lookup_failure_are_closed": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_unknown_order_shape_and_reference_lookup_failure_are_closed",
+    "assertions": 9,
+    "seconds": 0.493322,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_legacy_order_details_cart_and_wishlist_are_not_cascaded": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_legacy_order_details_cart_and_wishlist_are_not_cascaded",
+    "assertions": 11,
+    "seconds": 0.583024,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_unreferenced_product_deletes_owned_image_but_not_shared_or_legacy": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_unreferenced_product_deletes_owned_image_but_not_shared_or_legacy",
+    "assertions": 12,
+    "seconds": 0.618685,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_guest_and_user_cannot_mutate_lifecycle": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_guest_and_user_cannot_mutate_lifecycle",
+    "assertions": 10,
+    "seconds": 0.706665,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_stopped_product_cannot_be_added_or_checked_out_and_is_hidden_from_search": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_stopped_product_cannot_be_added_or_checked_out_and_is_hidden_from_search",
+    "assertions": 12,
+    "seconds": 1.108407,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_resume_zero_stock_is_active_but_sold_out": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_resume_zero_stock_is_active_but_sold_out",
+    "assertions": 8,
+    "seconds": 0.79143,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductLifecycleTest.test_admin_edit_preserves_sale_state_and_immutable_code": {
+    "file": "tests/Feature/ProductLifecycleTest.php",
+    "method": "test_admin_edit_preserves_sale_state_and_immutable_code",
+    "assertions": 10,
+    "seconds": 0.865497,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "AdminProductTest.test_admin_crud_persists_bson_and_replaces_and_deletes_images": {
+    "file": "tests/Feature/Products/AdminProductTest.php",
+    "method": "test_admin_crud_persists_bson_and_replaces_and_deletes_images",
+    "assertions": 30,
+    "seconds": 0.362914,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "AdminProductTest.test_browser_numeric_strings_are_stored_as_bson_numbers": {
+    "file": "tests/Feature/Products/AdminProductTest.php",
+    "method": "test_browser_numeric_strings_are_stored_as_bson_numbers",
+    "assertions": 6,
+    "seconds": 0.265608,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "AdminProductTest.test_guest_and_customer_cannot_access_admin_actions": {
+    "file": "tests/Feature/Products/AdminProductTest.php",
+    "method": "test_guest_and_customer_cannot_access_admin_actions",
+    "assertions": 20,
+    "seconds": 0.221096,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "AdminProductTest.test_validation_rejects_missing_invalid_and_duplicate_data_without_writing_files": {
+    "file": "tests/Feature/Products/AdminProductTest.php",
+    "method": "test_validation_rejects_missing_invalid_and_duplicate_data_without_writing_files",
+    "assertions": 30,
+    "seconds": 0.232349,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "AdminProductTest.test_unknown_product_ids_return_404": {
+    "file": "tests/Feature/Products/AdminProductTest.php",
+    "method": "test_unknown_product_ids_return_404",
+    "assertions": 5,
+    "seconds": 0.226318,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "AdminProductTest.test_html_is_escaped_in_admin_form_and_seed_image_is_never_deleted": {
+    "file": "tests/Feature/Products/AdminProductTest.php",
+    "method": "test_html_is_escaped_in_admin_form_and_seed_image_is_never_deleted",
+    "assertions": 6,
+    "seconds": 0.244858,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FrontendProductTest.test_guest_catalog_paginates_twelve_and_preserves_filters_and_sort": {
+    "file": "tests/Feature/Products/FrontendProductTest.php",
+    "method": "test_guest_catalog_paginates_twelve_and_preserves_filters_and_sort",
+    "assertions": 11,
+    "seconds": 0.271448,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FrontendProductTest.test_detail_reads_legacy_snapshot_and_limits_related_to_four": {
+    "file": "tests/Feature/Products/FrontendProductTest.php",
+    "method": "test_detail_reads_legacy_snapshot_and_limits_related_to_four",
+    "assertions": 10,
+    "seconds": 0.246858,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "FrontendProductTest.test_invalid_browse_inputs_are_rejected": {
+    "file": "tests/Feature/Products/FrontendProductTest.php",
+    "method": "test_invalid_browse_inputs_are_rejected",
+    "assertions": 6,
+    "seconds": 0.212974,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PreMergeReviewTest.test_group_seeder_preserves_existing_renamed_catalog": {
+    "file": "tests/Feature/Products/PreMergeReviewTest.php",
+    "method": "test_group_seeder_preserves_existing_renamed_catalog",
+    "assertions": 6,
+    "seconds": 0.379468,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PreMergeReviewTest.test_migration_rejects_duplicates_without_rewriting_documents": {
+    "file": "tests/Feature/Products/PreMergeReviewTest.php",
+    "method": "test_migration_rejects_duplicates_without_rewriting_documents",
+    "assertions": 3,
+    "seconds": 0.373751,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PreMergeReviewTest.test_concurrent_image_change_blocks_stale_delete": {
+    "file": "tests/Feature/Products/PreMergeReviewTest.php",
+    "method": "test_concurrent_image_change_blocks_stale_delete",
+    "assertions": 4,
+    "seconds": 0.24677,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PreMergeReviewTest.test_invalid_array_input_can_be_rendered_again_without_a_500": {
+    "file": "tests/Feature/Products/PreMergeReviewTest.php",
+    "method": "test_invalid_array_input_can_be_rendered_again_without_a_500",
+    "assertions": 8,
+    "seconds": 0.220908,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PreMergeReviewTest.test_reassigning_category_changes_both_reference_and_snapshot": {
+    "file": "tests/Feature/Products/PreMergeReviewTest.php",
+    "method": "test_reassigning_category_changes_both_reference_and_snapshot",
+    "assertions": 6,
+    "seconds": 0.250603,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PreMergeReviewTest.test_filter_by_current_category_slug_finds_old_snapshots_after_category_rename": {
+    "file": "tests/Feature/Products/PreMergeReviewTest.php",
+    "method": "test_filter_by_current_category_slug_finds_old_snapshots_after_category_rename",
+    "assertions": 3,
+    "seconds": 0.239116,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PreMergeReviewTest.test_migration_preserves_existing_documents_validator_and_equivalent_named_index": {
+    "file": "tests/Feature/Products/PreMergeReviewTest.php",
+    "method": "test_migration_preserves_existing_documents_validator_and_equivalent_named_index",
+    "assertions": 3,
+    "seconds": 0.338091,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "PreMergeReviewTest.test_concurrent_image_replacement_is_not_overwritten_or_left_orphaned": {
+    "file": "tests/Feature/Products/PreMergeReviewTest.php",
+    "method": "test_concurrent_image_replacement_is_not_overwritten_or_left_orphaned",
+    "assertions": 4,
+    "seconds": 0.247829,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductAuthIntegrationTest.test_mongodb_auth_and_group_seeder_integrate_with_mongodb_catalog": {
+    "file": "tests/Feature/Products/ProductAuthIntegrationTest.php",
+    "method": "test_mongodb_auth_and_group_seeder_integrate_with_mongodb_catalog",
+    "assertions": 20,
+    "seconds": 0.418406,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductFailureTest.test_failed_database_write_preserves_old_image_and_cleans_new_upload": {
+    "file": "tests/Feature/Products/ProductFailureTest.php",
+    "method": "test_failed_database_write_preserves_old_image_and_cleans_new_upload",
+    "assertions": 5,
+    "seconds": 0.246437,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductFailureTest.test_duplicate_race_is_reported_as_validation_and_upload_is_cleaned": {
+    "file": "tests/Feature/Products/ProductFailureTest.php",
+    "method": "test_duplicate_race_is_reported_as_validation_and_upload_is_cleaned",
+    "assertions": 6,
+    "seconds": 0.238675,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductFailureTest.test_unavailable_mongodb_returns_generic_503_including_route_binding": {
+    "file": "tests/Feature/Products/ProductFailureTest.php",
+    "method": "test_unavailable_mongodb_returns_generic_503_including_route_binding",
+    "assertions": 5,
+    "seconds": 0.218941,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductFailureTest.test_csrf_token_is_required_for_admin_mutations": {
+    "file": "tests/Feature/Products/ProductFailureTest.php",
+    "method": "test_csrf_token_is_required_for_admin_mutations",
+    "assertions": 6,
+    "seconds": 0.242735,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductSchemaTest.test_migration_and_seeder_are_repeatable_without_overwriting_existing_products": {
+    "file": "tests/Feature/Products/ProductSchemaTest.php",
+    "method": "test_migration_and_seeder_are_repeatable_without_overwriting_existing_products",
+    "assertions": 8,
+    "seconds": 0.303366,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductSchemaTest.test_database_unique_index_rejects_duplicate_even_without_http_validation": {
+    "file": "tests/Feature/Products/ProductSchemaTest.php",
+    "method": "test_database_unique_index_rejects_duplicate_even_without_http_validation",
+    "assertions": 2,
+    "seconds": 0.221863,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProductSearchAjaxTest.test_search_matches_name_description_category_with_six_result_limit": {
+    "file": "tests/Feature/Products/ProductSearchAjaxTest.php",
+    "method": "test_search_matches_name_description_category_with_six_result_limit",
+    "assertions": 36,
+    "seconds": 0.263491,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ProductSearchAjaxTest.test_search_treats_regex_and_wildcards_as_literal_and_validates_input": {
+    "file": "tests/Feature/Products/ProductSearchAjaxTest.php",
+    "method": "test_search_treats_regex_and_wildcards_as_literal_and_validates_input",
+    "assertions": 9,
+    "seconds": 0.242799,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ProductSearchAjaxTest.test_catalog_search_is_grouped_with_category_filter_and_accepts_zero": {
+    "file": "tests/Feature/Products/ProductSearchAjaxTest.php",
+    "method": "test_catalog_search_is_grouped_with_category_filter_and_accepts_zero",
+    "assertions": 6,
+    "seconds": 0.255561,
+    "suite": "affected",
+    "result": "PASS"
+  },
+  "ProfileTest.test_profile_page_is_displayed": {
+    "file": "tests/Feature/ProfileTest.php",
+    "method": "test_profile_page_is_displayed",
+    "assertions": 2,
+    "seconds": 0.682754,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProfileTest.test_profile_information_can_be_updated": {
+    "file": "tests/Feature/ProfileTest.php",
+    "method": "test_profile_information_can_be_updated",
+    "assertions": 7,
+    "seconds": 0.531,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProfileTest.test_email_verification_status_is_unchanged_when_the_email_address_is_unchanged": {
+    "file": "tests/Feature/ProfileTest.php",
+    "method": "test_email_verification_status_is_unchanged_when_the_email_address_is_unchanged",
+    "assertions": 5,
+    "seconds": 1.151655,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProfileTest.test_user_can_delete_their_account": {
+    "file": "tests/Feature/ProfileTest.php",
+    "method": "test_user_can_delete_their_account",
+    "assertions": 6,
+    "seconds": 0.951357,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "ProfileTest.test_correct_password_must_be_provided_to_delete_account": {
+    "file": "tests/Feature/ProfileTest.php",
+    "method": "test_correct_password_must_be_provided_to_delete_account",
+    "assertions": 6,
+    "seconds": 0.664555,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "RoleMiddlewareTest.test_user_without_admin_role_cannot_access_admin_dashboard": {
+    "file": "tests/Feature/RoleMiddlewareTest.php",
+    "method": "test_user_without_admin_role_cannot_access_admin_dashboard",
+    "assertions": 2,
+    "seconds": 0.667368,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "RoleMiddlewareTest.test_unauthenticated_user_is_redirected_to_login": {
+    "file": "tests/Feature/RoleMiddlewareTest.php",
+    "method": "test_unauthenticated_user_is_redirected_to_login",
+    "assertions": 3,
+    "seconds": 0.776408,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "RoleMiddlewareTest.test_admin_user_can_pass_role_middleware": {
+    "file": "tests/Feature/RoleMiddlewareTest.php",
+    "method": "test_admin_user_can_pass_role_middleware",
+    "assertions": 2,
+    "seconds": 0.795261,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesConcurrencyTest.test_concurrent_cart_additions_are_not_lost": {
+    "file": "tests/Feature/SalesConcurrencyTest.php",
+    "method": "test_concurrent_cart_additions_are_not_lost",
+    "assertions": 5,
+    "seconds": 2.937859,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesConcurrencyTest.test_simultaneous_checkout_of_same_cart_creates_only_one_order": {
+    "file": "tests/Feature/SalesConcurrencyTest.php",
+    "method": "test_simultaneous_checkout_of_same_cart_creates_only_one_order",
+    "assertions": 7,
+    "seconds": 2.895078,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesConcurrencyTest.test_two_customers_cannot_oversell_the_last_item": {
+    "file": "tests/Feature/SalesConcurrencyTest.php",
+    "method": "test_two_customers_cannot_oversell_the_last_item",
+    "assertions": 7,
+    "seconds": 3.56981,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesConcurrencyTest.test_concurrent_retries_with_same_token_return_the_same_order": {
+    "file": "tests/Feature/SalesConcurrencyTest.php",
+    "method": "test_concurrent_retries_with_same_token_return_the_same_order",
+    "assertions": 6,
+    "seconds": 2.934279,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesConcurrencyTest.test_concurrent_cancellation_restores_stock_once": {
+    "file": "tests/Feature/SalesConcurrencyTest.php",
+    "method": "test_concurrent_cancellation_restores_stock_once",
+    "assertions": 6,
+    "seconds": 2.853254,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesFinalAuditTest.test_replaying_checkout_does_not_purchase_a_refilled_cart": {
+    "file": "tests/Feature/SalesFinalAuditTest.php",
+    "method": "test_replaying_checkout_does_not_purchase_a_refilled_cart",
+    "assertions": 9,
+    "seconds": 1.150996,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesFinalAuditTest.test_checkout_token_is_required_and_scoped_to_each_customer": {
+    "file": "tests/Feature/SalesFinalAuditTest.php",
+    "method": "test_checkout_token_is_required_and_scoped_to_each_customer",
+    "assertions": 15,
+    "seconds": 0.736959,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesFinalAuditTest.test_client_cannot_choose_another_cart_owner_or_edit_another_cart": {
+    "file": "tests/Feature/SalesFinalAuditTest.php",
+    "method": "test_client_cannot_choose_another_cart_owner_or_edit_another_cart",
+    "assertions": 10,
+    "seconds": 0.677983,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesFinalAuditTest.test_mongodb_decimal_product_prices_render_and_checkout_correctly": {
+    "file": "tests/Feature/SalesFinalAuditTest.php",
+    "method": "test_mongodb_decimal_product_prices_render_and_checkout_correctly",
+    "assertions": 8,
+    "seconds": 0.669537,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesFinalAuditTest.test_legacy_decimal_order_amounts_render_without_changing_stored_data": {
+    "file": "tests/Feature/SalesFinalAuditTest.php",
+    "method": "test_legacy_decimal_order_amounts_render_without_changing_stored_data",
+    "assertions": 9,
+    "seconds": 0.709355,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SalesSetupTest.test_migrations_and_demo_seeder_are_repeatable_and_keep_existing_data": {
+    "file": "tests/Feature/SalesSetupTest.php",
+    "method": "test_migrations_and_demo_seeder_are_repeatable_and_keep_existing_data",
+    "assertions": 9,
+    "seconds": 0.627671,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeededSalesIntegrationTest.test_seeded_products_work_with_existing_auth_cart_checkout_and_admin_without_overwriting_business_data": {
+    "file": "tests/Feature/SeededSalesIntegrationTest.php",
+    "method": "test_seeded_products_work_with_existing_auth_cart_checkout_and_admin_without_overwriting_business_data",
+    "assertions": 71,
+    "seconds": 2.416444,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeededSalesIntegrationTest.test_untrusted_delivery_text_is_escaped_in_order_html": {
+    "file": "tests/Feature/SeededSalesIntegrationTest.php",
+    "method": "test_untrusted_delivery_text_is_escaped_in_order_html",
+    "assertions": 10,
+    "seconds": 2.554275,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_full_dataset_is_inserted_on_a_real_isolated_mongodb_database": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_full_dataset_is_inserted_on_a_real_isolated_mongodb_database",
+    "assertions": 898,
+    "seconds": 3.451795,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_second_import_preserves_every_document_including_ids_and_timestamps": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_second_import_preserves_every_document_including_ids_and_timestamps",
+    "assertions": 4,
+    "seconds": 1.906383,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_reimport_after_real_checkout_keeps_orders_carts_users_and_reduced_stock": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_reimport_after_real_checkout_keeps_orders_carts_users_and_reduced_stock",
+    "assertions": 4,
+    "seconds": 3.389878,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_preexisting_product_content_and_stock_are_never_overwritten": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_preexisting_product_content_and_stock_are_never_overwritten",
+    "assertions": 7,
+    "seconds": 4.10616,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_existing_category_is_preserved_and_new_products_use_its_embedded_snapshot": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_existing_category_is_preserved_and_new_products_use_its_embedded_snapshot",
+    "assertions": 18,
+    "seconds": 1.819897,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_preview_does_not_write_documents_or_indexes": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_preview_does_not_write_documents_or_indexes",
+    "assertions": 7,
+    "seconds": 0.917906,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_existing_slug_conflict_stops_before_any_new_data_is_inserted": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_existing_slug_conflict_stops_before_any_new_data_is_inserted",
+    "assertions": 4,
+    "seconds": 0.533857,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_production_environment_is_rejected": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_production_environment_is_rejected",
+    "assertions": 2,
+    "seconds": 0.500762,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_shared_database_is_rejected_before_connecting_to_it": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_shared_database_is_rejected_before_connecting_to_it",
+    "assertions": 2,
+    "seconds": 0.52989,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_confirmation_must_match_the_configured_database": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_confirmation_must_match_the_configured_database",
+    "assertions": 2,
+    "seconds": 0.504399,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_sql_connection_cannot_be_used_as_fallback": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_sql_connection_cannot_be_used_as_fallback",
+    "assertions": 2,
+    "seconds": 0.529448,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_remote_database_server_is_rejected_before_connecting": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_remote_database_server_is_rejected_before_connecting",
+    "assertions": 2,
+    "seconds": 0.525694,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_demo_users_have_real_hashes_and_can_authenticate_with_mongodb": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_demo_users_have_real_hashes_and_can_authenticate_with_mongodb",
+    "assertions": 10,
+    "seconds": 1.548922,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_reimport_never_changes_existing_demo_user_password_role_or_profile": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_reimport_never_changes_existing_demo_user_password_role_or_profile",
+    "assertions": 4,
+    "seconds": 2.17666,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_missing_demo_passwords_are_rejected_before_catalog_writes": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_missing_demo_passwords_are_rejected_before_catalog_writes",
+    "assertions": 2,
+    "seconds": 0.574571,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_unavailable_mongodb_returns_sanitized_failure_with_progress": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_unavailable_mongodb_returns_sanitized_failure_with_progress",
+    "assertions": 4,
+    "seconds": 2.44741,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_database_rejection_reports_partial_progress_and_retry_keeps_inserted_records": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_database_rejection_reports_partial_progress_and_retry_keeps_inserted_records",
+    "assertions": 10,
+    "seconds": 1.502568,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_command_previews_by_default_and_applies_only_with_explicit_option": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_command_previews_by_default_and_applies_only_with_explicit_option",
+    "assertions": 7,
+    "seconds": 1.414829,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_command_without_target_refuses_to_write": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_command_without_target_refuses_to_write",
+    "assertions": 3,
+    "seconds": 0.464536,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_db_seed_adapter_requires_explicit_apply_opt_in": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_db_seed_adapter_requires_explicit_apply_opt_in",
+    "assertions": 2,
+    "seconds": 0.718363,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "SeederIntegrityTest.test_db_seed_adapter_can_import_and_repeat_with_explicit_isolated_target": {
+    "file": "tests/Feature/SeederIntegrityTest.php",
+    "method": "test_db_seed_adapter_can_import_and_repeat_with_explicit_isolated_target",
+    "assertions": 3,
+    "seconds": 2.195874,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_cod_voucher_is_persisted_in_the_authoritative_order_total": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_cod_voucher_is_persisted_in_the_authoritative_order_total",
+    "assertions": 24,
+    "seconds": 0.68194,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_quote_is_server_calculated_repeatable_and_persists_after_refresh": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_quote_is_server_calculated_repeatable_and_persists_after_refresh",
+    "assertions": 23,
+    "seconds": 0.726905,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_invalid_code_is_rejected_and_clears_the_previous_quote": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_invalid_code_is_rejected_and_clears_the_previous_quote",
+    "assertions": 14,
+    "seconds": 0.583757,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_no_voucher_and_freeship_do_not_inherit_a_previous_discount": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_no_voucher_and_freeship_do_not_inherit_a_previous_discount",
+    "assertions": 11,
+    "seconds": 0.637958,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_checkout_revalidates_current_prices_and_caps_discount_at_subtotal": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_checkout_revalidates_current_prices_and_caps_discount_at_subtotal",
+    "assertions": 6,
+    "seconds": 0.587773,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_retry_returns_original_discount_snapshot_without_touching_new_cart": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_retry_returns_original_discount_snapshot_without_touching_new_cart",
+    "assertions": 8,
+    "seconds": 0.618105,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_banking_qr_uses_confirmed_order_amount_and_never_marks_it_paid": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_banking_qr_uses_confirmed_order_amount_and_never_marks_it_paid",
+    "assertions": 21,
+    "seconds": 0.676,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_order_rejection_rolls_back_discount_stock_and_cart": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_order_rejection_rolls_back_discount_stock_and_cart",
+    "assertions": 5,
+    "seconds": 0.709883,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "VoucherCheckoutTest.test_voucher_endpoint_requires_authentication_and_csrf_and_nonempty_cart": {
+    "file": "tests/Feature/VoucherCheckoutTest.php",
+    "method": "test_voucher_endpoint_requires_authentication_and_csrf_and_nonempty_cart",
+    "assertions": 6,
+    "seconds": 0.648725,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "WishlistAjaxTest.test_authenticated_user_can_toggle_wishlist_via_ajax": {
+    "file": "tests/Feature/WishlistAjaxTest.php",
+    "method": "test_authenticated_user_can_toggle_wishlist_via_ajax",
+    "assertions": 7,
+    "seconds": 0.535842,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "WishlistAjaxTest.test_guest_cannot_toggle_wishlist": {
+    "file": "tests/Feature/WishlistAjaxTest.php",
+    "method": "test_guest_cannot_toggle_wishlist",
+    "assertions": 2,
+    "seconds": 0.540084,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "WishlistAjaxTest.test_toggle_rejects_unknown_product": {
+    "file": "tests/Feature/WishlistAjaxTest.php",
+    "method": "test_toggle_rejects_unknown_product",
+    "assertions": 5,
+    "seconds": 0.59122,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "WishlistAjaxTest.test_user_can_view_saved_products_on_wishlist_page": {
+    "file": "tests/Feature/WishlistAjaxTest.php",
+    "method": "test_user_can_view_saved_products_on_wishlist_page",
+    "assertions": 4,
+    "seconds": 0.654487,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "WishlistAjaxTest.test_liked_product_shows_red_heart_and_navbar_count": {
+    "file": "tests/Feature/WishlistAjaxTest.php",
+    "method": "test_liked_product_shows_red_heart_and_navbar_count",
+    "assertions": 4,
+    "seconds": 0.536613,
+    "suite": "main",
+    "result": "PASS"
+  },
+  "NoSqlClosureTest.test_registration_login_rotation_password_otp_and_private_audit": {
+    "file": "tests/Feature/NoSqlClosureTest.php",
+    "method": "test_registration_login_rotation_password_otp_and_private_audit",
+    "assertions": 120,
+    "seconds": 6.747531,
+    "suite": "strict",
+    "result": "PASS"
+  },
+  "NoSqlClosureTest.test_admin_actions_day_month_paging_and_expiry": {
+    "file": "tests/Feature/NoSqlClosureTest.php",
+    "method": "test_admin_actions_day_month_paging_and_expiry",
+    "assertions": 121,
+    "seconds": 11.919179,
+    "suite": "strict",
+    "result": "PASS"
+  },
+  "NoSqlClosureTest.test_bound_cql_and_cypher_treat_punctuation_as_literal_data": {
+    "file": "tests/Feature/NoSqlClosureTest.php",
+    "method": "test_bound_cql_and_cypher_treat_punctuation_as_literal_data",
+    "assertions": 7,
+    "seconds": 0.606164,
+    "suite": "strict",
+    "result": "PASS"
+  },
+  "NoSqlClosureTest.test_completed_revenue_rankings_and_audit_survive_sequential_outages_and_replay": {
+    "file": "tests/Feature/NoSqlClosureTest.php",
+    "method": "test_completed_revenue_rankings_and_audit_survive_sequential_outages_and_replay",
+    "assertions": 118,
+    "seconds": 58.800031,
+    "suite": "strict",
+    "result": "PASS"
+  },
+  "AcceptanceBoundaryTest.test_academic_contact_requires_ten_to_two_thousand_characters": {
+    "file": "tests/Feature/AcceptanceBoundaryTest.php",
+    "method": "test_academic_contact_requires_ten_to_two_thousand_characters",
+    "assertions": 8,
+    "seconds": 0.809824,
+    "suite": "affected",
+    "result": "PASS"
+  }
+}

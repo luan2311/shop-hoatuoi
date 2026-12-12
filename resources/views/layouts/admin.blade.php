@@ -37,6 +37,13 @@
     </style>
     @stack('styles')
     @yield('styles')
+    <style>
+        html body :is(#email, a, button, input, select, textarea, [tabindex]):focus-visible {
+            outline: 3px solid #1259a5 !important;
+            outline-offset: 3px;
+            box-shadow: 0 0 0 3px white !important;
+        }
+    </style>
 </head>
 <body>
     <!-- Floating Toast Notification (giống khi thêm vào giỏ hàng) -->

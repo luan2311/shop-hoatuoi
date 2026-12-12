@@ -1,0 +1,145 @@
+{
+  "pages": [
+    {
+      "path": "/",
+      "fields": 1,
+      "missing": []
+    },
+    {
+      "path": "/products",
+      "fields": 3,
+      "missing": []
+    },
+    {
+      "path": "/posts",
+      "fields": 1,
+      "missing": []
+    },
+    {
+      "path": "/contact",
+      "fields": 5,
+      "missing": []
+    },
+    {
+      "path": "/register",
+      "fields": 6,
+      "missing": []
+    },
+    {
+      "path": "/login",
+      "fields": 3,
+      "missing": []
+    },
+    {
+      "path": "/forgot-password",
+      "fields": 2,
+      "missing": []
+    },
+    {
+      "path": "/products",
+      "fields": 3,
+      "missing": []
+    },
+    {
+      "path": "/products?q=zzzzflowerempty",
+      "fields": 3,
+      "missing": []
+    },
+    {
+      "path": "/login",
+      "fields": 3,
+      "missing": []
+    },
+    {
+      "path": "/admin/dashboard",
+      "fields": 2,
+      "missing": []
+    },
+    {
+      "path": "/admin/nosql",
+      "fields": 5,
+      "missing": []
+    },
+    {
+      "path": "/admin/nosql/audit?day=1999-01-01",
+      "fields": 4,
+      "missing": []
+    },
+    {
+      "path": "/admin/users",
+      "fields": 4,
+      "missing": []
+    },
+    {
+      "path": "/admin/users/create",
+      "fields": 6,
+      "missing": []
+    },
+    {
+      "path": "/admin/categories",
+      "fields": 4,
+      "missing": []
+    },
+    {
+      "path": "/admin/categories/create",
+      "fields": 2,
+      "missing": []
+    },
+    {
+      "path": "/admin/posts",
+      "fields": 2,
+      "missing": []
+    },
+    {
+      "path": "/admin/posts/create",
+      "fields": 3,
+      "missing": []
+    },
+    {
+      "path": "/admin/contacts",
+      "fields": 2,
+      "missing": []
+    },
+    {
+      "path": "/admin/vouchers",
+      "fields": 1,
+      "missing": []
+    },
+    {
+      "path": "/admin/vouchers/create",
+      "fields": 10,
+      "missing": []
+    },
+    {
+      "path": "/admin/orders",
+      "fields": 3,
+      "missing": []
+    },
+    {
+      "path": "/admin/products/create",
+      "fields": 8,
+      "missing": []
+    },
+    {
+      "path": "/admin/products",
+      "fields": 5,
+      "missing": []
+    }
+  ],
+  "checks": [
+    "Tab to submit with visible outline",
+    "Shift+Tab back to labelled email",
+    "Email validation feedback",
+    "OTP labels",
+    "Server field error linked to password",
+    "Announced search loading",
+    "Empty results and Escape",
+    "Escape clears real product matches",
+    "Empty catalog text",
+    "Revenue empty text and live status",
+    "Invalid date text",
+    "Status has text",
+    "Modal Enter, 6 Tab, 6 Shift+Tab, Escape, restore focus"
+  ],
+  "status": "PASS"
+}

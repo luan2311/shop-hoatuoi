@@ -81,6 +81,21 @@
         });
     }
 
+    modal.addEventListener('keydown', event => {
+        if (event.key !== 'Tab' || !active) return;
+        if (loading) {
+            event.preventDefault();
+            return;
+        }
+        if (event.shiftKey && document.activeElement === dismiss[0]) {
+            event.preventDefault();
+            accept.focus();
+        } else if (!event.shiftKey && document.activeElement === accept) {
+            event.preventDefault();
+            dismiss[0].focus();
+        }
+    });
+
     dismiss.forEach(button => button.addEventListener('click', () => {
         if (!loading) $(modal).modal('hide');
     }));

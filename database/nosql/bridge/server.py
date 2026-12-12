@@ -10,6 +10,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from cassandra import ConsistencyLevel
+from cassandra.query import BatchStatement, BatchType
 from cassandra.auth import PlainTextAuthProvider
 from cassandra.cluster import Cluster, NoHostAvailable
 from cassandra.policies import DCAwareRoundRobinPolicy, ExponentialReconnectionPolicy
@@ -110,10 +111,13 @@ def write_history(event):
         expires = int(event["retention"]) - int((datetime.now(timezone.utc) - at).total_seconds())
         if expires > 0:
             values = (event["action"], event["subject"], event["outcome"], expires)
-            execute("audit_user", user, month, at, event_id, *values)
-            execute("audit_day", day, at, event_id, user, *values)
-            execute("audit_action_user", user, month, event["action"], at, event_id, event["subject"], event["outcome"], expires)
-            execute("audit_action_day", day, event["action"], at, event_id, user, event["subject"], event["outcome"], expires)
+            session = cassandra()
+            batch = BatchStatement(batch_type=BatchType.LOGGED, consistency_level=ConsistencyLevel.LOCAL_ONE)
+            batch.add(PREPARED["audit_user"], (user, month, at, event_id, *values))
+            batch.add(PREPARED["audit_day"], (day, at, event_id, user, *values))
+            batch.add(PREPARED["audit_action_user"], (user, month, event["action"], at, event_id, *values[1:]))
+            batch.add(PREPARED["audit_action_day"], (day, event["action"], at, event_id, user, *values[1:]))
+            session.execute(batch)
         return
     if kind == "search.recorded":
         if ttl > 0:
@@ -350,4 +354,5 @@ class Handler(BaseHTTPRequestHandler):
             self.respond(503, {"error": "Database operation failed"})
 
 
-ThreadingHTTPServer(("0.0.0.0", 8080), Handler).serve_forever()
+if __name__ == "__main__":
+    ThreadingHTTPServer(("0.0.0.0", 8080), Handler).serve_forever()

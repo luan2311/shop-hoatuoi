@@ -1,0 +1,73 @@
+# Truy vết 17 FR Must
+
+Mỗi dòng trỏ tới tệp test và tên phương thức trong [kết quả PHPUnit](php.json). Trường suite chỉ lượt chạy gần nhất của ca. Cơ sở dữ liệu MongoDB được tạo và dọn theo từng test. Redis dùng prefix riêng, Cassandra và Neo4j nằm trong project Docker QA. Các phép restore lịch sử được ghi riêng trong biên bản.
+
+| FR | Tệp | Phương thức | Assertions | Kết quả |
+|---|---|---|---:|---|
+| FR-001 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_registration_login_rotation_password_otp_and_private_audit` | 120 | PASS |
+| FR-001 | [RegistrationTest.php](../../../tests/Feature/Auth/RegistrationTest.php) | `test_new_users_can_register` | 4 | PASS |
+| FR-001 | [RegistrationTest.php](../../../tests/Feature/Auth/RegistrationTest.php) | `test_users_can_register_using_shopflower_csharp_fields` | 4 | PASS |
+| FR-002 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_deactivated_user_cannot_authenticate` | 4 | PASS |
+| FR-002 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_deactivated_user_cannot_authenticate_by_username` | 4 | PASS |
+| FR-002 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_users_can_authenticate_using_shopflower_csharp_fields` | 4 | PASS |
+| FR-002 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_users_can_authenticate_using_the_login_screen` | 4 | PASS |
+| FR-002 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_users_can_not_authenticate_with_invalid_password` | 2 | PASS |
+| FR-002 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_registration_login_rotation_password_otp_and_private_audit` | 120 | PASS |
+| FR-003 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_already_authenticated_deactivated_user_is_logged_out_by_middleware` | 6 | PASS |
+| FR-003 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_deactivated_user_cannot_authenticate` | 4 | PASS |
+| FR-003 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_deactivated_user_cannot_authenticate_by_username` | 4 | PASS |
+| FR-003 | [AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php) | `test_users_can_logout` | 4 | PASS |
+| FR-003 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_registration_login_rotation_password_otp_and_private_audit` | 120 | PASS |
+| FR-004 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_registration_login_rotation_password_otp_and_private_audit` | 120 | PASS |
+| FR-005 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_registration_login_rotation_password_otp_and_private_audit` | 120 | PASS |
+| FR-005 | [PasswordUpdateTest.php](../../../tests/Feature/Auth/PasswordUpdateTest.php) | `test_password_can_be_updated` | 5 | PASS |
+| FR-005 | [ProfileTest.php](../../../tests/Feature/ProfileTest.php) | `test_profile_information_can_be_updated` | 7 | PASS |
+| FR-006 | [AcceptanceBoundaryTest.php](../../../tests/Feature/AcceptanceBoundaryTest.php) | `test_last_admin_cannot_lock_demote_or_delete_self` | 8 | PASS |
+| FR-006 | [AcceptanceBoundaryTest.php](../../../tests/Feature/AcceptanceBoundaryTest.php) | `test_two_admins_cannot_concurrently_disable_each_other` | 5 | PASS |
+| FR-006 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_admin_actions_day_month_paging_and_expiry` | 121 | PASS |
+| FR-006 | [RoleMiddlewareTest.php](../../../tests/Feature/RoleMiddlewareTest.php) | `test_admin_user_can_pass_role_middleware` | 2 | PASS |
+| FR-006 | [RoleMiddlewareTest.php](../../../tests/Feature/RoleMiddlewareTest.php) | `test_user_without_admin_role_cannot_access_admin_dashboard` | 2 | PASS |
+| FR-007 | [AcceptanceBoundaryTest.php](../../../tests/Feature/AcceptanceBoundaryTest.php) | `test_structured_inputs_and_unlisted_filters_are_rejected_before_queries` | 43 | PASS |
+| FR-007 | [FrontendProductTest.php](../../../tests/Feature/Products/FrontendProductTest.php) | `test_guest_catalog_paginates_twelve_and_preserves_filters_and_sort` | 11 | PASS |
+| FR-007 | [NoSqlIntegrationTest.php](../../../tests/Feature/NoSqlIntegrationTest.php) | `test_real_checkout_and_projection_replay` | 65 | PASS |
+| FR-008 | [AcceptanceBoundaryTest.php](../../../tests/Feature/AcceptanceBoundaryTest.php) | `test_structured_inputs_and_unlisted_filters_are_rejected_before_queries` | 43 | PASS |
+| FR-008 | [ProductSearchAjaxTest.php](../../../tests/Feature/Products/ProductSearchAjaxTest.php) | `test_catalog_search_is_grouped_with_category_filter_and_accepts_zero` | 6 | PASS |
+| FR-008 | [ProductSearchAjaxTest.php](../../../tests/Feature/Products/ProductSearchAjaxTest.php) | `test_search_matches_name_description_category_with_six_result_limit` | 36 | PASS |
+| FR-008 | [ProductSearchAjaxTest.php](../../../tests/Feature/Products/ProductSearchAjaxTest.php) | `test_search_treats_regex_and_wildcards_as_literal_and_validates_input` | 9 | PASS |
+| FR-010 | [AcceptanceBoundaryTest.php](../../../tests/Feature/AcceptanceBoundaryTest.php) | `test_catalog_and_cart_enforce_numeric_and_identifier_boundaries` | 38 | PASS |
+| FR-010 | [CategoryAdminUsageTest.php](../../../tests/Feature/CategoryAdminUsageTest.php) | `test_used_category_cannot_be_deleted_and_empty_can` | 8 | PASS |
+| FR-010 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_admin_actions_day_month_paging_and_expiry` | 121 | PASS |
+| FR-010 | [ProductLifecycleTest.php](../../../tests/Feature/ProductLifecycleTest.php) | `test_admin_edit_preserves_sale_state_and_immutable_code` | 10 | PASS |
+| FR-011 | [AcceptanceBoundaryTest.php](../../../tests/Feature/AcceptanceBoundaryTest.php) | `test_catalog_and_cart_enforce_numeric_and_identifier_boundaries` | 38 | PASS |
+| FR-011 | [OrderCheckoutTest.php](../../../tests/Feature/OrderCheckoutTest.php) | `test_csrf_is_enforced_for_cart_and_checkout` | 3 | PASS |
+| FR-011 | [OrderCheckoutTest.php](../../../tests/Feature/OrderCheckoutTest.php) | `test_database_rejection_rolls_back_order_stock_and_cart` | 6 | PASS |
+| FR-011 | [OrderCheckoutTest.php](../../../tests/Feature/OrderCheckoutTest.php) | `test_empty_cart_deleted_product_and_invalid_delivery_are_rejected` | 21 | PASS |
+| FR-011 | [SalesConcurrencyTest.php](../../../tests/Feature/SalesConcurrencyTest.php) | `test_concurrent_cart_additions_are_not_lost` | 5 | PASS |
+| FR-011 | [SalesConcurrencyTest.php](../../../tests/Feature/SalesConcurrencyTest.php) | `test_simultaneous_checkout_of_same_cart_creates_only_one_order` | 7 | PASS |
+| FR-013 | [NoSqlIntegrationTest.php](../../../tests/Feature/NoSqlIntegrationTest.php) | `test_real_checkout_and_projection_replay` | 65 | PASS |
+| FR-013 | [SalesConcurrencyTest.php](../../../tests/Feature/SalesConcurrencyTest.php) | `test_simultaneous_checkout_of_same_cart_creates_only_one_order` | 7 | PASS |
+| FR-014 | [NoSqlIntegrationTest.php](../../../tests/Feature/NoSqlIntegrationTest.php) | `test_real_checkout_and_projection_replay` | 65 | PASS |
+| FR-014 | [SalesFinalAuditTest.php](../../../tests/Feature/SalesFinalAuditTest.php) | `test_legacy_decimal_order_amounts_render_without_changing_stored_data` | 9 | PASS |
+| FR-015 | [AdminOrderManagementTest.php](../../../tests/Feature/AdminOrderManagementTest.php) | `test_cancel_restores_stock_once_and_final_states_are_immutable` | 7 | PASS |
+| FR-015 | [AdminOrderManagementTest.php](../../../tests/Feature/AdminOrderManagementTest.php) | `test_cancellation_rolls_back_if_stock_cannot_be_restored` | 5 | PASS |
+| FR-015 | [AdminOrderManagementTest.php](../../../tests/Feature/AdminOrderManagementTest.php) | `test_only_admin_can_manage_orders_and_transition_in_sequence` | 19 | PASS |
+| FR-015 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_admin_actions_day_month_paging_and_expiry` | 121 | PASS |
+| FR-015 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_completed_revenue_rankings_and_audit_survive_sequential_outages_and_replay` | 118 | PASS |
+| FR-018 | [AdminDashboardTest.php](../../../tests/Feature/AdminDashboardTest.php) | `test_admin_can_fetch_revenue_chart_data` | 67 | PASS |
+| FR-018 | [AdminDashboardTest.php](../../../tests/Feature/AdminDashboardTest.php) | `test_non_admin_cannot_fetch_revenue_chart_data` | 2 | PASS |
+| FR-018 | [AdminDashboardTest.php](../../../tests/Feature/AdminDashboardTest.php) | `test_revenue_buckets_completed_orders_by_vietnam_day` | 3 | PASS |
+| FR-018 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_completed_revenue_rankings_and_audit_survive_sequential_outages_and_replay` | 118 | PASS |
+| FR-018 | [NoSqlSrsTest.php](../../../tests/Feature/NoSqlSrsTest.php) | `test_analytics_ranks_seven_utc_days_of_views_when_cassandra_is_unavailable` | 5 | PASS |
+| FR-019 | [AcceptanceBoundaryTest.php](../../../tests/Feature/AcceptanceBoundaryTest.php) | `test_academic_contact_requires_ten_to_two_thousand_characters` | 8 | PASS |
+| FR-019 | [AcceptanceBoundaryTest.php](../../../tests/Feature/AcceptanceBoundaryTest.php) | `test_public_post_preserves_safe_formatting_without_raw_markup_or_attributes` | 6 | PASS |
+| FR-019 | [ContactAndPostTest.php](../../../tests/Feature/ContactAndPostTest.php) | `test_contact_form_rejects_invalid_email_and_phone` | 5 | PASS |
+| FR-019 | [ContactAndPostTest.php](../../../tests/Feature/ContactAndPostTest.php) | `test_contact_form_validates_required_fields` | 9 | PASS |
+| FR-019 | [ContactAndPostTest.php](../../../tests/Feature/ContactAndPostTest.php) | `test_contact_page_shows_form_and_google_map` | 4 | PASS |
+| FR-019 | [ContactAndPostTest.php](../../../tests/Feature/ContactAndPostTest.php) | `test_contact_success_message_is_shown_and_codes_increase` | 3 | PASS |
+| FR-019 | [ContactAndPostTest.php](../../../tests/Feature/ContactAndPostTest.php) | `test_user_can_submit_contact_form` | 5 | PASS |
+| FR-019 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_admin_actions_day_month_paging_and_expiry` | 121 | PASS |
+| FR-020 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_admin_actions_day_month_paging_and_expiry` | 121 | PASS |
+| FR-020 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_completed_revenue_rankings_and_audit_survive_sequential_outages_and_replay` | 118 | PASS |
+| FR-020 | [NoSqlClosureTest.php](../../../tests/Feature/NoSqlClosureTest.php) | `test_registration_login_rotation_password_otp_and_private_audit` | 120 | PASS |
+| FR-021 | [NoSqlIntegrationTest.php](../../../tests/Feature/NoSqlIntegrationTest.php) | `test_real_checkout_and_projection_replay` | 65 | PASS |
+| FR-021 | [NoSqlSrsTest.php](../../../tests/Feature/NoSqlSrsTest.php) | `test_graph_rebuild_keeps_wishlist_revisions_and_inactive_snapshots` | 4 | PASS |

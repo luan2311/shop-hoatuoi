@@ -55,7 +55,7 @@
                                     </svg>
                                 </button>
                                 <!-- Popup gợi ý kết quả Live Search Realtime -->
-                                <div data-search-results hidden class="search-ajax-results position-absolute bg-white border rounded shadow-sm w-100 mt-1" style="z-index: 1050; top: 100%; left: 0; max-height: 350px; overflow-y: auto;"></div>
+                                <div data-search-results role="status" aria-live="polite" hidden class="search-ajax-results position-absolute bg-white border rounded shadow-sm w-100 mt-1" style="z-index: 1050; top: 100%; left: 0; max-height: 350px; overflow-y: auto;"></div>
                             </form>
                         </div>
                     </div>

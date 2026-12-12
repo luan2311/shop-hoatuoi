@@ -27,7 +27,7 @@
                                 @endif
 
                                 @if ($errors->any())
-                                    <div class="alert alert-danger mb-4" style="font-size: 14px;">
+                                    <div role="alert" class="alert alert-danger mb-4" style="font-size: 14px;">
                                         <ul class="mb-0 ps-3">
                                             @foreach ($errors->all() as $error)
                                                 <li>{{ $error }}</li>
@@ -52,7 +52,9 @@
                                                    value="{{ old('email') }}"
                                                    placeholder="Nhập email của bạn"
                                                    required
+                                                   @error('email') aria-invalid="true" aria-describedby="reset-email-error" @enderror
                                                    autofocus>
+                                            @error('email') <span id="reset-email-error" class="invalid-feedback d-block">{{ $message }}</span> @enderror
                                         </div>
                                     </div>
 
@@ -78,9 +80,11 @@
                                         @csrf
                                         <input type="hidden" name="email" value="{{ session('password_otp_email') }}">
                                         <label for="reset-otp" class="form-label">Mã xác nhận 6 số</label>
-                                        <input id="reset-otp" class="form-control mb-3" name="otp" inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" maxlength="6" required>
+                                        <input id="reset-otp" class="form-control mb-3" name="otp" @error('otp') aria-invalid="true" aria-describedby="reset-otp-error" @enderror inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" maxlength="6" required>
+                                        @error('otp') <span id="reset-otp-error" class="invalid-feedback d-block">{{ $message }}</span> @enderror
                                         <label for="reset-new-password" class="form-label">Mật khẩu mới</label>
-                                        <input id="reset-new-password" class="form-control mb-3" type="password" name="password" autocomplete="new-password" required>
+                                        <input id="reset-new-password" class="form-control mb-3" type="password" name="password" @error('password') aria-invalid="true" aria-describedby="reset-password-error" @enderror autocomplete="new-password" required>
+                                        @error('password') <span id="reset-password-error" class="invalid-feedback d-block">{{ $message }}</span> @enderror
                                         <label for="reset-confirm-password" class="form-label">Nhập lại mật khẩu</label>
                                         <input id="reset-confirm-password" class="form-control mb-3" type="password" name="password_confirmation" autocomplete="new-password" required>
                                         <button type="submit" class="btn btn-primary">Đặt lại mật khẩu</button>

@@ -14,6 +14,8 @@
             clear();
             if (!query) return;
             timer = setTimeout(async () => {
+                results.textContent = 'Đang tìm sản phẩm…';
+                results.hidden = false;
                 controller = new AbortController();
                 try {
                     const url = new URL(form.dataset.endpoint, window.location.origin);

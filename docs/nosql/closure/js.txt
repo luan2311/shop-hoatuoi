@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: fails closed when Bootstrap is unavailable
+ok 1 - fails closed when Bootstrap is unavailable
+  ---
+  duration_ms: 5.0098
+  type: 'test'
+  ...
+# Subtest: uses one configurable modal, plain text and returns focus after cancel
+ok 2 - uses one configurable modal, plain text and returns focus after cancel
+  ---
+  duration_ms: 3.0592
+  type: 'test'
+  ...
+# Subtest: double click and dismiss during a pending callback execute once
+ok 3 - double click and dismiss during a pending callback execute once
+  ---
+  duration_ms: 3.2832
+  type: 'test'
+  ...
+# Subtest: rejected callback stays open, shows error as text and allows safe cancel/reopen
+ok 4 - rejected callback stays open, shows error as text and allows safe cancel/reopen
+  ---
+  duration_ms: 1.8833
+  type: 'test'
+  ...
+# Subtest: keyboard focus wraps in both directions in a confirmation dialog
+ok 5 - keyboard focus wraps in both directions in a confirmation dialog
+  ---
+  duration_ms: 3.1111
+  type: 'test'
+  ...
+# Subtest: checkout script parses and loads without syntax errors
+ok 6 - checkout script parses and loads without syntax errors
+  ---
+  duration_ms: 8.3904
+  type: 'test'
+  ...
+# Subtest: removeVietnameseTones correctly strips Vietnamese diacritics
+ok 7 - removeVietnameseTones correctly strips Vietnamese diacritics
+  ---
+  duration_ms: 4.3399
+  type: 'test'
+  ...
+# Subtest: typing 1 character shows matching dropdown suggestions (accent & accentless)
+ok 8 - typing 1 character shows matching dropdown suggestions (accent & accentless)
+  ---
+  duration_ms: 4.6533
+  type: 'test'
+  ...
+# Subtest: selecting an item updates input value and dispatches change event
+ok 9 - selecting an item updates input value and dispatches change event
+  ---
+  duration_ms: 4.7497
+  type: 'test'
+  ...
+# Subtest: keyboard arrow down and enter selects highlighted option
+ok 10 - keyboard arrow down and enter selects highlighted option
+  ---
+  duration_ms: 4.0291
+  type: 'test'
+  ...
+# Subtest: focusing or clicking input displays suggestion list
+ok 11 - focusing or clicking input displays suggestion list
+  ---
+  duration_ms: 4.1874
+  type: 'test'
+  ...
+# Subtest: cascading updates available districts when province changes
+ok 12 - cascading updates available districts when province changes
+  ---
+  duration_ms: 4.3637
+  type: 'test'
+  ...
+# Subtest: Escape key and outside click close the dropdown
+ok 13 - Escape key and outside click close the dropdown
+  ---
+  duration_ms: 6.7347
+  type: 'test'
+  ...
+# Subtest: voucher UI waits for server, sends only code with CSRF and renders the quote once
+ok 14 - voucher UI waits for server, sends only code with CSRF and renders the quote once
+  ---
+  duration_ms: 68.3395
+  type: 'test'
+  ...
+# Subtest: invalid code clears stale discount from server response and shows an error
+ok 15 - invalid code clears stale discount from server response and shows an error
+  ---
+  duration_ms: 8.0493
+  type: 'test'
+  ...
+# Subtest: network failure never shows a fake success or changes the last verified amount
+ok 16 - network failure never shows a fake success or changes the last verified amount
+  ---
+  duration_ms: 10.9433
+  type: 'test'
+  ...
+# Subtest: debounces 300 ms, aborts old request, and ignores a late response
+ok 17 - debounces 300 ms, aborts old request, and ignores a late response
+  ---
+  duration_ms: 14.9483
+  type: 'test'
+  ...
+# Subtest: renders untrusted names as text and URL-encodes slugs
+ok 18 - renders untrusted names as text and URL-encodes slugs
+  ---
+  duration_ms: 16.2126
+  type: 'test'
+  ...
+# Subtest: empty query, Escape and outside clicks cancel pending results
+ok 19 - empty query, Escape and outside clicks cancel pending results
+  ---
+  duration_ms: 10.1521
+  type: 'test'
+  ...
+# Subtest: shows empty and failure states without injecting server content
+ok 20 - shows empty and failure states without injecting server content
+  ---
+  duration_ms: 18.1649
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 253.5701

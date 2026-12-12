@@ -43,9 +43,16 @@
     <script src="{{ asset('js/main.js') }}?v={{ @filemtime(public_path('js/main.js')) ?: 1 }}"></script>
     <script src="{{ asset('js/wishlist-ajax.js') }}?v={{ @filemtime(public_path('js/wishlist-ajax.js')) ?: 1 }}"></script>
     <script src="{{ asset('js/cart-ajax.js') }}?v={{ @filemtime(public_path('js/cart-ajax.js')) ?: 1 }}"></script>
-    <script src="{{ asset('js/search-realtime.js') }}?v={{ @filemtime(public_path('js/search-realtime.js')) ?: 1 }}"></script>
+    <script defer src="{{ asset('js/search-realtime.js') }}?v={{ @filemtime(public_path('js/search-realtime.js')) ?: 1 }}"></script>
 
     <title>@yield('title', 'Shop Hoa Tươi Góc Hoa Xinh - Những Bó Hoa Tươi xinh xắn')</title>
+    <style>
+        html body :is(#email, a, button, input, select, textarea, [tabindex]):focus-visible {
+            outline: 3px solid #1259a5 !important;
+            outline-offset: 3px;
+            box-shadow: 0 0 0 3px white !important;
+        }
+    </style>
 </head>
 <body>
     <!-- Loading Overlay ported từ _LayoutChung.cshtml -->

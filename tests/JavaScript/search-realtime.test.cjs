@@ -47,6 +47,8 @@ test('debounces 300 ms, aborts old request, and ignores a late response', async 
     assert.equal(h.requests.length, 0);
     h.tick(1);
     assert.equal(h.requests.length, 1);
+    assert.equal(h.results.hidden, false);
+    assert.equal(h.results.textContent, 'Đang tìm sản phẩm…');
     assert.equal(h.requests[0].url.searchParams.get('q'), 'hoa');
     h.type('tulip');
     assert.equal(h.requests[0].options.signal.aborted, true);

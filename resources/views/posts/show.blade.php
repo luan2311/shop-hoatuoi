@@ -26,7 +26,7 @@
                                     <img class="lazyload loaded" src="{{ $post->thumbnail_url }}" alt="{{ $post->title }}" data-was-processed="true">
                                 </div>
                                 {{-- Nội dung bài viết là HTML do admin/seeder nhập (như @Html.Raw của đồ án cũ) --}}
-                                {!! $post->content !!}
+                                {{ $post->formattedContent() }}
                             </div>
 
                             @if ($tinTucLienQuan->isNotEmpty())

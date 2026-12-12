@@ -12,6 +12,8 @@ class AdminPagination
     public static function perPage(Request $request): int
     {
         $data = $request->validate([
+            'q' => ['nullable', 'string', 'max:100'],
+            'searchString' => ['nullable', 'string', 'max:100'],
             'per_page' => ['nullable', 'integer', Rule::in(self::SIZES)],
             'page' => ['nullable', 'integer', 'min:1', 'max:100000'],
         ]);

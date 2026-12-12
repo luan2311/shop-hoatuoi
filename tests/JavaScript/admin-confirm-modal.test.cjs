@@ -100,3 +100,19 @@ test('rejected callback stays open, shows error as text and allows safe cancel/r
     await h.nodes.cancel.click();
     assert.equal(await next, false);
 });
+
+test('keyboard focus wraps in both directions in a confirmation dialog', async () => {
+    const h = harness();
+    const result = h.api.open({ opener: h.nodes.opener });
+    const tab = h.nodes.modal.listeners.keydown[0];
+    let prevented = 0;
+    h.nodes.accept.focus();
+    tab({ key: 'Tab', shiftKey: false, preventDefault() { prevented++; } });
+    assert.equal(h.focused(), h.nodes.close);
+    tab({ key: 'Tab', shiftKey: true, preventDefault() { prevented++; } });
+    assert.equal(h.focused(), h.nodes.accept);
+    assert.equal(prevented, 2);
+    await h.nodes.cancel.click();
+    assert.equal(await result, false);
+    assert.equal(h.focused(), h.nodes.opener);
+});

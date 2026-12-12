@@ -124,10 +124,10 @@
 <form action="{{ route('admin.orders.index') }}" method="GET" class="form-inline mb-3">
         <input type="hidden" name="per_page" value="{{ request('per_page', 10) }}">
     <div class="form-group">
-        <input type="text" name="searchString" value="{{ request('searchString', request('q')) }}" class="form-control" placeholder="Tìm theo tên hoặc tài khoản..." />
+        <input type="text" name="searchString" aria-label="Tìm đơn hàng" value="{{ request('searchString', request('q')) }}" class="form-control" placeholder="Tìm theo tên hoặc tài khoản..." />
     </div>
     <div class="form-group ml-2">
-        <select name="status" class="form-control" onchange="this.form.submit()">
+        <select name="status" aria-label="Trạng thái đơn hàng" class="form-control" onchange="this.form.submit()">
             <option value="">-- Tất cả trạng thái --</option>
             @foreach(\App\Models\Order::STATUSES as $st)
                 <option value="{{ $st }}" @selected(request('status') === $st)>{{ \App\Models\Order::STATUS_LABELS[$st] ?? $st }}</option>

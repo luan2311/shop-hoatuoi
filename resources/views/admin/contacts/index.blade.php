@@ -9,7 +9,7 @@
     <form action="{{ route('admin.contacts.index') }}" method="GET" class="form-inline">
         <input type="hidden" name="per_page" value="{{ request('per_page', 10) }}">
         <div class="form-group">
-            <input type="text" name="searchString" value="{{ request('searchString', request('q')) }}" class="form-control" placeholder="Tìm theo tên, email, sđt..." />
+            <input type="text" name="searchString" aria-label="Tìm liên hệ" value="{{ request('searchString', request('q')) }}" class="form-control" placeholder="Tìm theo tên, email, sđt..." />
         </div>
         <button type="submit" class="btn btn-primary ml-2">Tìm kiếm</button>
         @if(request('searchString') || request('q'))

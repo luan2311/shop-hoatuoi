@@ -18,7 +18,7 @@ class ContactRequest extends FormRequest
             'name'    => ['required', 'string', 'max:100'],
             'email'   => ['required', 'email', 'max:100'],
             'phone'   => ['required', 'regex:/^0\d{9}$/'],
-            'message' => ['required', 'string', 'max:2000'],
+            'message' => ['required', 'string', config('nosql.strict_srs') ? 'min:10' : 'min:1', 'max:2000'],
         ];
     }
 
@@ -33,6 +33,7 @@ class ContactRequest extends FormRequest
             'phone.required'   => 'Vui lòng nhập số điện thoại',
             'phone.regex'      => 'Số điện thoại phải có 10 số và bắt đầu bằng số 0',
             'message.required' => 'Vui lòng nhập nội dung',
+            'message.min' => 'Nội dung cần ít nhất 10 ký tự.',
             'message.max'      => 'Nội dung không được vượt quá 2000 ký tự',
         ];
     }

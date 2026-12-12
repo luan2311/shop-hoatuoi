@@ -41,27 +41,31 @@
                                 <div class="group_contact">
                                     <div class="row">
                                         <div class="col-lg-6 col-md-6 col-sm-12 col-12">
-                                            <input type="text" name="name" value="{{ old('name') }}" class="form-control form-control-lg @error('name') input-error @enderror" placeholder="Họ và tên">
+                                            <label for="contact-name">Họ và tên</label>
+                                            <input type="text" id="contact-name" name="name" @error('name') aria-invalid="true" aria-describedby="contact-name-error" @enderror value="{{ old('name') }}" class="form-control form-control-lg @error('name') input-error @enderror" placeholder="Họ và tên">
                                             @error('name')
-                                                <span class="text-danger contact-error">{{ $message }}</span>
+                                                <span id="contact-name-error" role="alert" class="text-danger contact-error">{{ $message }}</span>
                                             @enderror
                                         </div>
                                         <div class="col-lg-6 col-md-6 col-sm-12 col-12">
-                                            <input type="email" name="email" value="{{ old('email') }}" class="form-control form-control-lg @error('email') input-error @enderror" placeholder="Email">
+                                            <label for="contact-email">Email</label>
+                                            <input type="email" id="contact-email" name="email" @error('email') aria-invalid="true" aria-describedby="contact-email-error" @enderror value="{{ old('email') }}" class="form-control form-control-lg @error('email') input-error @enderror" placeholder="Email">
                                             @error('email')
-                                                <span class="text-danger contact-error">{{ $message }}</span>
+                                                <span id="contact-email-error" role="alert" class="text-danger contact-error">{{ $message }}</span>
                                             @enderror
                                         </div>
                                         <div class="col-lg-12 col-md-12 col-sm-12 col-12">
-                                            <input type="tel" name="phone" value="{{ old('phone') }}" class="form-control form-control-lg @error('phone') input-error @enderror" placeholder="Điện thoại" inputmode="numeric">
+                                            <label for="contact-phone">Điện thoại</label>
+                                            <input type="tel" id="contact-phone" name="phone" @error('phone') aria-invalid="true" aria-describedby="contact-phone-error" @enderror value="{{ old('phone') }}" class="form-control form-control-lg @error('phone') input-error @enderror" placeholder="Điện thoại" inputmode="numeric">
                                             @error('phone')
-                                                <span class="text-danger contact-error">{{ $message }}</span>
+                                                <span id="contact-phone-error" role="alert" class="text-danger contact-error">{{ $message }}</span>
                                             @enderror
                                         </div>
                                         <div class="col-lg-12 col-md-12 col-sm-12 col-12">
-                                            <textarea name="message" class="form-control content-area form-control-lg @error('message') input-error @enderror" placeholder="Nội dung" rows="5">{{ old('message') }}</textarea>
+                                            <label for="contact-message">Nội dung</label>
+                                            <textarea id="contact-message" name="message" @error('message') aria-invalid="true" aria-describedby="contact-message-error" @enderror class="form-control content-area form-control-lg @error('message') input-error @enderror" placeholder="Nội dung" rows="5">{{ old('message') }}</textarea>
                                             @error('message')
-                                                <span class="text-danger contact-error">{{ $message }}</span>
+                                                <span id="contact-message-error" role="alert" class="text-danger contact-error">{{ $message }}</span>
                                             @enderror
                                         </div>
                                         <div class="col-lg-12 col-md-12 col-sm-12 col-12">

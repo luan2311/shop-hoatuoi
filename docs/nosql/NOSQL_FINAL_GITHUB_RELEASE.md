@@ -1,7 +1,5 @@
-# Phát hành GitHub Shop Hoa Tươi
+# Phát hành Shop Hoa Tươi
 
-Repository `luan2311/shop-hoatuoi`, nhánh đích `feat/nosql-srs-completion`. Kiểm tra từ xa đầu lượt cho thấy `origin/dev` ở `ddbe8ff1d45733bb7700d32530bbcc3601128b47` và nhánh phát hành chưa tồn tại.
+Nhánh [feat/nosql-srs-completion](https://github.com/luan2311/shop-hoatuoi/tree/feat/nosql-srs-completion) bắt đầu từ origin/dev ở ddbe8ff1d45733bb7700d32530bbcc3601128b47. [Bản bàn giao đầu](https://github.com/luan2311/shop-hoatuoi/commit/d617e6b673c3b9d3f7b3f55ce8ab3a64561e8d71) đã được kiểm bằng clone từ GitHub.
 
-Nguồn cục bộ bắt đầu từ `9b9489fc12ca8eb0659331ad13b95f56853a0035`. Lịch sử NOSQL cục bộ chứa hồ sơ trung gian V3–V6 và các ZIP bị loại khỏi phạm vi push. Checkout phát hành riêng dùng `origin/dev` làm cha, lấy snapshot source theo danh sách tệp đã rà. Lịch sử và các nhánh trong workspace gốc vẫn giữ nguyên.
-
-Chỉ đánh giá push và clone khi đối chiếu được hash từ GitHub. Tag kỹ thuật yêu cầu toàn bộ gate kỹ thuật đạt.
+Bản đóng nghiệm thu kế thừa trực tiếp d617e6b, giữ nguyên bốn tệp dữ liệu và loại lịch sử hồ sơ trung gian của workspace cũ. Xem [kết quả tại máy phát triển](NOSQL_FINAL_ACCEPTANCE.md). SHA sau khi push và kết quả đối chiếu tag được lưu trong 08_NGHIEM_THU/GITHUB_RELEASE.md của gói bàn giao để tránh tự tham chiếu commit.
