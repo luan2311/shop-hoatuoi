@@ -23,10 +23,11 @@ class ProductModelTest extends TestCase
         $this->assertStringEndsWith('/storage/products/sample.jpg', $product->image_url);
     }
 
-    public function test_image_url_resolves_raw_filename(): void
+    public function test_image_url_resolves_a_bundled_legacy_filename(): void
     {
         $product = new Product(['image' => 'kt2a5767-1748932933010.jpg']);
-        $this->assertStringEndsWith('/storage/products/kt2a5767-1748932933010.jpg', $product->image_url);
+        $this->assertFileExists(public_path('images/kt2a5767-1748932933010.jpg'));
+        $this->assertStringEndsWith('/images/kt2a5767-1748932933010.jpg', $product->image_url);
     }
 
     public function test_image_url_returns_null_when_empty(): void
@@ -64,7 +65,8 @@ class ProductModelTest extends TestCase
 
     public function test_resolve_item_image_url_resolves_image_and_fallback(): void
     {
-        $this->assertStringEndsWith('/storage/products/kt2a5767-1748932933010.jpg', Product::resolveItemImageUrl('kt2a5767-1748932933010.jpg'));
+        $this->assertStringEndsWith('/images/kt2a5767-1748932933010.jpg', Product::resolveItemImageUrl('kt2a5767-1748932933010.jpg'));
+        $this->assertStringEndsWith('/storage/products/unit-test-uninstalled.jpg', Product::resolveItemImageUrl('unit-test-uninstalled.jpg'));
         $this->assertNull(Product::resolveItemImageUrl(null, 'NONEXISTENT'));
     }
 }

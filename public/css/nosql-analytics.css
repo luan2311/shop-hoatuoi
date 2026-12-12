@@ -1,0 +1,97 @@
+.nosql-analytics {
+    display: grid;
+    gap: 1.25rem;
+    color: #253349;
+    min-width: 0;
+}
+
+.nosql-analytics h1 { font-size: clamp(1.5rem, 3vw, 2rem); margin: 0; }
+.nosql-analytics h2 { font-size: 1.2rem; margin: 0 0 .8rem; }
+.nosql-analytics h3 { font-size: 1rem; margin: 0 0 .7rem; }
+.nosql-analytics p { margin: 0 0 .65rem; }
+.nosql-analytics p:last-child { margin-bottom: 0; }
+
+.nosql-health-grid,
+.nosql-split,
+.nosql-filter-grid,
+.nosql-recommendations {
+    display: grid;
+    gap: .85rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+
+.nosql-split { grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); }
+.nosql-filter-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); align-items: end; }
+.nosql-filter-grid > div, .nosql-filter-grid input { min-width: 0; width: 100%; }
+.nosql-filter-grid label { font-weight: 600; font-size: .9rem; }
+.nosql-filter-grid button { justify-self: start; }
+
+.nosql-panel {
+    padding: clamp(.85rem, 2vw, 1.2rem);
+    border: 1px solid #dce4e0;
+    border-radius: .65rem;
+    background: #fff;
+    min-width: 0;
+}
+
+.nosql-secondary { color: #506479; font-size: .89rem; }
+
+.nosql-status {
+    display: inline-block;
+    margin: 0 0 .6rem;
+    padding: .2rem .55rem;
+    border-radius: .35rem;
+    font-size: .8rem;
+    font-weight: 600;
+}
+
+.nosql-status.is-ok { color: #175733; background: #e4f5e9; }
+.nosql-status.is-offline { color: #8b2e23; background: #fbeae6; }
+
+.nosql-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+    gap: .65rem;
+    margin: 0 0 .75rem;
+}
+.nosql-summary div { background: #f4f8f6; border-radius: .4rem; padding: .65rem .8rem; }
+.nosql-summary dt { font-size: .85rem; color: #506479; }
+.nosql-summary dd { font-weight: 600; margin: 0; }
+
+.nosql-table-wrap { overflow-x: auto; }
+.nosql-table { width: 100%; border-collapse: collapse; font-size: .86rem; }
+.nosql-table th, .nosql-table td {
+    border-bottom: 1px solid #e1e9e5;
+    text-align: left;
+    padding: .52rem .48rem;
+    overflow-wrap: anywhere;
+}
+.nosql-event-table th:first-child { width: 8rem; }
+.nosql-event-table th:nth-child(2), .nosql-event-table td:nth-child(2),
+.nosql-event-table th:last-child, .nosql-event-table td:last-child { white-space: nowrap; }
+.nosql-event-table time { font-variant-numeric: tabular-nums; }
+
+.nosql-ranking { padding-inline-start: 1.4rem; margin: 0; }
+.nosql-ranking li { padding: .22rem 0; }
+.nosql-ranking li span { display: inline-block; min-width: 7ch; overflow-wrap: anywhere; }
+.nosql-ranking meter { width: min(52%, 14rem); margin-inline: .5rem; }
+.nosql-table meter { display: inline-block; width: 3.2rem; }
+
+.nosql-product {
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    padding: .65rem;
+    border: 1px solid #dce4e0;
+    border-radius: .5rem;
+    color: #205c3c;
+    overflow-wrap: anywhere;
+}
+.nosql-product img { flex: 0 0 4rem; object-fit: cover; border-radius: .35rem; }
+.nosql-product small { display: block; color: #506479; }
+.nosql-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+
+@media (max-width: 450px) {
+    .nosql-event-table { min-width: 30rem; }
+    .nosql-table th, .nosql-table td { padding-inline: .32rem; }
+}

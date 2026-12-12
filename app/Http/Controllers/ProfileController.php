@@ -3,10 +3,15 @@
 namespace App\Http\Controllers;
 
 use App\Http\Requests\ProfileUpdateRequest;
+use App\Models\Order;
+use App\Services\NoSql\AuditTrail;
+use App\Services\SalesService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Redirect;
+use Illuminate\Support\Str;
 use Illuminate\View\View;
 
 class ProfileController extends Controller
@@ -47,10 +52,26 @@ class ProfileController extends Controller
         ]);
 
         $user = $request->user();
+        abort_if($user->isAdmin(), 403);
 
         Auth::logout();
+        $hasOrders = DB::connection('mongodb')->transaction(function () use ($user): bool {
+            $current = $user->newQuery()->findOrFail($user->getKey());
+            abort_if($current->isAdmin(), 403);
+            $hasOrders = app(SalesService::class)->owned(Order::query(), $current)->exists();
+            if ($hasOrders) {
+                $current->forceFill([
+                    'is_active' => false,
+                    'auth_revision' => (string) Str::ulid(),
+                    'remember_token' => Str::random(60),
+                ])->save();
+            } else {
+                $current->delete();
+            }
 
-        $user->delete();
+            return $hasOrders;
+        }, attempts: 5);
+        app(AuditTrail::class)->record($hasOrders ? 'USER_LOCKED' : 'USER_DELETED', $user);
 
         $request->session()->invalidate();
         $request->session()->regenerateToken();

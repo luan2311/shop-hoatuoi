@@ -7,10 +7,14 @@ use App\Http\Requests\AdminProductBrowseRequest;
 use App\Http\Requests\ProductRequest;
 use App\Models\Category;
 use App\Models\Product;
+use App\Services\NoSql\AuditTrail;
+use App\Services\NoSql\Outbox;
+use App\Services\NoSql\ReadCache;
 use App\Services\ProductLifecycle;
 use App\Support\AdminPagination;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
 use MongoDB\BSON\ObjectId;
 use MongoDB\BSON\Regex;
@@ -115,8 +119,10 @@ class ProductController extends Controller
     public function destroy(Product $product)
     {
         $image = $product->image;
-        app(ProductLifecycle::class)->delete($product);
+        app(ProductLifecycle::class)->delete($product,
+            fn (Product $deleted) => $this->writeActivity('admin.product.deleted', $deleted->code));
         $this->removeOwnedImage($image);
+        $this->invalidateProduct($product->code);
 
         if (request()->wantsJson() || request()->ajax()) {
             return response()->json([
@@ -141,12 +147,17 @@ class ProductController extends Controller
 
     private function setSelling(Product $product, bool $selling)
     {
-        $result = DB::connection('mongodb')->getDatabase()->products->updateOne(
-            ['_id' => new ObjectId((string) $product->id)],
-            ['$set' => ['is_selling' => $selling, 'updated_at' => new UTCDateTime], '$inc' => ['lifecycle_revision' => 1]],
-        );
-        abort_if($result->getMatchedCount() !== 1, 409, 'Sản phẩm đã thay đổi. Vui lòng tải lại trang.');
+        $this->writeCatalog(function (array $options) use ($product, $selling): void {
+            $result = DB::connection('mongodb')->getDatabase()->products->updateOne(
+                ['_id' => new ObjectId((string) $product->id)],
+                ['$set' => ['is_selling' => $selling, 'updated_at' => new UTCDateTime], '$inc' => ['lifecycle_revision' => 1]],
+                $options,
+            );
+            abort_if($result->getMatchedCount() !== 1, 409, 'Sản phẩm đã thay đổi. Vui lòng tải lại trang.');
+            $this->writeActivity($selling ? 'admin.product.resumed' : 'admin.product.stopped', $product->code);
+        });
 
+        $this->invalidateProduct($product->code);
         $msg = ($selling ? 'Đã bán lại sản phẩm: ' : 'Đã ngừng bán sản phẩm: ').$product->name.'. Giá, tồn kho và ảnh được giữ nguyên.';
         if (request()->wantsJson() || request()->ajax()) {
             return response()->json([
@@ -174,6 +185,8 @@ class ProductController extends Controller
         $data['price'] = (float) $data['price'];
         $data['stock'] = (int) $data['stock'];
         $oldImage = $product->image;
+        $oldCode = $product->code;
+        $isUpdate = $product->exists;
         $newImage = null;
         try {
             if ($request->hasFile('image')) {
@@ -183,16 +196,18 @@ class ProductController extends Controller
                 }
                 $data['image'] = $newImage;
             }
-            if ($product->exists) {
-                // Compare and write atomically, so another request's image cannot become orphaned.
-                $data['updated_at'] = new UTCDateTime;
-                $result = DB::connection('mongodb')->getDatabase()->products->updateOne(
-                    $this->originalFilter($product), ['$set' => $data],
-                );
-                abort_if($result->getMatchedCount() !== 1, 409, 'Sản phẩm đã thay đổi. Vui lòng tải lại trang.');
-            } else {
-                $product->fill($data)->save();
-            }
+            $this->writeCatalog(function (array $options) use ($product, $data, $oldCode, $isUpdate): void {
+                if ($isUpdate) {
+                    $data['updated_at'] = new UTCDateTime;
+                    $result = DB::connection('mongodb')->getDatabase()->products->updateOne(
+                        $this->originalFilter($product), ['$set' => $data], $options,
+                    );
+                    abort_if($result->getMatchedCount() !== 1, 409, 'Sản phẩm đã thay đổi. Vui lòng tải lại trang.');
+                } else {
+                    (new Product)->fill($data)->save();
+                }
+                $this->writeActivity($isUpdate ? 'admin.product.updated' : 'admin.product.created', $data['code'], $oldCode);
+            });
         } catch (Throwable $exception) {
             if ($newImage) {
                 $this->removeOwnedImage($newImage);
@@ -202,6 +217,46 @@ class ProductController extends Controller
         if ($newImage && $newImage !== $oldImage) {
             $this->removeOwnedImage($oldImage);
         }
+        $this->invalidateProduct($data['code'], $oldCode);
+    }
+
+    private function writeCatalog(callable $write): void
+    {
+        if (! config('nosql.enabled')) {
+            $write([]);
+
+            return;
+        }
+
+        $connection = DB::connection('mongodb');
+        $connection->transaction(fn () => $write(['session' => $connection->getSession()]), attempts: 5);
+    }
+
+    private function invalidateProduct(string $code, ?string $previous = null): void
+    {
+        if (! config('nosql.enabled')) {
+            return;
+        }
+
+        $cache = app(ReadCache::class);
+        $cache->soft(fn () => $cache->invalidate('cache:product:'.$code, ...($previous ? ['cache:product:'.$previous] : [])));
+        $cache->soft(fn () => $cache->invalidateCatalog());
+        $action = match (request()->route()?->getName()) {
+            'admin.products.store' => 'PRODUCT_CREATED',
+            'admin.products.update' => 'PRODUCT_UPDATED',
+            'admin.products.destroy' => 'PRODUCT_DELETED',
+            'admin.products.stop-selling' => 'PRODUCT_STOPPED',
+            'admin.products.resume-selling' => 'PRODUCT_RESUMED',
+            default => 'PRODUCT_CHANGED',
+        };
+        app(AuditTrail::class)->record($action, request()->user(), $code);
+    }
+
+    private function writeActivity(string $kind, string $code, ?string $previous = null): void
+    {
+        app(Outbox::class)->record('admin:'.Str::ulid(), $kind, [
+            'user' => (string) request()->user()->getKey(), 'product' => $code, 'previous' => $previous,
+        ]);
     }
 
     private function originalFilter(Product $product): array

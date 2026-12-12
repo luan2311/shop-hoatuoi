@@ -21,7 +21,10 @@ abstract class ProductTestCase extends TestCase
         if (! extension_loaded('mongodb')) {
             $this->fail('MongoDB extension required for integration tests.');
         }
-        $this->assertSame('mongodb://127.0.0.1:27028', config('database.connections.mongodb.dsn'));
+        $this->assertMatchesRegularExpression(
+            '~^mongodb://127\.0\.0\.1:\d{4,5}/\?(?:directConnection=true&)?replicaSet=tienRS(?:&serverSelectionTimeoutMS=\d+)?$~D',
+            config('database.connections.mongodb.dsn'),
+        );
         $this->testDatabase = 'shop_hoatuoi_an_test_'.bin2hex(random_bytes(8));
         config(['database.connections.mongodb.database' => $this->testDatabase]);
         DB::purge('mongodb');

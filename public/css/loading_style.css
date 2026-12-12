@@ -46,6 +46,11 @@
     }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    #loading-overlay { transition: none; }
+    .loading-spinner .spinner-border { animation: none; }
+}
+
 .loading-text {
     margin-top: 15px;
     color: #537453;

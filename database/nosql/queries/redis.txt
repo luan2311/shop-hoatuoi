@@ -1,0 +1,9 @@
+PING
+GET flower:cache:product:TIEN-DEMO-01
+TTL flower:cache:product:TIEN-DEMO-01
+GET flower:views:product:TIEN-DEMO-01
+HGETALL flower:metrics:cache
+ZREVRANGE flower:bestseller:20261210 0 9 WITHSCORES
+ZREVRANK flower:bestseller:20261210 TIEN-DEMO-01
+SCARD flower:bestseller-events:20261210
+SCAN 0 MATCH flower:cart:* COUNT 50

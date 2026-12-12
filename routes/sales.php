@@ -9,22 +9,22 @@ Route::middleware('auth')->group(function (): void {
     Route::get('/cart', [CartController::class, 'index'])->name('cart.index');
     Route::post('/cart/add', [CartController::class, 'add'])->name('cart.add');
     Route::patch('/cart/items/{code}', [CartController::class, 'update'])->name('cart.update');
-    Route::match(['get', 'delete'], '/cart/items/{code}', [CartController::class, 'remove'])->name('cart.remove');
-    Route::match(['get', 'delete'], '/cart/remove/{code}', [CartController::class, 'remove']);
-    Route::match(['get', 'delete'], '/cart/clear', [CartController::class, 'clear'])->name('cart.clear');
+    Route::delete('/cart/items/{code}', [CartController::class, 'remove'])->name('cart.remove');
+    Route::delete('/cart/remove/{code}', [CartController::class, 'remove']);
+    Route::delete('/cart/clear', [CartController::class, 'clear'])->name('cart.clear');
     Route::delete('/cart', [CartController::class, 'clear']);
 
     // Tương thích các URL từ codebase C# ShopFlower
-    Route::match(['get', 'post'], '/Cart/ThemGioHang', function (Request $request, CartController $controller) {
+    Route::post('/Cart/ThemGioHang', function (Request $request, CartController $controller) {
         $id = $request->input('ms') ?: $request->input('productId') ?: $request->input('product_id');
         $qty = (int) ($request->input('txtSoLuong') ?: $request->input('quantity') ?: 1);
         $request->merge(['product_id' => $id, 'quantity' => $qty]);
 
         return app()->call([$controller, 'add']);
     });
-    Route::match(['get', 'post'], '/Cart/XoaGioHang', [CartController::class, 'remove']);
-    Route::match(['get', 'post'], '/Cart/XoaGioHang_All', [CartController::class, 'clear']);
-    Route::match(['get', 'post'], '/Cart/CapNhatGioHang', function (Request $request, CartController $controller) {
+    Route::post('/Cart/XoaGioHang', [CartController::class, 'remove']);
+    Route::post('/Cart/XoaGioHang_All', [CartController::class, 'clear']);
+    Route::post('/Cart/CapNhatGioHang', function (Request $request, CartController $controller) {
         $code = $request->input('MaSP') ?: $request->input('code');
         $qty = (int) ($request->input('txtSoLuong') ?: $request->input('quantity') ?: 1);
         $request->merge(['quantity' => $qty]);
@@ -36,6 +36,8 @@ Route::middleware('auth')->group(function (): void {
     Route::post('/checkout/voucher', [OrderController::class, 'voucher'])->name('checkout.voucher');
     Route::get('/orders/success', [OrderController::class, 'success'])->name('orders.success');
     Route::get('/account/orders', [OrderController::class, 'index'])->name('orders.index');
+    Route::get('/account/orders/{order}/events', [OrderController::class, 'events'])
+        ->where('order', '[a-fA-F0-9]{24}')->name('orders.events');
     Route::get('/account/orders/{order}', [OrderController::class, 'show'])
         ->where('order', '[a-fA-F0-9]{24}')->name('orders.show');
 });

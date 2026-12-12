@@ -77,6 +77,9 @@
             <h3 style="text-align:center; color:wheat; margin:0; font-weight:700; letter-spacing:1px;">ADMIN</h3>
         </div>
         <ul class="list-unstyled components">
+            <li class="{{ request()->routeIs('admin.nosql') ? 'active' : '' }}">
+                <a href="{{ route('admin.nosql') }}"><i class="fas fa-database"></i> NoSQL Analytics</a>
+            </li>
             <li class="{{ request()->routeIs('admin.dashboard*') ? 'active' : '' }}">
                 <a href="{{ route('admin.dashboard') }}"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
             </li>

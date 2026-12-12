@@ -3,10 +3,11 @@
 namespace Tests\Feature;
 
 use App\Models\Category;
-use App\Models\Order;
 use App\Models\Product;
 use App\Models\Role;
 use App\Models\User;
+use Illuminate\Support\Facades\DB;
+use MongoDB\BSON\UTCDateTime;
 use Tests\Concerns\UsesMongoDatabase;
 use Tests\TestCase;
 
@@ -42,10 +43,13 @@ class AdminDashboardTest extends TestCase
         $admin->roles()->attach($adminRole->id);
 
         Category::create(['name' => 'Hoa Tươi', 'slug' => 'hoa-tuoi']);
+        $this->recordOrder('A', 'Completed', '2026-12-08T17:00:00Z', 700000);
+        $this->recordOrder('B', 'Cancelled', '2026-12-08T18:00:00Z', 100000);
 
         $response = $this->actingAs($admin)->get('/admin/dashboard');
         $response->assertStatus(200);
-        $response->assertViewHas(['totalCategories', 'totalProducts', 'totalOrders', 'totalUsers']);
+        $response->assertViewHas(['totalCategories', 'totalProducts', 'totalUsers']);
+        $response->assertViewHas('totalOrders', 2)->assertViewHas('completedOrders', 1)->assertViewHas('totalRevenue', 700000.0);
     }
 
     public function test_admin_can_fetch_revenue_chart_data(): void
@@ -59,8 +63,36 @@ class AdminDashboardTest extends TestCase
         $response->assertJsonStructure([
             'success',
             'data' => [
-                '*' => ['date', 'revenue']
-            ]
+                '*' => ['date', 'revenue'],
+            ],
+        ]);
+    }
+
+    public function test_revenue_buckets_completed_orders_by_vietnam_day(): void
+    {
+        $admin = User::factory()->create();
+        $admin->roles()->attach(Role::create(['name' => 'Admin', 'description' => 'Quản trị'])->id);
+        $this->recordOrder('A', 'Completed', '2026-12-08T16:59:59Z', 100000);
+        $this->recordOrder('B', 'Completed', '2026-12-08T17:00:00Z', 700000);
+        $this->recordOrder('C', 'Cancelled', '2026-12-08T17:00:00Z', 500000);
+
+        $this->actingAs($admin)->getJson('/admin/dashboard/revenue-data?fromDate=2026-12-08&toDate=2026-12-10')
+            ->assertOk()->assertExactJson(['success' => true, 'data' => [
+                ['date' => '08/12/2026', 'revenue' => 100000],
+                ['date' => '09/12/2026', 'revenue' => 700000],
+                ['date' => '10/12/2026', 'revenue' => 0],
+            ]]);
+    }
+
+    private function recordOrder(string $suffix, string $status, string $createdAt, int $amount): void
+    {
+        DB::connection('mongodb')->getDatabase()->orders->insertOne([
+            'order_code' => 'HD-DASH-'.$suffix,
+            'customer' => ['name' => 'Test Customer', 'phone' => '0901234567', 'address' => 'Test address'],
+            'items' => [],
+            'created_at' => new UTCDateTime(new \DateTimeImmutable($createdAt)),
+            'total_amount' => $amount,
+            'status' => $status,
         ]);
     }
 

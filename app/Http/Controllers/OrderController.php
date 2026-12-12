@@ -4,13 +4,19 @@ namespace App\Http\Controllers;
 
 use App\Http\Requests\OrderRequest;
 use App\Models\Order;
+use App\Services\NoSql\AuditTrail;
+use App\Services\NoSql\Bridge;
+use App\Services\NoSql\OrderStatusStream;
 use App\Services\SalesService;
+use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
 use Illuminate\View\View;
+use Symfony\Component\HttpFoundation\StreamedResponse;
 
 class OrderController extends Controller
 {
@@ -79,10 +85,46 @@ class OrderController extends Controller
         return view('orders.index', compact('orders'));
     }
 
+    public function events(Request $request, string $order, OrderStatusStream $stream): StreamedResponse
+    {
+        abort_unless(config('nosql.enabled'), 404);
+        $viewer = $request->user();
+        $query = $viewer->isAdmin() ? Order::query() : $this->sales->owned(Order::query(), $viewer);
+
+        return $stream->response($this->visibleOrder($query, $request, $order), $viewer);
+    }
+
     public function show(Request $request, string $order): View
     {
-        $order = $this->sales->owned(Order::query(), $request->user())->findOrFail($order);
+        $order = $this->visibleOrder($this->sales->owned(Order::query(), $request->user()), $request, $order);
 
-        return view('orders.show', compact('order'));
+        $timeline = [];
+        $timelineUnavailable = false;
+        if (config('nosql.strict_srs')) {
+            try {
+                $history = app(Bridge::class)->call('cassandra.order', ['order' => $order->order_code]);
+                $previous = null;
+                foreach (array_reverse($history) as $event) {
+                    $timeline[] = ['at' => $event['at'], 'previous' => $previous, 'status' => $event['status']];
+                    $previous = $event['status'];
+                }
+            } catch (\Throwable $error) {
+                $timelineUnavailable = true;
+                logger()->warning('Không tải được lịch sử trạng thái đơn.', ['type' => $error::class]);
+            }
+        }
+
+        return view('orders.show', compact('order', 'timeline', 'timelineUnavailable'));
+    }
+
+    private function visibleOrder(Builder $query, Request $request, string $id): Order
+    {
+        try {
+            return $query->findOrFail($id);
+        } catch (ModelNotFoundException $exception) {
+            app(AuditTrail::class)->record('ACCESS_DENIED', $request->user(), $request->route()?->getName(), 'FAILED');
+
+            throw $exception;
+        }
     }
 }

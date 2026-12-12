@@ -1,3 +1,20 @@
+# Bàn giao NoSQL trên Windows
+
+Clone nhánh `feat/nosql-srs-completion`. Cài Docker Desktop, PowerShell 7.4+, PHP 8.3 có extension MongoDB, Composer và Node/npm. Trong thư mục dự án chạy:
+
+```powershell
+git clone --branch feat/nosql-srs-completion https://github.com/luan2311/shop-hoatuoi.git
+Set-Location shop-hoatuoi
+pwsh -NoProfile -File scripts/handoff/SETUP.ps1
+pwsh -NoProfile -File scripts/handoff/START_DEMO.ps1
+```
+
+Mở `http://127.0.0.1:28107/`. Tài khoản `academic_admin` và `academic_01` dùng mật khẩu do máy sinh trong `.runtime/flower-handoff-member/private.env`. Script setup kiểm checksum và nhập cả bốn tệp native vào một stack riêng.
+
+Xem [hướng dẫn nhập và kết nối](database/handoff/README_IMPORT_VI.md). Các bài thực hành nằm trong [catalog native](database/nosql/queries/handoff). Kiểm tra hồ sơ bằng `scripts/handoff/VERIFY_DATA.ps1`. Chạy `scripts/handoff/STOP_DEMO.ps1` từ cửa sổ khác để dừng đúng stack và giữ volume.
+
+Nghiệm thu học thuật và máy độc lập còn chờ. Xem trạng thái và sáu tiêu chí kỹ thuật còn mở trong [biên bản nghiệm thu](docs/nosql/NOSQL_FINAL_ACCEPTANCE.md).
+
 # 🌸 Shop Hoa Tươi – Website Thương Mại Điện Tử Hoa Tươi (Laravel & MongoDB)
 
 [![Laravel](https://img.shields.io/badge/Laravel-13.x%20%2F%2012.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)

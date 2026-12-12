@@ -297,9 +297,21 @@
 
 <div class="d-flex justify-content-between align-items-center mb-3">
     <form action="{{ route('admin.users.index') }}" method="GET" class="form-inline">
+        <label for="account-role" class="sr-only">Vai trò</label>
+        <select id="account-role" name="role" class="form-control mr-2">
+            <option value="">Mọi vai trò</option>
+            <option value="Admin" @selected(request('role') === 'Admin')>Quản trị viên</option>
+            <option value="User" @selected(request('role') === 'User')>Khách hàng</option>
+        </select>
+        <label for="account-active" class="sr-only">Trạng thái</label>
+        <select id="account-active" name="active" class="form-control mr-2">
+            <option value="">Mọi trạng thái</option>
+            <option value="1" @selected(request('active') === '1')>Đang hoạt động</option>
+            <option value="0" @selected(request('active') === '0')>Đã khóa</option>
+        </select>
         <input type="hidden" name="per_page" value="{{ request('per_page', 10) }}">
         <div class="form-group">
-            <input type="text" name="searchString" value="{{ request('searchString', request('q')) }}" class="form-control" placeholder="Tìm theo tên đăng nhập hoặc email..." />
+            <input type="text" name="searchString" value="{{ request('searchString', request('q')) }}" class="form-control" aria-label="Tìm tài khoản theo tên đăng nhập hoặc email" placeholder="Tìm theo tên đăng nhập hoặc email..." />
         </div>
         <button type="submit" class="btn btn-primary ml-2">Tìm kiếm</button>
         @if(request('searchString') || request('q'))
@@ -346,6 +358,7 @@
                         </td>
                         <td>{{ $item->created_at ? $item->created_at->format('d/m/Y') : '—' }}</td>
                         <td>
+                            <a class="btn btn-sm btn-outline-secondary mr-1" href="{{ route('admin.users.edit', $item) }}">Sửa</a>
                             @if ($isSelf)
                                 <span class="badge badge-info px-2 py-1" title="Tài khoản hiện tại của bạn">
                                     <i class="fas fa-user-circle mr-1"></i>Bạn

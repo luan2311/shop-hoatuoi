@@ -140,16 +140,21 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.3px;
-            padding: 14px 16px;
+            padding: 12px 10px;
             border-bottom: 2px solid #dee2e6;
             vertical-align: middle;
             white-space: nowrap;
         }
         .table-orders tbody td {
-            padding: 16px;
+            padding: 12px 10px;
             font-size: 14px;
             vertical-align: middle;
             border-bottom: 1px solid #f0f0f0;
+        }
+        .table-orders .order-actions .btn {
+            display: block;
+            width: max-content;
+            margin: 4px auto;
         }
         .table-orders tbody tr:hover {
             background-color: #fafcfb;
@@ -517,9 +522,9 @@
                                                 </td>
 
                                                 <!-- Nút thao tác -->
-                                                <td class="text-center" style="white-space: nowrap;">
+                                                <td class="text-center order-actions">
                                                     <a href="{{ route('orders.show', $order->id) }}"
-                                                       class="btn btn-outline-success btn-sm me-1"
+                                                       class="btn btn-outline-success btn-sm"
                                                        style="font-size: small; border-radius: 8px;"
                                                        title="Xem chi tiết hóa đơn">
                                                         <i class="fa fa-eye me-1"></i>Chi tiết

@@ -4,7 +4,7 @@ namespace Tests\Feature\Products;
 
 use App\Models\Product;
 use Database\Seeders\DatabaseSeeder;
-use Illuminate\Database\QueryException;
+use MongoDB\Driver\Exception\BulkWriteException;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Storage;
@@ -15,8 +15,7 @@ class PreMergeReviewTest extends ProductTestCase
 {
     public function test_group_seeder_preserves_existing_renamed_catalog(): void
     {
-        $this->assertSame(':memory:', config('database.connections.sqlite.database'));
-        $this->artisan('migrate', ['--database' => 'sqlite', '--path' => 'database/migrations', '--force' => true])->assertSuccessful();
+        DB::connection('mongodb')->getDatabase()->users->createIndex(['email' => 1], ['unique' => true]);
         $category = $this->category(['slug' => 'renamed']);
         $product = $this->product($category, ['code' => 'PVN297', 'price' => 123]);
         $before = $product->fresh()->getAttributes();
@@ -24,12 +23,12 @@ class PreMergeReviewTest extends ProductTestCase
         $this->assertEquals($before, $product->fresh()->getAttributes());
         $this->assertSame('renamed', $category->fresh()->slug);
         $this->assertSame(7, Product::count());
-        // Shared Auth seed remains non-idempotent; confirm its failure does not replace catalog data.
+        // The legacy group seeder is rejected by the production-equivalent MongoDB user uniqueness rule.
         try {
             $this->seed(DatabaseSeeder::class);
-            $this->fail('Expected existing SQL role unique constraint to reject repeated group seed.');
-        } catch (QueryException $exception) {
-            $this->assertStringContainsString('UNIQUE constraint failed: roles.name', $exception->getMessage());
+            $this->fail('Expected the unique MongoDB user email index to reject repeated group seed.');
+        } catch (BulkWriteException $exception) {
+            $this->assertSame(11000, $exception->getCode());
         }
         $this->assertEquals($before, $product->fresh()->getAttributes());
     }

@@ -23,6 +23,9 @@
 /storage/pail
 /vendor
 /.runtime/
+/vendor-runtime/
+/.env.nosql.local
+/database/nosql/bridge/__pycache__/
 _ide_helper.php
 Homestead.json
 Homestead.yaml

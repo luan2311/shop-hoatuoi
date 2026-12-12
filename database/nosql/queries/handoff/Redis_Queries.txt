@@ -1,0 +1,51 @@
+# Dán từng bài. Các bài ghi chỉ dành cho môi trường QA cô lập.
+
+# R01 PASS
+GET flower:academic:views:product:AC-PVN297
+
+# R02 PASS
+# HSET flower:query-fixture:PRACTICE_RUN:metrics hit 5 miss 2
+# EXPIRE flower:query-fixture:PRACTICE_RUN:metrics 300
+# HGETALL flower:query-fixture:PRACTICE_RUN:metrics
+
+# R03 PASS
+# RPUSH flower:query-fixture:PRACTICE_RUN:pack HD1 HD2
+# EXPIRE flower:query-fixture:PRACTICE_RUN:pack 300
+# LPOP flower:query-fixture:PRACTICE_RUN:pack
+# LRANGE flower:query-fixture:PRACTICE_RUN:pack 0 -1
+
+# R04 PASS
+# SADD flower:query-fixture:PRACTICE_RUN:fans KH1 KH1 KH2
+# EXPIRE flower:query-fixture:PRACTICE_RUN:fans 300
+# SMEMBERS flower:query-fixture:PRACTICE_RUN:fans
+
+# R05 PASS
+# SET flower:query-fixture:PRACTICE_RUN:product demo EX 180
+# TTL flower:query-fixture:PRACTICE_RUN:product
+
+# R06 PASS
+# INCR flower:query-fixture:PRACTICE_RUN:views
+# EXPIRE flower:query-fixture:PRACTICE_RUN:views 300
+# INCR flower:query-fixture:PRACTICE_RUN:views
+
+# R07 PASS
+# MULTI
+# INCR flower:query-fixture:PRACTICE_RUN:views
+# HSET flower:query-fixture:PRACTICE_RUN:audit processed 1
+# EXPIRE flower:query-fixture:PRACTICE_RUN:audit 300
+# EXEC
+
+# R08 PASS
+# EVAL "if redis.call('GET',KEYS[1]) == ARGV[1] then return redis.call('DEL',KEYS[1]) end return 0" 1 flower:query-fixture:PRACTICE_RUN:product newer
+# EVAL "if redis.call('GET',KEYS[1]) == ARGV[1] then return redis.call('DEL',KEYS[1]) end return 0" 1 flower:query-fixture:PRACTICE_RUN:product demo
+# EXISTS flower:query-fixture:PRACTICE_RUN:product
+
+# R09 PASS
+ZRANGE flower:academic:bestseller:20261211 0 4 REV WITHSCORES
+ZREVRANK flower:academic:bestseller:20261211 AC-PVN297
+
+# R10 PASS
+# # A
+# SUBSCRIBE flower:query-fixture:PRACTICE_RUN:notice
+# # B
+# PUBLISH flower:query-fixture:PRACTICE_RUN:notice order-changed

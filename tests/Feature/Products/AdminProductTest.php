@@ -25,7 +25,8 @@ class AdminProductTest extends ProductTestCase
             ->assertRedirect('/admin/products');
         $product = Product::where('code', 'SP999')->firstOrFail();
         $this->assertSame(20, $product->stock);
-        $this->assertSame(500000.0, $product->price);
+        $this->assertSame(500000, $product->price);
+        $this->assertSame(500000.0, $product->getRawOriginal('price'));
         $this->assertSame('LH001', $product->category['code']);
         $this->assertSame($category->id, $product->categoryRecord->id);
         $this->assertNull($product->getAttribute('is_admin'));
@@ -40,7 +41,7 @@ class AdminProductTest extends ProductTestCase
         $updated = $product->fresh();
         $this->assertSame('Tên mới', $updated->name);
         $this->assertSame($product->slug, $updated->slug);
-        $this->assertSame(0.0, $updated->price);
+        $this->assertSame(0, $updated->price);
         Storage::disk('public')->assertMissing($oldImage);
         Storage::disk('public')->assertExists($updated->image);
         unset($data['image']);
@@ -85,7 +86,7 @@ class AdminProductTest extends ProductTestCase
         $category = $this->category();
         $existing = $this->product($category, ['code' => 'SP999']);
         $this->actingAs($this->actor());
-        $this->postJson('/admin/products', [])->assertUnprocessable()->assertJsonValidationErrors(['code', 'name', 'price', 'stock', 'category_id', 'status', 'image']);
+        $this->postJson('/admin/products', [])->assertUnprocessable()->assertJsonValidationErrors(['name', 'slug', 'price', 'stock', 'category_id', 'status', 'image']);
         $this->postJson('/admin/products', ['name' => ['bad'], 'code' => ['bad']])->assertUnprocessable()->assertJsonValidationErrors(['name', 'code']);
         $payload = $this->payload($category->id);
         $payload['slug'] = $existing->slug;

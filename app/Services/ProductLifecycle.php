@@ -111,10 +111,10 @@ class ProductLifecycle
         return $known && ! $unresolved ? false : null;
     }
 
-    public function delete(Product $product): void
+    public function delete(Product $product, ?callable $afterDelete = null): void
     {
         try {
-            DB::connection('mongodb')->transaction(function () use ($product): void {
+            DB::connection('mongodb')->transaction(function () use ($product, $afterDelete): void {
                 $current = Product::findOrFail($product->id);
                 abort_if($current->image !== $product->image
                     || $current->updated_at != $product->updated_at, 409, 'Sản phẩm đã thay đổi. Vui lòng tải lại trang.');
@@ -123,6 +123,9 @@ class ProductLifecycle
                     throw ValidationException::withMessages(['product' => $reason]);
                 }
                 $current->delete();
+                if ($afterDelete) {
+                    $afterDelete($current);
+                }
             }, attempts: 5);
         } catch (ValidationException $exception) {
             throw $exception;

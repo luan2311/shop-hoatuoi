@@ -4,6 +4,8 @@ namespace App\Http\Controllers\Auth;
 
 use App\Http\Controllers\Controller;
 use App\Http\Requests\Auth\LoginRequest;
+use App\Services\NoSql\AuditTrail;
+use App\Services\NoSql\SecureState;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -27,6 +29,7 @@ class AuthenticatedSessionController extends Controller
         $request->authenticate();
 
         $request->session()->regenerate();
+        app(SecureState::class)->start($request, $request->user());
 
         if ($request->user() && ! $request->user()->isActive()) {
             Auth::guard('web')->logout();
@@ -48,7 +51,7 @@ class AuthenticatedSessionController extends Controller
         )) {
             if ($request->filled('returnUrl')) {
                 $returnUrl = $request->input('returnUrl');
-                if (! str_starts_with($returnUrl, 'http://') && ! str_starts_with($returnUrl, 'https://') && ! str_contains($returnUrl, 'dashboard')) {
+                if ($this->localPath($returnUrl) && ! str_contains($returnUrl, 'dashboard')) {
                     return redirect($returnUrl);
                 }
             }
@@ -60,12 +63,12 @@ class AuthenticatedSessionController extends Controller
 
         if ($request->filled('returnUrl')) {
             $returnUrl = $request->input('returnUrl');
-            if (! str_starts_with($returnUrl, 'http://') && ! str_starts_with($returnUrl, 'https://')) {
+            if ($this->localPath($returnUrl)) {
                 return redirect($returnUrl);
             }
         }
 
-        return redirect()->intended(route('dashboard', absolute: false));
+        return redirect()->intended(route('home', absolute: false));
     }
 
     /**
@@ -73,6 +76,8 @@ class AuthenticatedSessionController extends Controller
      */
     public function destroy(Request $request): RedirectResponse
     {
+        app(SecureState::class)->forget($request, $request->user());
+        app(AuditTrail::class)->record('LOGOUT', $request->user());
         Auth::guard('web')->logout();
 
         $request->session()->invalidate();
@@ -80,5 +85,11 @@ class AuthenticatedSessionController extends Controller
         $request->session()->regenerateToken();
 
         return redirect('/');
+    }
+
+    private function localPath(mixed $path): bool
+    {
+        return is_string($path) && str_starts_with($path, '/') && ! str_starts_with($path, '//')
+            && ! str_contains($path, '\\') && ! preg_match('/[\x00-\x20\x7f]/', $path);
     }
 }

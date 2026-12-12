@@ -64,6 +64,22 @@
                 <div class="category-products products-view products-view-grid list_hover_pro">
                     <!-- Quick Sort Toolbar ported từ tat_ca_san_pham.cshtml -->
                     <div class="filter-containers mb-4">
+                        <form method="GET" action="{{ route('products.index') }}" class="d-flex flex-wrap align-items-end gap-2 mb-3">
+                            @foreach (['category_slug', 'category_id', 'q', 'sort'] as $key)
+                                @if (request()->filled($key))
+                                    <input type="hidden" name="{{ $key }}" value="{{ request($key) }}">
+                                @endif
+                            @endforeach
+                            <div>
+                                <label for="min-price">Giá từ (đ)</label>
+                                <input class="form-control" type="number" min="0" id="min-price" name="min_price" value="{{ request('min_price') }}">
+                            </div>
+                            <div>
+                                <label for="max-price">Giá đến (đ)</label>
+                                <input class="form-control" type="number" min="0" id="max-price" name="max_price" value="{{ request('max_price') }}">
+                            </div>
+                            <button type="submit" class="btn btn-outline-secondary">Lọc giá</button>
+                        </form>
                         <div class="sort-cate clearfix">
                             <div class="sort-cate-right d-flex align-items-center flex-wrap gap-2">
                                 <h3 class="mb-0 d-flex align-items-center me-2 text-secondary" style="font-size: 14px; font-weight: 600;">

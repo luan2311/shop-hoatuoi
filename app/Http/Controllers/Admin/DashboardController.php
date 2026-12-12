@@ -5,16 +5,21 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Models\Category;
 use App\Models\Order;
-use App\Models\OrderDetail;
 use App\Models\Product;
 use App\Models\User;
-use Carbon\Carbon;
+use Carbon\CarbonImmutable;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Validation\ValidationException;
+use MongoDB\BSON\UTCDateTime;
 
 class DashboardController extends Controller
 {
+    private const REVENUE_TIMEZONE = 'Asia/Ho_Chi_Minh';
+
+    private const REVENUE_AMOUNT = ['$ifNull' => ['$total', '$total_amount', 0]];
+
     /**
      * Display the main admin dashboard view.
      */
@@ -27,7 +32,12 @@ class DashboardController extends Controller
 
         // Thống kê doanh thu và đơn hoàn thành (tương tự Dashboard C# ASP.NET MVC 5)
         $completedOrders = Order::where('status', 'Completed')->count();
-        $totalRevenue = (float) (Order::where('status', 'Completed')->sum('total_amount') ?: Order::where('status', 'Completed')->sum('total'));
+        $orders = DB::connection('mongodb')->getDatabase()->selectCollection('orders');
+        $revenue = $orders->aggregate([
+            ['$match' => ['status' => 'Completed']],
+            ['$group' => ['_id' => null, 'revenue' => ['$sum' => self::REVENUE_AMOUNT]]],
+        ])->toArray();
+        $totalRevenue = (float) ($revenue[0]['revenue'] ?? 0);
 
         // Đơn hàng gần đây
         $recentOrders = Order::with('user')->latest()->take(10)->get();
@@ -37,9 +47,6 @@ class DashboardController extends Controller
         $topSellingProducts = collect();
         try {
             $ordersForStats = Order::where('status', 'Completed')->get();
-            if ($ordersForStats->isEmpty()) {
-                $ordersForStats = Order::all();
-            }
 
             $productSales = [];
             foreach ($ordersForStats as $ord) {
@@ -48,7 +55,7 @@ class DashboardController extends Controller
                     $qty = (int) ($it['quantity'] ?? 1);
                     $price = (float) ($it['subtotal'] ?? (($it['price'] ?? 0) * $qty));
 
-                    if (!isset($productSales[$pName])) {
+                    if (! isset($productSales[$pName])) {
                         $productSales[$pName] = [
                             'product_name' => $pName,
                             'quantity' => 0,
@@ -63,21 +70,10 @@ class DashboardController extends Controller
             $topSellingProducts = collect($productSales)
                 ->sortByDesc('total_amount')
                 ->take(3)
-                ->map(fn ($p) => (object)$p)
+                ->map(fn ($p) => (object) $p)
                 ->values();
         } catch (\Throwable $e) {
             $topSellingProducts = collect();
-        }
-
-        // Nếu chưa có đơn hàng, lấy các sản phẩm tiêu biểu mẫu
-        if ($topSellingProducts->isEmpty() && $totalProducts > 0) {
-            $topSellingProducts = Product::take(3)->get()->map(function ($prod) {
-                return (object) [
-                    'product_name' => $prod->name,
-                    'quantity' => 5,
-                    'total_amount' => (float) $prod->price * 5,
-                ];
-            });
         }
 
         $categoriesWithCounts = Category::take(6)->get()->map(function ($cat) {
@@ -89,7 +85,10 @@ class DashboardController extends Controller
             return $cat;
         });
 
+        $today = CarbonImmutable::today(self::REVENUE_TIMEZONE);
+
         return view('admin.dashboard', compact(
+            'today',
             'totalCategories',
             'totalProducts',
             'totalOrders',
@@ -103,58 +102,44 @@ class DashboardController extends Controller
         ));
     }
 
-    /**
-     * Get revenue chart data by date range for Chart.js.
-     * Ported from C# DashboardController.GetRevenueData
-     */
+    /** Get completed-order revenue by creation date in Vietnam local time. */
     public function getRevenueData(Request $request): JsonResponse
     {
-        try {
-            $startDate = $request->filled('fromDate')
-                ? Carbon::parse($request->input('fromDate'))->startOfDay()
-                : Carbon::today()->subDays(30)->startOfDay();
-
-            $endDate = $request->filled('toDate')
-                ? Carbon::parse($request->input('toDate'))->endOfDay()
-                : Carbon::today()->endOfDay();
-
-            if ($startDate->gt($endDate)) {
-                $temp = $startDate;
-                $startDate = $endDate->copy()->startOfDay();
-                $endDate = $temp->copy()->endOfDay();
-            }
-
-            // Lấy tất cả đơn hàng completed trong khoảng ngày
-            $orders = Order::where('status', 'Completed')
-                ->whereBetween('created_at', [$startDate, $endDate])
-                ->get(['created_at', 'total', 'total_amount']);
-
-            // Nhóm theo ngày dd/MM/yyyy
-            $grouped = $orders->groupBy(function ($order) {
-                return $order->created_at->format('d/m/Y');
-            });
-
-            $chartData = [];
-            $current = $startDate->copy();
-            while ($current->lte($endDate)) {
-                $dateKey = $current->format('d/m/Y');
-                $ordersOnDate = $grouped->get($dateKey, collect());
-                $chartData[] = [
-                    'date' => $dateKey,
-                    'revenue' => (float) $ordersOnDate->sum(fn ($o) => (float) ($o->total ?? $o->total_amount ?? 0)),
-                ];
-                $current->addDay();
-            }
-
-            return response()->json([
-                'success' => true,
-                'data' => $chartData,
-            ]);
-        } catch (\Throwable $e) {
-            return response()->json([
-                'success' => false,
-                'message' => $e->getMessage(),
-            ], 500);
+        $dates = $request->validate([
+            'fromDate' => ['nullable', 'date_format:Y-m-d'],
+            'toDate' => ['nullable', 'date_format:Y-m-d'],
+        ]);
+        $today = CarbonImmutable::today(self::REVENUE_TIMEZONE);
+        $start = isset($dates['fromDate']) ? $today->setDateFrom($dates['fromDate']) : $today->subDays(30);
+        $end = isset($dates['toDate']) ? $today->setDateFrom($dates['toDate']) : $today;
+        if ($start->gt($end)) {
+            [$start, $end] = [$end, $start];
         }
+        if ($end->gt($start->addDays(365))) {
+            throw ValidationException::withMessages(['toDate' => 'Khoảng thời gian không được vượt quá 365 ngày.']);
+        }
+
+        $rows = DB::connection('mongodb')->getDatabase()->selectCollection('orders')->aggregate([
+            ['$match' => ['status' => 'Completed', 'created_at' => [
+                '$gte' => new UTCDateTime($start),
+                '$lt' => new UTCDateTime($end->addDay()),
+            ]]],
+            ['$group' => [
+                '_id' => ['$dateToString' => ['date' => '$created_at', 'format' => '%d/%m/%Y', 'timezone' => self::REVENUE_TIMEZONE]],
+                'revenue' => ['$sum' => self::REVENUE_AMOUNT],
+            ]],
+        ]);
+        $revenueByDay = [];
+        foreach ($rows as $row) {
+            $revenueByDay[$row['_id']] = (float) $row['revenue'];
+        }
+
+        $series = [];
+        for ($day = $start; $day->lte($end); $day = $day->addDay()) {
+            $date = $day->format('d/m/Y');
+            $series[] = ['date' => $date, 'revenue' => $revenueByDay[$date] ?? 0];
+        }
+
+        return response()->json(['success' => true, 'data' => $series]);
     }
 }

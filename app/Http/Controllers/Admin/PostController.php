@@ -4,10 +4,10 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\Post;
+use App\Services\NoSql\AuditTrail;
 use App\Support\AdminPagination;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Illuminate\View\View;
 
@@ -19,8 +19,8 @@ class PostController extends Controller
         $search = $request->input('searchString') ?? $request->input('q');
         $query = Post::query();
 
-        if (!empty($search)) {
-            $escaped = '%' . addcslashes($search, '\\%_') . '%';
+        if (! empty($search)) {
+            $escaped = '%'.addcslashes($search, '\\%_').'%';
             $query->where('title', 'like', $escaped);
         }
 
@@ -48,7 +48,7 @@ class PostController extends Controller
         $thumbnailName = null;
         if ($request->hasFile('thumbnail')) {
             $file = $request->file('thumbnail');
-            $thumbnailName = time() . '_' . $file->getClientOriginalName();
+            $thumbnailName = time().'_'.$file->getClientOriginalName();
             $file->move(public_path('images'), $thumbnailName);
         }
 
@@ -56,19 +56,20 @@ class PostController extends Controller
         $lastPost = Post::where('code', 'regex', '/^TT\d+/i')->orderBy('code', 'desc')->first();
         $nextNum = 1;
         if ($lastPost && preg_match('/^TT(\d+)/i', $lastPost->code, $m)) {
-            $nextNum = (int)$m[1] + 1;
+            $nextNum = (int) $m[1] + 1;
         }
-        $code = 'TT' . str_pad((string)$nextNum, 3, '0', STR_PAD_LEFT);
+        $code = 'TT'.str_pad((string) $nextNum, 3, '0', STR_PAD_LEFT);
 
-        Post::create([
+        $post = Post::create([
             'code' => $code,
             'title' => $request->input('title'),
-            'slug' => Str::slug($request->input('title')) . '-' . time(),
+            'slug' => Str::slug($request->input('title')).'-'.time(),
             'summary' => Str::limit(strip_tags($request->input('content')), 180),
             'content' => $request->input('content'),
             'thumbnail' => $thumbnailName,
             'published_at' => now(),
         ]);
+        app(AuditTrail::class)->record('POST_CREATED', $request->user(), (string) $post->getKey());
 
         return redirect()->route('admin.posts.index')->with('success', 'Tạo tin tức mới thành công!');
     }
@@ -92,12 +93,13 @@ class PostController extends Controller
 
         if ($request->hasFile('thumbnail')) {
             $file = $request->file('thumbnail');
-            $thumbnailName = time() . '_' . $file->getClientOriginalName();
+            $thumbnailName = time().'_'.$file->getClientOriginalName();
             $file->move(public_path('images'), $thumbnailName);
             $post->thumbnail = $thumbnailName;
         }
 
         $post->save();
+        app(AuditTrail::class)->record('POST_UPDATED', $request->user(), (string) $post->getKey());
 
         return redirect()->route('admin.posts.index')->with('success', 'Cập nhật tin tức thành công!');
     }
@@ -105,6 +107,7 @@ class PostController extends Controller
     public function destroy(Post $post): RedirectResponse
     {
         $post->delete();
+        app(AuditTrail::class)->record('POST_DELETED', request()->user(), (string) $post->getKey());
 
         return redirect()->route('admin.posts.index')->with('success', 'Đã xóa tin tức thành công!');
     }

@@ -16,7 +16,7 @@
                                 </h1>
 
                                 <p class="text-muted text-center small mb-4">
-                                    Vui lòng nhập địa chỉ email bạn đã đăng ký. Hệ thống sẽ gửi cho bạn liên kết khôi phục mật khẩu.
+                                    Vui lòng nhập email bạn đã đăng ký. Hệ thống sẽ gửi {{ config('nosql.strict_srs') ? 'mã xác nhận qua email' : 'liên kết khôi phục mật khẩu' }}.
                                 </p>
 
                                 @if (session('status'))
@@ -58,7 +58,7 @@
 
                                     <div class="pull-xs-left mb-3">
                                         <button type="submit" class="btn btn-primary btn-style text-uppercase">
-                                            GỬI LIÊN KẾT ĐẶT LẠI MẬT KHẨU
+                                            {{ config('nosql.strict_srs') ? 'GỬI MÃ XÁC NHẬN' : 'GỬI LIÊN KẾT ĐẶT LẠI MẬT KHẨU' }}
                                         </button>
                                     </div>
 
@@ -73,6 +73,19 @@
                                         </div>
                                     </div>
                                 </form>
+                                @if (config('nosql.strict_srs') && session('password_otp_email'))
+                                    <form method="POST" action="{{ route('password.otp') }}" class="mt-4">
+                                        @csrf
+                                        <input type="hidden" name="email" value="{{ session('password_otp_email') }}">
+                                        <label for="reset-otp" class="form-label">Mã xác nhận 6 số</label>
+                                        <input id="reset-otp" class="form-control mb-3" name="otp" inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" maxlength="6" required>
+                                        <label for="reset-new-password" class="form-label">Mật khẩu mới</label>
+                                        <input id="reset-new-password" class="form-control mb-3" type="password" name="password" autocomplete="new-password" required>
+                                        <label for="reset-confirm-password" class="form-label">Nhập lại mật khẩu</label>
+                                        <input id="reset-confirm-password" class="form-control mb-3" type="password" name="password_confirmation" autocomplete="new-password" required>
+                                        <button type="submit" class="btn btn-primary">Đặt lại mật khẩu</button>
+                                    </form>
+                                @endif
                             </div>
                         </div>
                     </div>

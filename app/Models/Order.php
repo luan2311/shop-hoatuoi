@@ -10,7 +10,7 @@ class Order extends Model
 
     protected $fillable = [
         'order_code', 'checkout_key', 'user_id', 'customer', 'items', 'total_amount',
-        'status', 'payment_method', 'order_date', 'subtotal_amount', 'discount_amount', 'voucher_code',
+        'status', 'payment_method', 'order_date', 'subtotal_amount', 'discount_amount', 'voucher_code', 'voucher_reserved',
     ];
 
     const STATUSES = ['Pending', 'Processing', 'Shipped', 'Completed', 'Cancelled'];
@@ -33,7 +33,7 @@ class Order extends Model
 
     protected function casts(): array
     {
-        return ['order_date' => 'datetime'];
+        return ['order_date' => 'datetime', 'completed_at' => 'datetime'];
     }
 
     public function getTotalAttribute(): int|float

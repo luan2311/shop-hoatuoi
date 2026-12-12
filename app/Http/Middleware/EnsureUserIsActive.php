@@ -2,6 +2,7 @@
 
 namespace App\Http\Middleware;
 
+use App\Services\NoSql\SecureState;
 use Closure;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
@@ -15,7 +16,12 @@ class EnsureUserIsActive
      */
     public function handle(Request $request, Closure $next): Response
     {
-        if (Auth::check() && ! Auth::user()->isActive()) {
+        $user = $request->user();
+        $strict = config('nosql.strict_srs');
+        if ($user && (! $user->isActive() || ($strict && (
+            $request->session()->get('auth_revision') !== (string) ($user->auth_revision ?? '')
+            || app(SecureState::class)->revoked($request)
+        )))) {
             Auth::guard('web')->logout();
 
             $request->session()->invalidate();
@@ -24,6 +30,10 @@ class EnsureUserIsActive
             return redirect()->route('login')->withErrors([
                 'email' => 'Tài khoản của bạn đã bị vô hiệu hóa. Vui lòng liên hệ quản trị viên để biết thêm chi tiết.',
             ]);
+        }
+
+        if ($user && $strict) {
+            app(SecureState::class)->track($request, $user);
         }
 
         return $next($request);

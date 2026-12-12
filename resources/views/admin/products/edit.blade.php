@@ -3,6 +3,9 @@
 @section('title', 'Chỉnh sửa sản phẩm')
 
 @section('content')
+@php
+    $oldScalar = static fn (string $key, mixed $fallback = '') => is_scalar($value = old($key, $fallback)) ? $value : $fallback;
+@endphp
 <x-admin.confirm-modal />
 <div class="card p-4 border-0 shadow-sm" style="display: block; border-radius: 8px;">
     <h2>Chỉnh sửa sản phẩm</h2>
@@ -28,7 +31,7 @@
         <div class="form-group row">
             <label for="name" class="col-md-2 col-form-label">Tên sản phẩm <span class="text-danger">*</span></label>
             <div class="col-md-10">
-                <input type="text" name="name" id="name" class="form-control" value="{{ old('name', $product->name) }}" required />
+                <input type="text" name="name" id="name" class="form-control" value="{{ $oldScalar('name', $product->name) }}" required />
                 @error('name') <span class="text-danger small">{{ $message }}</span> @enderror
             </div>
         </div>
@@ -45,7 +48,7 @@
         <div class="form-group row">
             <label for="price" class="col-md-2 col-form-label">Giá bán (VNĐ) <span class="text-danger">*</span></label>
             <div class="col-md-10">
-                <input type="number" name="price" id="price" class="form-control" min="1" value="{{ old('price', (int)$product->price) }}" required />
+                <input type="number" name="price" id="price" class="form-control" min="1" value="{{ $oldScalar('price', (int)$product->price) }}" required />
                 @error('price') <span class="text-danger small">{{ $message }}</span> @enderror
             </div>
         </div>
@@ -79,7 +82,7 @@
         <div class="form-group row">
             <label for="description" class="col-md-2 col-form-label">Mô tả</label>
             <div class="col-md-10">
-                <textarea name="description" id="description" class="form-control" rows="5">{{ old('description', $product->description) }}</textarea>
+                <textarea name="description" id="description" class="form-control" rows="5">{{ $oldScalar('description', $product->description) }}</textarea>
                 @error('description') <span class="text-danger small">{{ $message }}</span> @enderror
             </div>
         </div>
@@ -98,7 +101,7 @@
         <div class="form-group row">
             <label for="stock" class="col-md-2 col-form-label">Số lượng tồn <span class="text-danger">*</span></label>
             <div class="col-md-10">
-                <input type="number" name="stock" id="stock" class="form-control" min="0" value="{{ old('stock', $product->stock) }}" required />
+                <input type="number" name="stock" id="stock" class="form-control" min="0" value="{{ $oldScalar('stock', $product->stock) }}" required />
                 <small class="form-text text-muted">Số lượng sản phẩm trong kho (khách hàng không thể tăng số lượng trong giỏ hàng vượt quá tồn kho này)</small>
                 @error('stock') <span class="text-danger small">{{ $message }}</span> @enderror
             </div>

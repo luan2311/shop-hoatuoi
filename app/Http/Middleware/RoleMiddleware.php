@@ -2,6 +2,7 @@
 
 namespace App\Http\Middleware;
 
+use App\Services\NoSql\AuditTrail;
 use Closure;
 use Illuminate\Http\Request;
 use Symfony\Component\HttpFoundation\Response;
@@ -11,7 +12,7 @@ class RoleMiddleware
     /**
      * Handle an incoming request.
      *
-     * @param  \Closure(\Illuminate\Http\Request): (\Symfony\Component\HttpFoundation\Response)  $next
+     * @param  Closure(Request): (Response)  $next
      */
     public function handle(Request $request, Closure $next, string ...$roles): Response
     {
@@ -28,6 +29,7 @@ class RoleMiddleware
         }
 
         if (! $hasRole) {
+            app(AuditTrail::class)->record('ACCESS_DENIED', $request->user(), $request->route()?->getName(), 'FAILED');
             abort(403, 'Bạn không có quyền truy cập trang này.');
         }
 

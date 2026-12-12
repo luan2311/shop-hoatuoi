@@ -7,8 +7,12 @@ use App\Http\Requests\CategoryBrowseRequest;
 use App\Http\Requests\CategoryRequest;
 use App\Models\Category;
 use App\Services\CategoryUsage;
+use App\Services\NoSql\AuditTrail;
+use App\Services\NoSql\Outbox;
+use App\Services\NoSql\ReadCache;
 use App\Support\AdminPagination;
 use Illuminate\Pagination\LengthAwarePaginator;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
 use MongoDB\BSON\Regex;
@@ -80,7 +84,7 @@ class CategoryController extends Controller
             $data['slug'] = Str::slug($data['slug']);
         }
 
-        Category::create($data);
+        $this->writeCategory(fn () => Category::create($data));
 
         return redirect()->route('admin.categories.index')->with('success', 'Thêm danh mục hoa thành công!');
     }
@@ -114,7 +118,12 @@ class CategoryController extends Controller
             $data['slug'] = Str::slug($data['slug']);
         }
 
-        $category->update($data);
+        $this->writeCategory(function () use ($category, $data): Category {
+            $current = Category::findOrFail($category->id);
+            $current->update($data);
+
+            return $current;
+        });
 
         return redirect()->route('admin.categories.index')->with('success', 'Cập nhật danh mục hoa thành công!');
     }
@@ -136,12 +145,40 @@ class CategoryController extends Controller
             throw ValidationException::withMessages(['category' => 'Chưa xác minh được tham chiếu. Không thể xóa danh mục.']);
         }
 
-        $category->delete();
+        $this->writeCategory(function () use ($category): Category {
+            $current = Category::findOrFail($category->id);
+            $current->delete();
+
+            return $current;
+        });
 
         if (request()->expectsJson()) {
             return response()->json(['success' => true, 'message' => 'Xóa danh mục hoa thành công!', 'redirect' => route('admin.categories.index')]);
         }
 
         return redirect()->route('admin.categories.index')->with('success', 'Xóa danh mục hoa thành công!');
+    }
+
+    private function writeCategory(callable $write): void
+    {
+        if (! config('nosql.enabled')) {
+            $write();
+
+            return;
+        }
+
+        DB::connection('mongodb')->transaction(function () use ($write): void {
+            $category = $write();
+            app(Outbox::class)->record('category:'.Str::ulid(), 'category.changed', ['category' => $category->code]);
+            $action = match (request()->route()?->getName()) {
+                'admin.categories.store' => 'CATEGORY_CREATED',
+                'admin.categories.update' => 'CATEGORY_UPDATED',
+                'admin.categories.destroy' => 'CATEGORY_DELETED',
+                default => 'CATEGORY_CHANGED',
+            };
+            app(AuditTrail::class)->record($action, request()->user(), $category->code);
+        }, attempts: 5);
+        $cache = app(ReadCache::class);
+        $cache->soft(fn () => $cache->invalidateCatalog());
     }
 }

@@ -78,7 +78,9 @@ class ProductRequest extends FormRequest
             'name' => ['required', 'string', 'max:255'],
             'slug' => ['required', 'string', 'max:300', 'regex:/^[a-z0-9]+(?:-[a-z0-9]+)*$/', $slug],
             'category_id' => ['required', 'string', 'regex:/^[a-f0-9]{24}$/i', Rule::exists(Category::class, '_id')],
-            'price' => ['required', 'numeric', 'min:0', 'max:999999999999'],
+            'price' => config('nosql.strict_srs')
+                ? ['required', 'integer', 'min:0', 'max:1000000000']
+                : ['required', 'numeric', 'min:0', 'max:999999999999'],
             'stock' => ['required', 'integer', 'min:0', 'max:2147483647'],
             'status' => ['required', Rule::in(['Còn hàng', 'Hết hàng'])],
             'brand' => ['nullable', 'string', 'max:100'],

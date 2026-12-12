@@ -30,6 +30,15 @@
     </dl>
 
     <div class="mt-4 pt-3 border-top d-flex gap-2">
+        @if ($contact->status !== 'resolved')
+            <form method="POST" action="{{ route('admin.contacts.resolve', $contact) }}" class="d-inline">
+                @csrf
+                @method('PATCH')
+                <button type="submit" class="btn btn-primary">Đánh dấu đã xử lý</button>
+            </form>
+        @else
+            <span class="badge badge-success">Đã xử lý</span>
+        @endif
         <form method="POST" action="{{ route('admin.contacts.destroy', $contact) }}" onsubmit="return confirm('Bạn có chắc chắn muốn xóa liên hệ này?');" style="display:inline-block;">
             @csrf
             @method('DELETE')

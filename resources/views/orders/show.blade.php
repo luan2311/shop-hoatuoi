@@ -344,6 +344,28 @@
 
                     <div class="card-body">
                         <!-- Tiến trình đơn hàng -->
+                        @if (config('nosql.strict_srs'))
+                            <section class="my-3" aria-labelledby="timeline-heading">
+                                <h2 id="timeline-heading" class="h5">Lịch sử trạng thái</h2>
+                                @if ($timelineUnavailable)
+                                    <p role="status">Chưa tải được lịch sử. Trạng thái hiện tại: {{ $order->status_label }}.</p>
+                                @elseif ($timeline === [])
+                                    <p role="status">Chưa có mốc lịch sử đã đồng bộ.</p>
+                                @else
+                                    <ol>
+                                        @foreach ($timeline as $event)
+                                            <li>
+                                                <time datetime="{{ $event['at'] }}">{{ \Carbon\Carbon::parse($event['at'])->timezone('Asia/Ho_Chi_Minh')->format('d/m/Y H:i:s') }}</time>
+                                                @if ($event['previous'])
+                                                    {{ \App\Models\Order::STATUS_LABELS[$event['previous']] ?? $event['previous'] }} →
+                                                @endif
+                                                {{ \App\Models\Order::STATUS_LABELS[$event['status']] ?? $event['status'] }}
+                                            </li>
+                                        @endforeach
+                                    </ol>
+                                @endif
+                            </section>
+                        @endif
                         @if($order->status !== 'Cancelled')
                             <div class="order-step-timeline no-print">
                                 <div class="order-step completed">
@@ -470,4 +492,22 @@
         </div>
     </div>
 </section>
+@if (config('nosql.enabled') && in_array($order->status, ['Pending', 'Processing', 'Shipped'], true))
+    <script>
+        (() => {
+            const initialStatus = @json($order->status);
+            const stream = new EventSource(@json(route('orders.events', $order->id, false)));
+            const update = (event) => {
+                if (JSON.parse(event.data).status !== initialStatus) {
+                    stream.close();
+                    location.reload();
+                }
+            };
+            stream.addEventListener('snapshot', update);
+            stream.addEventListener('status', update);
+            stream.addEventListener('forbidden', () => stream.close());
+            window.addEventListener('pagehide', () => stream.close(), {once: true});
+        })();
+    </script>
+@endif
 @endsection

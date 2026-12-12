@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Models\Post;
 use App\Models\Product;
+use App\Services\NoSql\ReadCache;
+use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
 
 class HomeController extends Controller
@@ -11,10 +13,10 @@ class HomeController extends Controller
     public function index()
     {
         // Mỗi khối trên trang chủ lấy 8 sản phẩm theo danh mục (như Trang_chu của đồ án cũ)
-        $byCategory = fn (string $slug) => Product::selling()->inCategory($slug)->take(8)->get();
+        $byCategory = fn (string $slug) => $this->cachedProducts($slug, fn () => Product::selling()->inCategory($slug)->take(8)->get());
 
         return view('home', [
-            'banChay' => $this->banChay(8),
+            'banChay' => $this->cachedProducts('bestsellers', fn () => $this->banChay(8)),
             'boHoaTuoi' => $byCategory('bo-hoa-tuoi'),
             'keHoa' => $byCategory('ke-chuc-mung'),
             'gioHoa' => $byCategory('gio-hoa-chuc-mung'),
@@ -24,13 +26,23 @@ class HomeController extends Controller
         ]);
     }
 
+    private function cachedProducts(string $group, callable $load): Collection
+    {
+        $cache = app(ReadCache::class);
+
+        return collect($cache->family('homepage', ['group' => $group], 600, fn () => $load()
+            ->map(fn (Product $product) => ['id' => (string) $product->getKey()] + $product->only([
+                'code', 'name', 'slug', 'price', 'image', 'stock', 'status', 'category', 'is_selling',
+            ]))->all()))->map(fn (array $row) => (new Product)->newFromBuilder($row));
+    }
+
     // Bán chạy: cộng số lượng theo product_code trong orders.items (bỏ đơn đã hủy),
     // thiếu thì bù bằng sản phẩm mới nhất
     private function banChay(int $limit)
     {
         $sold = [];
         $rows = DB::connection('mongodb')->getDatabase()->selectCollection('orders')->aggregate([
-            ['$match' => ['status' => ['$ne' => 'Cancelled']]],
+            ['$match' => ['status' => config('nosql.strict_srs') ? 'Completed' : ['$ne' => 'Cancelled']]],
             ['$unwind' => '$items'],
             ['$group' => ['_id' => '$items.product_code', 'sold' => ['$sum' => '$items.quantity']]],
             ['$sort' => ['sold' => -1]],

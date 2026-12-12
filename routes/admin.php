@@ -1,12 +1,16 @@
 <?php
 
+use App\Http\Controllers\Admin\AuditController;
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\Admin\ContactController as AdminContactController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\NoSqlController;
+use App\Http\Controllers\Admin\NoSqlOperationsController;
 use App\Http\Controllers\Admin\OrderController as AdminOrderController;
 use App\Http\Controllers\Admin\PostController as AdminPostController;
 use App\Http\Controllers\Admin\ProductController as AdminProductController;
 use App\Http\Controllers\Admin\UserController as AdminUserController;
+use App\Http\Controllers\Admin\VoucherController;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 
@@ -14,6 +18,13 @@ Route::middleware(['auth', 'role:Admin'])->prefix('admin')->name('admin.')->grou
     // Dashboard
     Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
     Route::get('/dashboard/revenue-data', [DashboardController::class, 'getRevenueData'])->name('dashboard.revenue');
+
+    Route::get('/nosql', NoSqlController::class)->name('nosql');
+    Route::get('/nosql/audit', AuditController::class)->name('nosql.audit');
+    Route::resource('vouchers', VoucherController::class)->only(['index', 'create', 'store', 'edit', 'update']);
+    Route::get('/nosql/export', [NoSqlOperationsController::class, 'export'])->name('nosql.export');
+    Route::post('/nosql/backup', [NoSqlOperationsController::class, 'backup'])->name('nosql.backup');
+    Route::post('/nosql/retry', [NoSqlOperationsController::class, 'retry'])->name('nosql.retry');
 
     // Products
     Route::resource('products', AdminProductController::class)->except('show');
@@ -30,6 +41,9 @@ Route::middleware(['auth', 'role:Admin'])->prefix('admin')->name('admin.')->grou
     Route::get('/users', [AdminUserController::class, 'index'])->name('users.index');
     Route::get('/users/create', [AdminUserController::class, 'create'])->name('users.create');
     Route::post('/users', [AdminUserController::class, 'store'])->name('users.store');
+    Route::get('/users/{user}/edit', [AdminUserController::class, 'edit'])->name('users.edit');
+    Route::patch('/users/{user}', [AdminUserController::class, 'update'])->name('users.update');
+    Route::patch('/contacts/{contact}/resolve', [AdminContactController::class, 'resolve'])->name('contacts.resolve');
     Route::post('/users/{user}/toggle-active', [AdminUserController::class, 'toggleActive'])->name('users.toggle-active');
 
     // Posts (Tin tức)

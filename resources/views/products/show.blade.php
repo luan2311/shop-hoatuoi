@@ -202,7 +202,7 @@
                             <div class="boz-form">
                                 <div class="flex-quantity">
                                     <div class="custom custom-btn-number show">
-                                        <span>Số lượng: </span>
+                                        <label for="qtym">Số lượng:</label>
                                         <div class="input_number_product">
                                             <button class="btn_num num_1 button button_qty" onclick="var result = document.getElementById('qtym'); var qtypro = parseInt(result.value); if( !isNaN( qtypro ) && qtypro > 1 ) result.value = qtypro - 1; return false;" type="button">-</button>
                                             <input type="text" id="qtym" name="quantity"
@@ -321,12 +321,36 @@
                 </div>
             </div>
 
-            <!-- Khối sản phẩm liên quan (Sản phẩm cùng danh mục) -->
+            <!-- Sản phẩm liên quan -->
+            @if ($recentProducts->isNotEmpty())
+                <section class="my-4" aria-labelledby="recent-heading">
+                    <h2 id="recent-heading" class="h4">Bạn đã xem</h2>
+                    <div class="row g-2">
+                        @foreach ($recentProducts as $item)
+                            <div class="col-6 col-lg-3">
+                                @include('partials.product-card', ['product' => $item])
+                            </div>
+                        @endforeach
+                    </div>
+                </section>
+            @endif
+            @if ($personalProducts->isNotEmpty())
+                <section class="my-4" aria-labelledby="personal-heading">
+                    <h2 id="personal-heading" class="h4">Gợi ý cho bạn</h2>
+                    <div class="row g-2">
+                        @foreach ($personalProducts as $item)
+                            <div class="col-6 col-lg-3">
+                                @include('partials.product-card', ['product' => $item])
+                            </div>
+                        @endforeach
+                    </div>
+                </section>
+            @endif
             @if(isset($relatedProducts) && $relatedProducts->count() > 0)
                 <div class="mt-5 row">
                     <div class="mb-3 col-12">
                         <h2 class="fw-bold fs-4" style="color: #537453; border-left: 4px solid #537453; padding-left: 10px;">
-                            Sản phẩm cùng danh mục
+                            Sản phẩm gợi ý
                         </h2>
                     </div>
                     <div class="col-12">

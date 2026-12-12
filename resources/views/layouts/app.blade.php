@@ -94,7 +94,7 @@
     @include('layouts.partials.header')
 
     <!-- Body Wrapper ported từ _LayoutChung.cshtml -->
-    <div class="bodywrap account-animate">
+    <div class="bodywrap">
         @isset($slot)
             {{ $slot }}
         @else

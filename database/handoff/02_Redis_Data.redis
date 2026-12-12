@@ -1,0 +1,1577 @@
+SET flower:academic:views:product:AC-H01 5
+SADD flower:academic:view-events:AC-H01 academic:view:951 academic:view:931 academic:view:721 academic:view:132 academic:view:296
+EXPIRE flower:academic:view-events:AC-H01 7776000
+SET flower:academic:views:product:AC-H03 9
+SADD flower:academic:view-events:AC-H03 academic:view:964 academic:view:487 academic:view:457 academic:view:483 academic:view:1014 academic:view:468 academic:view:873 academic:view:563 academic:view:196
+EXPIRE flower:academic:view-events:AC-H03 7776000
+SET flower:academic:views:product:AC-H100 10
+SADD flower:academic:view-events:AC-H100 academic:view:613 academic:view:179 academic:view:962 academic:view:556 academic:view:22 academic:view:917 academic:view:371 academic:view:31 academic:view:618 academic:view:169
+EXPIRE flower:academic:view-events:AC-H100 7776000
+SET flower:academic:views:product:AC-H101 15
+SADD flower:academic:view-events:AC-H101 academic:view:349 academic:view:824 academic:view:278 academic:view:794 academic:view:821 academic:view:778 academic:view:1013 academic:view:859 academic:view:747 academic:view:733 academic:view:593 academic:view:46 academic:view:464 academic:view:197 academic:view:434
+EXPIRE flower:academic:view-events:AC-H101 7776000
+SET flower:academic:views:product:AC-H105 8
+SADD flower:academic:view-events:AC-H105 academic:view:517 academic:view:376 academic:view:194 academic:view:807 academic:view:104 academic:view:577 academic:view:968 academic:view:798
+EXPIRE flower:academic:view-events:AC-H105 7776000
+SET flower:academic:views:product:AC-H106 15
+SADD flower:academic:view-events:AC-H106 academic:view:978 academic:view:908 academic:view:697 academic:view:221 academic:view:1031 academic:view:36 academic:view:567 academic:view:958 academic:view:832 academic:view:831 academic:view:411 academic:view:186 academic:view:477 academic:view:141 academic:view:686
+EXPIRE flower:academic:view-events:AC-H106 7776000
+SET flower:academic:views:product:AC-H110 5
+SADD flower:academic:view-events:AC-H110 academic:view:559 academic:view:27 academic:view:373 academic:view:748 academic:view:622
+EXPIRE flower:academic:view-events:AC-H110 7776000
+SET flower:academic:views:product:AC-H111 9
+SADD flower:academic:view-events:AC-H111 academic:view:713 academic:view:362 academic:view:652 academic:view:554 academic:view:1029 academic:view:819 academic:view:843 academic:view:898 academic:view:184
+EXPIRE flower:academic:view-events:AC-H111 7776000
+SET flower:academic:views:product:AC-H114 9
+SADD flower:academic:view-events:AC-H114 academic:view:921 academic:view:597 academic:view:233 academic:view:904 academic:view:596 academic:view:272 academic:view:4 academic:view:366 academic:view:378
+EXPIRE flower:academic:view-events:AC-H114 7776000
+SET flower:academic:views:product:AC-H116 6
+SADD flower:academic:view-events:AC-H116 academic:view:656 academic:view:166 academic:view:538 academic:view:159 academic:view:956 academic:view:953
+EXPIRE flower:academic:view-events:AC-H116 7776000
+SET flower:academic:views:product:AC-H119 13
+SADD flower:academic:view-events:AC-H119 academic:view:741 academic:view:83 academic:view:809 academic:view:808 academic:view:654 academic:view:709 academic:view:988 academic:view:442 academic:view:189 academic:view:286 academic:view:338 academic:view:981 academic:view:112
+EXPIRE flower:academic:view-events:AC-H119 7776000
+SET flower:academic:views:product:AC-H129 13
+SADD flower:academic:view-events:AC-H129 academic:view:1021 academic:view:881 academic:view:237 academic:view:446 academic:view:403 academic:view:92 academic:view:497 academic:view:161 academic:view:466 academic:view:354 academic:view:312 academic:view:59 academic:view:702
+EXPIRE flower:academic:view-events:AC-H129 7776000
+SET flower:academic:views:product:AC-H130 10
+SADD flower:academic:view-events:AC-H130 academic:view:447 academic:view:581 academic:view:147 academic:view:566 academic:view:384 academic:view:901 academic:view:299 academic:view:213 academic:view:268 academic:view:644
+EXPIRE flower:academic:view-events:AC-H130 7776000
+SET flower:academic:views:product:AC-H142 10
+SADD flower:academic:view-events:AC-H142 academic:view:699 academic:view:461 academic:view:642 academic:view:389 academic:view:836 academic:view:191 academic:view:34 academic:view:912 academic:view:756 academic:view:84
+EXPIRE flower:academic:view-events:AC-H142 7776000
+SET flower:academic:views:product:AC-H143 12
+SADD flower:academic:view-events:AC-H143 academic:view:629 academic:view:291 academic:view:193 academic:view:289 academic:view:973 academic:view:231 academic:view:817 academic:view:326 academic:view:633 academic:view:297 academic:view:576 academic:view:408
+EXPIRE flower:academic:view-events:AC-H143 7776000
+SET flower:academic:views:product:AC-H148 13
+SADD flower:academic:view-events:AC-H148 academic:view:503 academic:view:838 academic:view:262 academic:view:779 academic:view:751 academic:view:806 academic:view:638 academic:view:637 academic:view:608 academic:view:437 academic:view:492 academic:view:924 academic:view:784
+EXPIRE flower:academic:view-events:AC-H148 7776000
+SET flower:academic:views:product:AC-H155 8
+SADD flower:academic:view-events:AC-H155 academic:view:1048 academic:view:319 academic:view:302 academic:view:356 academic:view:243 academic:view:212 academic:view:309 academic:view:28
+EXPIRE flower:academic:view-events:AC-H155 7776000
+SET flower:academic:views:product:AC-H167 15
+SADD flower:academic:view-events:AC-H167 academic:view:363 academic:view:572 academic:view:557 academic:view:207 academic:view:792 academic:view:64 academic:view:763 academic:view:706 academic:view:579 academic:view:327 academic:view:816 academic:view:254 academic:view:813 academic:view:43 academic:view:448
+EXPIRE flower:academic:view-events:AC-H167 7776000
+SET flower:academic:views:product:AC-H169 6
+SADD flower:academic:view-events:AC-H169 academic:view:292 academic:view:737 academic:view:611 academic:view:663 academic:view:269 academic:view:1
+EXPIRE flower:academic:view-events:AC-H169 7776000
+SET flower:academic:views:product:AC-H170 18
+SADD flower:academic:view-events:AC-H170 academic:view:251 academic:view:236 academic:view:124 academic:view:263 academic:view:374 academic:view:863 academic:view:723 academic:view:569 academic:view:344 academic:view:916 academic:view:62 academic:view:662 academic:view:368 academic:view:214 academic:view:997 academic:view:58 academic:view:99 academic:view:574
+EXPIRE flower:academic:view-events:AC-H170 7776000
+SET flower:academic:views:product:AC-H194 11
+SADD flower:academic:view-events:AC-H194 academic:view:152 academic:view:753 academic:view:511 academic:view:719 academic:view:467 academic:view:102 academic:view:632 academic:view:394 academic:view:952 academic:view:742 academic:view:14
+EXPIRE flower:academic:view-events:AC-H194 7776000
+SET flower:academic:views:product:AC-H225 15
+SADD flower:academic:view-events:AC-H225 academic:view:1007 academic:view:937 academic:view:459 academic:view:67 academic:view:317 academic:view:49 academic:view:818 academic:view:636 academic:view:118 academic:view:971 academic:view:677 academic:view:509 academic:view:142 academic:view:588 academic:view:168
+EXPIRE flower:academic:view-events:AC-H225 7776000
+SET flower:academic:views:product:AC-H228 14
+SADD flower:academic:view-events:AC-H228 academic:view:839 academic:view:1047 academic:view:781 academic:view:333 academic:view:947 academic:view:666 academic:view:386 academic:view:847 academic:view:623 academic:view:454 academic:view:914 academic:view:829 academic:view:1009 academic:view:672
+EXPIRE flower:academic:view-events:AC-H228 7776000
+SET flower:academic:views:product:AC-H229 9
+SADD flower:academic:view-events:AC-H229 academic:view:502 academic:view:766 academic:view:192 academic:view:933 academic:view:247 academic:view:469 academic:view:399 academic:view:226 academic:view:561
+EXPIRE flower:academic:view-events:AC-H229 7776000
+SET flower:academic:views:product:AC-H246 9
+SADD flower:academic:view-events:AC-H246 academic:view:391 academic:view:864 academic:view:121 academic:view:187 academic:view:144 academic:view:911 academic:view:659 academic:view:113 academic:view:294
+EXPIRE flower:academic:view-events:AC-H246 7776000
+SET flower:academic:views:product:AC-H45 16
+SADD flower:academic:view-events:AC-H45 academic:view:696 academic:view:682 academic:view:38 academic:view:177 academic:view:1002 academic:view:568 academic:view:134 academic:view:649 academic:view:998 academic:view:158 academic:view:773 academic:view:521 academic:view:479 academic:view:1008 academic:view:938 academic:view:392
+EXPIRE flower:academic:view-events:AC-H45 7776000
+SET flower:academic:views:product:AC-H49 11
+SADD flower:academic:view-events:AC-H49 academic:view:698 academic:view:558 academic:view:584 academic:view:458 academic:view:108 academic:view:163 academic:view:834 academic:view:414 academic:view:732 academic:view:899 academic:view:3
+EXPIRE flower:academic:view-events:AC-H49 7776000
+SET flower:academic:views:product:AC-H50 13
+SADD flower:academic:view-events:AC-H50 academic:view:377 academic:view:669 academic:view:694 academic:view:441 academic:view:481 academic:view:228 academic:view:409 academic:view:1038 academic:view:1024 academic:view:534 academic:view:324 academic:view:1036 academic:view:966
+EXPIRE flower:academic:view-events:AC-H50 7776000
+SET flower:academic:views:product:AC-H53 11
+SADD flower:academic:view-events:AC-H53 academic:view:109 academic:view:876 academic:view:848 academic:view:358 academic:view:63 academic:view:21 academic:view:6 academic:view:984 academic:view:758 academic:view:658 academic:view:532
+EXPIRE flower:academic:view-events:AC-H53 7776000
+SET flower:academic:views:product:AC-H58 12
+SADD flower:academic:view-events:AC-H58 academic:view:307 academic:view:331 academic:view:287 academic:view:257 academic:view:606 academic:view:438 academic:view:241 academic:view:171 academic:view:87 academic:view:743 academic:view:351 academic:view:882
+EXPIRE flower:academic:view-events:AC-H58 7776000
+SET flower:academic:views:product:AC-H61 8
+SADD flower:academic:view-events:AC-H61 academic:view:82 academic:view:991 academic:view:314 academic:view:229 academic:view:396 academic:view:382 academic:view:812 academic:view:364
+EXPIRE flower:academic:view-events:AC-H61 7776000
+SET flower:academic:views:product:AC-H63 7
+SADD flower:academic:view-events:AC-H63 academic:view:738 academic:view:122 academic:view:946 academic:view:1028 academic:view:146 academic:view:814 academic:view:44
+EXPIRE flower:academic:view-events:AC-H63 7776000
+SET flower:academic:views:product:AC-H67 12
+SADD flower:academic:view-events:AC-H67 academic:view:388 academic:view:276 academic:view:401 academic:view:273 academic:view:133 academic:view:313 academic:view:271 academic:view:802 academic:view:283 academic:view:157 academic:view:86 academic:view:519
+EXPIRE flower:academic:view-events:AC-H67 7776000
+SET flower:academic:views:product:AC-H70 13
+SADD flower:academic:view-events:AC-H70 academic:view:167 academic:view:936 academic:view:586 academic:view:767 academic:view:752 academic:view:24 academic:view:37 academic:view:833 academic:view:77 academic:view:607 academic:view:578 academic:view:156 academic:view:616
+EXPIRE flower:academic:view-events:AC-H70 7776000
+SET flower:academic:views:product:AC-H71 13
+SADD flower:academic:view-events:AC-H71 academic:view:1034 academic:view:54 academic:view:1042 academic:view:803 academic:view:383 academic:view:89 academic:view:648 academic:view:536 academic:view:1011 academic:view:282 academic:view:16 academic:view:869 academic:view:252
+EXPIRE flower:academic:view-events:AC-H71 7776000
+SET flower:academic:views:product:AC-H7182 12
+SADD flower:academic:view-events:AC-H7182 academic:view:181 academic:view:68 academic:view:151 academic:view:1032 academic:view:499 academic:view:176 academic:view:664 academic:view:76 academic:view:674 academic:view:422 academic:view:393 academic:view:56
+EXPIRE flower:academic:view-events:AC-H7182 7776000
+SET flower:academic:views:product:AC-H72 11
+SADD flower:academic:view-events:AC-H72 academic:view:867 academic:view:153 academic:view:334 academic:view:1019 academic:view:8 academic:view:888 academic:view:787 academic:view:828 academic:view:281 academic:view:406 academic:view:42
+EXPIRE flower:academic:view-events:AC-H72 7776000
+SET flower:academic:views:product:AC-H78 12
+SADD flower:academic:view-events:AC-H78 academic:view:93 academic:view:932 academic:view:316 academic:view:707 academic:view:217 academic:view:1027 academic:view:929 academic:view:117 academic:view:88 academic:view:436 academic:view:687 academic:view:546
+EXPIRE flower:academic:view-events:AC-H78 7776000
+SET flower:academic:views:product:AC-H81 9
+SADD flower:academic:view-events:AC-H81 academic:view:279 academic:view:768 academic:view:264 academic:view:823 academic:view:668 academic:view:639 academic:view:513 academic:view:451 academic:view:856
+EXPIRE flower:academic:view-events:AC-H81 7776000
+SET flower:academic:views:product:AC-H86 10
+SADD flower:academic:view-events:AC-H86 academic:view:444 academic:view:526 academic:view:456 academic:view:288 academic:view:218 academic:view:889 academic:view:679 academic:view:942 academic:view:801 academic:view:826
+EXPIRE flower:academic:view-events:AC-H86 7776000
+SET flower:academic:views:product:AC-H94 12
+SADD flower:academic:view-events:AC-H94 academic:view:993 academic:view:782 academic:view:949 academic:view:907 academic:view:249 academic:view:53 academic:view:539 academic:view:496 academic:view:412 academic:view:788 academic:view:701 academic:view:126
+EXPIRE flower:academic:view-events:AC-H94 7776000
+SET flower:academic:views:product:AC-H98 9
+SADD flower:academic:view-events:AC-H98 academic:view:641 academic:view:948 academic:view:416 academic:view:162 academic:view:119 academic:view:369 academic:view:704 academic:view:423 academic:view:603
+EXPIRE flower:academic:view-events:AC-H98 7776000
+SET flower:academic:views:product:AC-H99 12
+SADD flower:academic:view-events:AC-H99 academic:view:321 academic:view:866 academic:view:977 academic:view:892 academic:view:486 academic:view:512 academic:view:718 academic:view:172 academic:view:759 academic:view:854 academic:view:476 academic:view:238
+EXPIRE flower:academic:view-events:AC-H99 7776000
+SET flower:academic:views:product:AC-PVN184 13
+SADD flower:academic:view-events:AC-PVN184 academic:view:671 academic:view:711 academic:view:683 academic:view:1004 academic:view:906 academic:view:849 academic:view:1001 academic:view:1041 academic:view:33 academic:view:634 academic:view:689 academic:view:617 academic:view:98
+EXPIRE flower:academic:view-events:AC-PVN184 7776000
+SET flower:academic:views:product:AC-PVN188 10
+SADD flower:academic:view-events:AC-PVN188 academic:view:909 academic:view:433 academic:view:837 academic:view:599 academic:view:1017 academic:view:1003 academic:view:651 academic:view:103 academic:view:478 academic:view:967
+EXPIRE flower:academic:view-events:AC-PVN188 7776000
+SET flower:academic:views:product:AC-PVN196 8
+SADD flower:academic:view-events:AC-PVN196 academic:view:573 academic:view:516 academic:view:79 academic:view:862 academic:view:372 academic:view:242 academic:view:562 academic:view:1022
+EXPIRE flower:academic:view-events:AC-PVN196 7776000
+SET flower:academic:views:product:AC-PVN199 6
+SADD flower:academic:view-events:AC-PVN199 academic:view:979 academic:view:853 academic:view:304 academic:view:731 academic:view:744 academic:view:154
+EXPIRE flower:academic:view-events:AC-PVN199 7776000
+SET flower:academic:views:product:AC-PVN200 9
+SADD flower:academic:view-events:AC-PVN200 academic:view:811 academic:view:797 academic:view:69 academic:view:78 academic:view:1043 academic:view:609 academic:view:553 academic:view:621 academic:view:424
+EXPIRE flower:academic:view-events:AC-PVN200 7776000
+SET flower:academic:views:product:AC-PVN201 9
+SADD flower:academic:view-events:AC-PVN201 academic:view:601 academic:view:922 academic:view:66 academic:view:777 academic:view:341 academic:view:661 academic:view:1023 academic:view:407 academic:view:994
+EXPIRE flower:academic:view-events:AC-PVN201 7776000
+SET flower:academic:views:product:AC-PVN203 11
+SADD flower:academic:view-events:AC-PVN203 academic:view:643 academic:view:471 academic:view:582 academic:view:216 academic:view:886 academic:view:353 academic:view:311 academic:view:786 academic:view:772 academic:view:267 academic:view:71
+EXPIRE flower:academic:view-events:AC-PVN203 7776000
+SET flower:academic:views:product:AC-PVN205 12
+SADD flower:academic:view-events:AC-PVN205 academic:view:783 academic:view:293 academic:view:544 academic:view:208 academic:view:26 academic:view:11 academic:view:248 academic:view:999 academic:view:774 academic:view:507 academic:view:17 academic:view:841
+EXPIRE flower:academic:view-events:AC-PVN205 7776000
+SET flower:academic:views:product:AC-PVN207 12
+SADD flower:academic:view-events:AC-PVN207 academic:view:614 academic:view:432 academic:view:418 academic:view:498 academic:view:343 academic:view:986 academic:view:552 academic:view:913 academic:view:129 academic:view:646 academic:view:72 academic:view:421
+EXPIRE flower:academic:view-events:AC-PVN207 7776000
+SET flower:academic:views:product:AC-PVN209 11
+SADD flower:academic:view-events:AC-PVN209 academic:view:657 academic:view:361 academic:view:514 academic:view:318 academic:view:107 academic:view:47 academic:view:18 academic:view:871 academic:view:591 academic:view:996 academic:view:224
+EXPIRE flower:academic:view-events:AC-PVN209 7776000
+SET flower:academic:views:product:AC-PVN210 7
+SADD flower:academic:view-events:AC-PVN210 academic:view:12 academic:view:303 academic:view:959 academic:view:749 academic:view:413 academic:view:201 academic:view:872
+EXPIRE flower:academic:view-events:AC-PVN210 7776000
+SET flower:academic:views:product:AC-PVN212 7
+SADD flower:academic:view-events:AC-PVN212 academic:view:891 academic:view:583 academic:view:541 academic:view:1016 academic:view:972 academic:view:564 academic:view:506
+EXPIRE flower:academic:view-events:AC-PVN212 7776000
+SET flower:academic:views:product:AC-PVN213 7
+SADD flower:academic:view-events:AC-PVN213 academic:view:346 academic:view:204 academic:view:452 academic:view:926 academic:view:716 academic:view:729 academic:view:673
+EXPIRE flower:academic:view-events:AC-PVN213 7776000
+SET flower:academic:views:product:AC-PVN214 7
+SADD flower:academic:view-events:AC-PVN214 academic:view:52 academic:view:791 academic:view:874 academic:view:188 academic:view:116 academic:view:548 academic:view:939
+EXPIRE flower:academic:view-events:AC-PVN214 7776000
+SET flower:academic:views:product:AC-PVN215 6
+SADD flower:academic:view-events:AC-PVN215 academic:view:587 academic:view:894 academic:view:712 academic:view:851 academic:view:137 academic:view:549
+EXPIRE flower:academic:view-events:AC-PVN215 7776000
+SET flower:academic:views:product:AC-PVN217 6
+SADD flower:academic:view-events:AC-PVN217 academic:view:138 academic:view:542 academic:view:427 academic:view:398 academic:view:504 academic:view:182
+EXPIRE flower:academic:view-events:AC-PVN217 7776000
+SET flower:academic:views:product:AC-PVN222 14
+SADD flower:academic:view-events:AC-PVN222 academic:view:754 academic:view:739 academic:view:627 academic:view:1046 academic:view:793 academic:view:274 academic:view:902 academic:view:957 academic:view:256 academic:view:381 academic:view:954 academic:view:1037 academic:view:211 academic:view:868
+EXPIRE flower:academic:view-events:AC-PVN222 7776000
+SET flower:academic:views:product:AC-PVN226 9
+SADD flower:academic:view-events:AC-PVN226 academic:view:1049 academic:view:923 academic:view:306 academic:view:976 academic:view:429 academic:view:7 academic:view:761 academic:view:1026 academic:view:127
+EXPIRE flower:academic:view-events:AC-PVN226 7776000
+SET flower:academic:views:product:AC-PVN227 9
+SADD flower:academic:view-events:AC-PVN227 academic:view:796 academic:view:1033 academic:view:974 academic:view:428 academic:view:692 academic:view:522 academic:view:284 academic:view:941 academic:view:799
+EXPIRE flower:academic:view-events:AC-PVN227 7776000
+SET flower:academic:views:product:AC-PVN244 9
+SADD flower:academic:view-events:AC-PVN244 academic:view:419 academic:view:501 academic:view:417 academic:view:51 academic:view:91 academic:view:493 academic:view:688 academic:view:589 academic:view:728
+EXPIRE flower:academic:view-events:AC-PVN244 7776000
+SET flower:academic:views:product:AC-PVN275 12
+SADD flower:academic:view-events:AC-PVN275 academic:view:123 academic:view:206 academic:view:178 academic:view:961 academic:view:877 academic:view:736 academic:view:987 academic:view:762 academic:view:19 academic:view:703 academic:view:2 academic:view:183
+EXPIRE flower:academic:view-events:AC-PVN275 7776000
+SET flower:academic:views:product:AC-PVN276 10
+SADD flower:academic:view-events:AC-PVN276 academic:view:402 academic:view:887 academic:view:523 academic:view:131 academic:view:339 academic:view:884 academic:view:533 academic:view:491 academic:view:57 academic:view:896
+EXPIRE flower:academic:view-events:AC-PVN276 7776000
+SET flower:academic:views:product:AC-PVN279 7
+SADD flower:academic:view-events:AC-PVN279 academic:view:223 academic:view:209 academic:view:404 academic:view:529 academic:view:23 academic:view:846 academic:view:482
+EXPIRE flower:academic:view-events:AC-PVN279 7776000
+SET flower:academic:views:product:AC-PVN280 8
+SADD flower:academic:view-events:AC-PVN280 academic:view:81 academic:view:822 academic:view:387 academic:view:764 academic:view:594 academic:view:551 academic:view:757 academic:view:266
+EXPIRE flower:academic:view-events:AC-PVN280 7776000
+SET flower:academic:views:product:AC-PVN281 7
+SADD flower:academic:view-events:AC-PVN281 academic:view:1006 academic:view:277 academic:view:681 academic:view:653 academic:view:232 academic:view:198 academic:view:883
+EXPIRE flower:academic:view-events:AC-PVN281 7776000
+SET flower:academic:views:product:AC-PVN283 12
+SADD flower:academic:view-events:AC-PVN283 academic:view:41 academic:view:992 academic:view:96 academic:view:1018 academic:view:234 academic:view:244 academic:view:174 academic:view:789 academic:view:927 academic:view:128 academic:view:631 academic:view:379
+EXPIRE flower:academic:view-events:AC-PVN283 7776000
+SET flower:academic:views:product:AC-PVN284 12
+SADD flower:academic:view-events:AC-PVN284 academic:view:727 academic:view:963 academic:view:893 academic:view:149 academic:view:106 academic:view:453 academic:view:173 academic:view:74 academic:view:227 academic:view:547 academic:view:463 academic:view:336
+EXPIRE flower:academic:view-events:AC-PVN284 7776000
+SET flower:academic:views:product:AC-PVN285 8
+SADD flower:academic:view-events:AC-PVN285 academic:view:111 academic:view:879 academic:view:164 academic:view:527 academic:view:624 academic:view:678 academic:view:328 academic:view:717
+EXPIRE flower:academic:view-events:AC-PVN285 7776000
+SET flower:academic:views:product:AC-PVN289 18
+SADD flower:academic:view-events:AC-PVN289 academic:view:139 academic:view:97 academic:view:474 academic:view:222 academic:view:473 academic:view:878 academic:view:667 academic:view:722 academic:view:484 academic:view:357 academic:view:397 academic:view:1012 academic:view:928 academic:view:969 academic:view:199 academic:view:143 academic:view:897 academic:view:771
+EXPIRE flower:academic:view-events:AC-PVN289 7776000
+SET flower:academic:views:product:AC-PVN290 6
+SADD flower:academic:view-events:AC-PVN290 academic:view:489 academic:view:94 academic:view:298 academic:view:842 academic:view:323 academic:view:322
+EXPIRE flower:academic:view-events:AC-PVN290 7776000
+SET flower:academic:views:product:AC-PVN291 12
+SADD flower:academic:view-events:AC-PVN291 academic:view:852 academic:view:684 academic:view:571 academic:view:626 academic:view:598 academic:view:903 academic:view:301 academic:view:524 academic:view:61 academic:view:494 academic:view:982 academic:view:337
+EXPIRE flower:academic:view-events:AC-PVN291 7776000
+SET flower:academic:views:product:AC-PVN292 13
+SADD flower:academic:view-events:AC-PVN292 academic:view:628 academic:view:348 academic:view:934 academic:view:919 academic:view:693 academic:view:329 academic:view:944 academic:view:776 academic:view:508 academic:view:619 academic:view:604 academic:view:352 academic:view:114
+EXPIRE flower:academic:view-events:AC-PVN292 7776000
+SET flower:academic:views:product:AC-PVN293 15
+SADD flower:academic:view-events:AC-PVN293 academic:view:769 academic:view:13 academic:view:488 academic:view:431 academic:view:724 academic:view:261 academic:view:918 academic:view:708 academic:view:426 academic:view:342 academic:view:691 academic:view:857 academic:view:367 academic:view:462 academic:view:308
+EXPIRE flower:academic:view-events:AC-PVN293 7776000
+SET flower:academic:views:product:AC-PVN294 12
+SADD flower:academic:view-events:AC-PVN294 academic:view:612 academic:view:246 academic:view:148 academic:view:258 academic:view:439 academic:view:858 academic:view:746 academic:view:1039 academic:view:983 academic:view:73 academic:view:827 academic:view:518
+EXPIRE flower:academic:view-events:AC-PVN294 7776000
+SET flower:academic:views:product:AC-PVN295 14
+SADD flower:academic:view-events:AC-PVN295 academic:view:726 academic:view:543 academic:view:39 academic:view:136 academic:view:443 academic:view:219 academic:view:9 academic:view:861 academic:view:48 academic:view:943 academic:view:647 academic:view:101 academic:view:253 academic:view:29
+EXPIRE flower:academic:view-events:AC-PVN295 7776000
+SET flower:academic:views:product:AC-PVN296 12
+SADD flower:academic:view-events:AC-PVN296 academic:view:528 academic:view:989 academic:view:203 academic:view:804 academic:view:734 academic:view:202 academic:view:844 academic:view:592 academic:view:449 academic:view:239 academic:view:714 academic:view:602
+EXPIRE flower:academic:view-events:AC-PVN296 7776000
+SET flower:academic:views:product:AC-PVN297 220
+SADD flower:academic:view-events:AC-PVN297 academic:view:1035 academic:view:965 academic:view:895 academic:view:825 academic:view:755 academic:view:685 academic:view:615 academic:view:545 academic:view:531 academic:view:475 academic:view:405 academic:view:335 academic:view:265 academic:view:195 academic:view:125 academic:view:55 academic:view:1020 academic:view:950 academic:view:880 academic:view:810 academic:view:740 academic:view:670 academic:view:600 academic:view:530 academic:view:460 academic:view:390 academic:view:320 academic:view:250 academic:view:180 academic:view:110 academic:view:40 academic:view:1005 academic:view:935 academic:view:865 academic:view:795 academic:view:725 academic:view:655 academic:view:585 academic:view:515 academic:view:445 academic:view:375 academic:view:347 academic:view:305 academic:view:235 academic:view:165 academic:view:95 academic:view:25 academic:view:990 academic:view:920 academic:view:850 academic:view:780 academic:view:710 academic:view:640 academic:view:570 academic:view:500 academic:view:472 academic:view:430 academic:view:360 academic:view:332 academic:view:290 academic:view:220 academic:view:150 academic:view:80 academic:view:10 academic:view:1045 academic:view:975 academic:view:905 academic:view:835 academic:view:765 academic:view:695 academic:view:625 academic:view:555 academic:view:485 academic:view:415 academic:view:359 academic:view:345 academic:view:275 academic:view:205 academic:view:135 academic:view:65 academic:view:1044 academic:view:1030 academic:view:960 academic:view:890 academic:view:820 academic:view:750 academic:view:680 academic:view:610 academic:view:540 academic:view:470 academic:view:400 academic:view:330 academic:view:260 academic:view:190 academic:view:120 academic:view:50 academic:view:1015 academic:view:945 academic:view:875 academic:view:805 academic:view:735 academic:view:665 academic:view:595 academic:view:525 academic:view:455 academic:view:385 academic:view:315 academic:view:259 academic:view:245 academic:view:175 academic:view:105 academic:view:35 academic:view:1000 academic:view:930 academic:view:860 academic:view:790 academic:view:720 academic:view:650 academic:view:580 academic:view:510 academic:view:440 academic:view:370 academic:view:300 academic:view:230 academic:view:160 academic:view:90 academic:view:20 academic:view:985 academic:view:915 academic:view:845 academic:view:775 academic:view:705 academic:view:635 academic:view:565 academic:view:537 academic:view:495 academic:view:425 academic:view:355 academic:view:285 academic:view:215 academic:view:145 academic:view:75 academic:view:5 academic:view:1040 academic:view:970 academic:view:900 academic:view:830 academic:view:760 academic:view:690 academic:view:676 academic:view:620 academic:view:550 academic:view:480 academic:view:410 academic:view:340 academic:view:270 academic:view:200 academic:view:130 academic:view:60 academic:view:32 academic:view:1025 academic:view:955 academic:view:885 academic:view:815 academic:view:745 academic:view:675 academic:view:605 academic:view:535 academic:view:465 academic:view:395 academic:view:325 academic:view:255 academic:view:185 academic:view:115 academic:view:45 academic:view:1010 academic:view:940 academic:view:870 academic:view:800 academic:view:730 academic:view:660 academic:view:590 academic:view:520 academic:view:450 academic:view:380 academic:view:310 academic:view:240 academic:view:170 academic:view:100 academic:view:30 academic:view:995 academic:view:925 academic:view:855 academic:view:785 academic:view:715 academic:view:645 academic:view:575 academic:view:505 academic:view:435 academic:view:365 academic:view:295 academic:view:225 academic:view:155 academic:view:85 academic:view:15 academic:view:980 academic:view:910 academic:view:840 academic:view:770 academic:view:700 academic:view:630 academic:view:560 academic:view:490 academic:view:420 academic:view:350 academic:view:280 academic:view:210 academic:view:140 academic:view:70 academic:view:0
+EXPIRE flower:academic:view-events:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261128:AC-H01 academic:view:951
+EXPIRE flower:academic:view-seen:20261128:AC-H01 7776000
+SADD flower:academic:view-seen:20261128:AC-H101 academic:view:349
+EXPIRE flower:academic:view-seen:20261128:AC-H101 7776000
+SADD flower:academic:view-seen:20261128:AC-H105 academic:view:517
+EXPIRE flower:academic:view-seen:20261128:AC-H105 7776000
+SADD flower:academic:view-seen:20261128:AC-H110 academic:view:559 academic:view:27
+EXPIRE flower:academic:view-seen:20261128:AC-H110 7776000
+SADD flower:academic:view-seen:20261128:AC-H111 academic:view:713
+EXPIRE flower:academic:view-seen:20261128:AC-H111 7776000
+SADD flower:academic:view-seen:20261128:AC-H119 academic:view:741 academic:view:83
+EXPIRE flower:academic:view-seen:20261128:AC-H119 7776000
+SADD flower:academic:view-seen:20261128:AC-H129 academic:view:1021 academic:view:881 academic:view:237
+EXPIRE flower:academic:view-seen:20261128:AC-H129 7776000
+SADD flower:academic:view-seen:20261128:AC-H130 academic:view:447
+EXPIRE flower:academic:view-seen:20261128:AC-H130 7776000
+SADD flower:academic:view-seen:20261128:AC-H142 academic:view:699 academic:view:461
+EXPIRE flower:academic:view-seen:20261128:AC-H142 7776000
+SADD flower:academic:view-seen:20261128:AC-H143 academic:view:629
+EXPIRE flower:academic:view-seen:20261128:AC-H143 7776000
+SADD flower:academic:view-seen:20261128:AC-H148 academic:view:503
+EXPIRE flower:academic:view-seen:20261128:AC-H148 7776000
+SADD flower:academic:view-seen:20261128:AC-H167 academic:view:363
+EXPIRE flower:academic:view-seen:20261128:AC-H167 7776000
+SADD flower:academic:view-seen:20261128:AC-H170 academic:view:251
+EXPIRE flower:academic:view-seen:20261128:AC-H170 7776000
+SADD flower:academic:view-seen:20261128:AC-H225 academic:view:1007 academic:view:937
+EXPIRE flower:academic:view-seen:20261128:AC-H225 7776000
+SADD flower:academic:view-seen:20261128:AC-H228 academic:view:839
+EXPIRE flower:academic:view-seen:20261128:AC-H228 7776000
+SADD flower:academic:view-seen:20261128:AC-H246 academic:view:391
+EXPIRE flower:academic:view-seen:20261128:AC-H246 7776000
+SADD flower:academic:view-seen:20261128:AC-H50 academic:view:377
+EXPIRE flower:academic:view-seen:20261128:AC-H50 7776000
+SADD flower:academic:view-seen:20261128:AC-H58 academic:view:307
+EXPIRE flower:academic:view-seen:20261128:AC-H58 7776000
+SADD flower:academic:view-seen:20261128:AC-H70 academic:view:167
+EXPIRE flower:academic:view-seen:20261128:AC-H70 7776000
+SADD flower:academic:view-seen:20261128:AC-H7182 academic:view:181
+EXPIRE flower:academic:view-seen:20261128:AC-H7182 7776000
+SADD flower:academic:view-seen:20261128:AC-H72 academic:view:867 academic:view:153
+EXPIRE flower:academic:view-seen:20261128:AC-H72 7776000
+SADD flower:academic:view-seen:20261128:AC-H81 academic:view:279
+EXPIRE flower:academic:view-seen:20261128:AC-H81 7776000
+SADD flower:academic:view-seen:20261128:AC-H94 academic:view:993
+EXPIRE flower:academic:view-seen:20261128:AC-H94 7776000
+SADD flower:academic:view-seen:20261128:AC-H99 academic:view:321
+EXPIRE flower:academic:view-seen:20261128:AC-H99 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN184 academic:view:671
+EXPIRE flower:academic:view-seen:20261128:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN188 academic:view:909 academic:view:433
+EXPIRE flower:academic:view-seen:20261128:AC-PVN188 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN196 academic:view:573
+EXPIRE flower:academic:view-seen:20261128:AC-PVN196 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN199 academic:view:979 academic:view:853
+EXPIRE flower:academic:view-seen:20261128:AC-PVN199 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN200 academic:view:811 academic:view:797 academic:view:69
+EXPIRE flower:academic:view-seen:20261128:AC-PVN200 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN201 academic:view:601
+EXPIRE flower:academic:view-seen:20261128:AC-PVN201 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN203 academic:view:643
+EXPIRE flower:academic:view-seen:20261128:AC-PVN203 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN205 academic:view:783 academic:view:293
+EXPIRE flower:academic:view-seen:20261128:AC-PVN205 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN209 academic:view:657
+EXPIRE flower:academic:view-seen:20261128:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN215 academic:view:587
+EXPIRE flower:academic:view-seen:20261128:AC-PVN215 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN226 academic:view:1049 academic:view:923
+EXPIRE flower:academic:view-seen:20261128:AC-PVN226 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN244 academic:view:419
+EXPIRE flower:academic:view-seen:20261128:AC-PVN244 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN279 academic:view:223 academic:view:209
+EXPIRE flower:academic:view-seen:20261128:AC-PVN279 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN283 academic:view:41
+EXPIRE flower:academic:view-seen:20261128:AC-PVN283 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN284 academic:view:727
+EXPIRE flower:academic:view-seen:20261128:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN285 academic:view:111
+EXPIRE flower:academic:view-seen:20261128:AC-PVN285 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN289 academic:view:139 academic:view:97
+EXPIRE flower:academic:view-seen:20261128:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN290 academic:view:489
+EXPIRE flower:academic:view-seen:20261128:AC-PVN290 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN293 academic:view:769 academic:view:13
+EXPIRE flower:academic:view-seen:20261128:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261128:AC-PVN297 academic:view:1035 academic:view:965 academic:view:895 academic:view:825 academic:view:755 academic:view:685 academic:view:615 academic:view:545 academic:view:531 academic:view:475 academic:view:405 academic:view:335 academic:view:265 academic:view:195 academic:view:125 academic:view:55
+EXPIRE flower:academic:view-seen:20261128:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261129:AC-H03 academic:view:964
+EXPIRE flower:academic:view-seen:20261129:AC-H03 7776000
+SADD flower:academic:view-seen:20261129:AC-H101 academic:view:824 academic:view:278
+EXPIRE flower:academic:view-seen:20261129:AC-H101 7776000
+SADD flower:academic:view-seen:20261129:AC-H105 academic:view:376 academic:view:194
+EXPIRE flower:academic:view-seen:20261129:AC-H105 7776000
+SADD flower:academic:view-seen:20261129:AC-H106 academic:view:978 academic:view:908
+EXPIRE flower:academic:view-seen:20261129:AC-H106 7776000
+SADD flower:academic:view-seen:20261129:AC-H111 academic:view:362
+EXPIRE flower:academic:view-seen:20261129:AC-H111 7776000
+SADD flower:academic:view-seen:20261129:AC-H116 academic:view:656 academic:view:166
+EXPIRE flower:academic:view-seen:20261129:AC-H116 7776000
+SADD flower:academic:view-seen:20261129:AC-H129 academic:view:446
+EXPIRE flower:academic:view-seen:20261129:AC-H129 7776000
+SADD flower:academic:view-seen:20261129:AC-H142 academic:view:642
+EXPIRE flower:academic:view-seen:20261129:AC-H142 7776000
+SADD flower:academic:view-seen:20261129:AC-H148 academic:view:838
+EXPIRE flower:academic:view-seen:20261129:AC-H148 7776000
+SADD flower:academic:view-seen:20261129:AC-H155 academic:view:1048
+EXPIRE flower:academic:view-seen:20261129:AC-H155 7776000
+SADD flower:academic:view-seen:20261129:AC-H167 academic:view:572
+EXPIRE flower:academic:view-seen:20261129:AC-H167 7776000
+SADD flower:academic:view-seen:20261129:AC-H169 academic:view:292
+EXPIRE flower:academic:view-seen:20261129:AC-H169 7776000
+SADD flower:academic:view-seen:20261129:AC-H170 academic:view:236 academic:view:124
+EXPIRE flower:academic:view-seen:20261129:AC-H170 7776000
+SADD flower:academic:view-seen:20261129:AC-H194 academic:view:152
+EXPIRE flower:academic:view-seen:20261129:AC-H194 7776000
+SADD flower:academic:view-seen:20261129:AC-H229 academic:view:502
+EXPIRE flower:academic:view-seen:20261129:AC-H229 7776000
+SADD flower:academic:view-seen:20261129:AC-H49 academic:view:698 academic:view:558
+EXPIRE flower:academic:view-seen:20261129:AC-H49 7776000
+SADD flower:academic:view-seen:20261129:AC-H61 academic:view:82
+EXPIRE flower:academic:view-seen:20261129:AC-H61 7776000
+SADD flower:academic:view-seen:20261129:AC-H70 academic:view:936 academic:view:586
+EXPIRE flower:academic:view-seen:20261129:AC-H70 7776000
+SADD flower:academic:view-seen:20261129:AC-H71 academic:view:1034 academic:view:54
+EXPIRE flower:academic:view-seen:20261129:AC-H71 7776000
+SADD flower:academic:view-seen:20261129:AC-H7182 academic:view:68
+EXPIRE flower:academic:view-seen:20261129:AC-H7182 7776000
+SADD flower:academic:view-seen:20261129:AC-H72 academic:view:334
+EXPIRE flower:academic:view-seen:20261129:AC-H72 7776000
+SADD flower:academic:view-seen:20261129:AC-H81 academic:view:768 academic:view:264
+EXPIRE flower:academic:view-seen:20261129:AC-H81 7776000
+SADD flower:academic:view-seen:20261129:AC-H94 academic:view:782
+EXPIRE flower:academic:view-seen:20261129:AC-H94 7776000
+SADD flower:academic:view-seen:20261129:AC-H99 academic:view:866
+EXPIRE flower:academic:view-seen:20261129:AC-H99 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN196 academic:view:516
+EXPIRE flower:academic:view-seen:20261129:AC-PVN196 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN201 academic:view:922
+EXPIRE flower:academic:view-seen:20261129:AC-PVN201 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN205 academic:view:544 academic:view:208 academic:view:26
+EXPIRE flower:academic:view-seen:20261129:AC-PVN205 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN207 academic:view:614 academic:view:432 academic:view:418
+EXPIRE flower:academic:view-seen:20261129:AC-PVN207 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN210 academic:view:12
+EXPIRE flower:academic:view-seen:20261129:AC-PVN210 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN215 academic:view:894 academic:view:712
+EXPIRE flower:academic:view-seen:20261129:AC-PVN215 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN217 academic:view:138
+EXPIRE flower:academic:view-seen:20261129:AC-PVN217 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN222 academic:view:754
+EXPIRE flower:academic:view-seen:20261129:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN226 academic:view:306
+EXPIRE flower:academic:view-seen:20261129:AC-PVN226 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN227 academic:view:796
+EXPIRE flower:academic:view-seen:20261129:AC-PVN227 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN279 academic:view:404
+EXPIRE flower:academic:view-seen:20261129:AC-PVN279 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN281 academic:view:1006
+EXPIRE flower:academic:view-seen:20261129:AC-PVN281 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN283 academic:view:992 academic:view:96
+EXPIRE flower:academic:view-seen:20261129:AC-PVN283 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN289 academic:view:474 academic:view:222
+EXPIRE flower:academic:view-seen:20261129:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN291 academic:view:852 academic:view:684
+EXPIRE flower:academic:view-seen:20261129:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN292 academic:view:628 academic:view:348
+EXPIRE flower:academic:view-seen:20261129:AC-PVN292 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN293 academic:view:488
+EXPIRE flower:academic:view-seen:20261129:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN295 academic:view:726
+EXPIRE flower:academic:view-seen:20261129:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261129:AC-PVN297 academic:view:1020 academic:view:950 academic:view:880 academic:view:810 academic:view:740 academic:view:670 academic:view:600 academic:view:530 academic:view:460 academic:view:390 academic:view:320 academic:view:250 academic:view:180 academic:view:110 academic:view:40
+EXPIRE flower:academic:view-seen:20261129:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261130:AC-H03 academic:view:487
+EXPIRE flower:academic:view-seen:20261130:AC-H03 7776000
+SADD flower:academic:view-seen:20261130:AC-H100 academic:view:613 academic:view:179
+EXPIRE flower:academic:view-seen:20261130:AC-H100 7776000
+SADD flower:academic:view-seen:20261130:AC-H106 academic:view:697 academic:view:221
+EXPIRE flower:academic:view-seen:20261130:AC-H106 7776000
+SADD flower:academic:view-seen:20261130:AC-H114 academic:view:921
+EXPIRE flower:academic:view-seen:20261130:AC-H114 7776000
+SADD flower:academic:view-seen:20261130:AC-H119 academic:view:809
+EXPIRE flower:academic:view-seen:20261130:AC-H119 7776000
+SADD flower:academic:view-seen:20261130:AC-H129 academic:view:403
+EXPIRE flower:academic:view-seen:20261130:AC-H129 7776000
+SADD flower:academic:view-seen:20261130:AC-H142 academic:view:389
+EXPIRE flower:academic:view-seen:20261130:AC-H142 7776000
+SADD flower:academic:view-seen:20261130:AC-H143 academic:view:291 academic:view:193
+EXPIRE flower:academic:view-seen:20261130:AC-H143 7776000
+SADD flower:academic:view-seen:20261130:AC-H155 academic:view:319
+EXPIRE flower:academic:view-seen:20261130:AC-H155 7776000
+SADD flower:academic:view-seen:20261130:AC-H167 academic:view:557 academic:view:207
+EXPIRE flower:academic:view-seen:20261130:AC-H167 7776000
+SADD flower:academic:view-seen:20261130:AC-H170 academic:view:263
+EXPIRE flower:academic:view-seen:20261130:AC-H170 7776000
+SADD flower:academic:view-seen:20261130:AC-H194 academic:view:753
+EXPIRE flower:academic:view-seen:20261130:AC-H194 7776000
+SADD flower:academic:view-seen:20261130:AC-H225 academic:view:459 academic:view:67
+EXPIRE flower:academic:view-seen:20261130:AC-H225 7776000
+SADD flower:academic:view-seen:20261130:AC-H228 academic:view:1047 academic:view:781 academic:view:333
+EXPIRE flower:academic:view-seen:20261130:AC-H228 7776000
+SADD flower:academic:view-seen:20261130:AC-H50 academic:view:669
+EXPIRE flower:academic:view-seen:20261130:AC-H50 7776000
+SADD flower:academic:view-seen:20261130:AC-H53 academic:view:109
+EXPIRE flower:academic:view-seen:20261130:AC-H53 7776000
+SADD flower:academic:view-seen:20261130:AC-H61 academic:view:991
+EXPIRE flower:academic:view-seen:20261130:AC-H61 7776000
+SADD flower:academic:view-seen:20261130:AC-H70 academic:view:767
+EXPIRE flower:academic:view-seen:20261130:AC-H70 7776000
+SADD flower:academic:view-seen:20261130:AC-H7182 academic:view:151
+EXPIRE flower:academic:view-seen:20261130:AC-H7182 7776000
+SADD flower:academic:view-seen:20261130:AC-H72 academic:view:1019
+EXPIRE flower:academic:view-seen:20261130:AC-H72 7776000
+SADD flower:academic:view-seen:20261130:AC-H81 academic:view:823
+EXPIRE flower:academic:view-seen:20261130:AC-H81 7776000
+SADD flower:academic:view-seen:20261130:AC-H94 academic:view:949 academic:view:907 academic:view:249 academic:view:53
+EXPIRE flower:academic:view-seen:20261130:AC-H94 7776000
+SADD flower:academic:view-seen:20261130:AC-H98 academic:view:641
+EXPIRE flower:academic:view-seen:20261130:AC-H98 7776000
+SADD flower:academic:view-seen:20261130:AC-H99 academic:view:977
+EXPIRE flower:academic:view-seen:20261130:AC-H99 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN184 academic:view:711 academic:view:683
+EXPIRE flower:academic:view-seen:20261130:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN188 academic:view:837 academic:view:599
+EXPIRE flower:academic:view-seen:20261130:AC-PVN188 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN205 academic:view:11
+EXPIRE flower:academic:view-seen:20261130:AC-PVN205 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN209 academic:view:361
+EXPIRE flower:academic:view-seen:20261130:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN215 academic:view:851 academic:view:137
+EXPIRE flower:academic:view-seen:20261130:AC-PVN215 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN222 academic:view:739 academic:view:627
+EXPIRE flower:academic:view-seen:20261130:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN227 academic:view:1033
+EXPIRE flower:academic:view-seen:20261130:AC-PVN227 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN244 academic:view:501 academic:view:417
+EXPIRE flower:academic:view-seen:20261130:AC-PVN244 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN275 academic:view:123
+EXPIRE flower:academic:view-seen:20261130:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN279 academic:view:529
+EXPIRE flower:academic:view-seen:20261130:AC-PVN279 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN280 academic:view:81
+EXPIRE flower:academic:view-seen:20261130:AC-PVN280 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN281 academic:view:277
+EXPIRE flower:academic:view-seen:20261130:AC-PVN281 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN284 academic:view:963 academic:view:893
+EXPIRE flower:academic:view-seen:20261130:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN285 academic:view:879
+EXPIRE flower:academic:view-seen:20261130:AC-PVN285 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN289 academic:view:473
+EXPIRE flower:academic:view-seen:20261130:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN291 academic:view:571
+EXPIRE flower:academic:view-seen:20261130:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN293 academic:view:431
+EXPIRE flower:academic:view-seen:20261130:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN295 academic:view:543 academic:view:39
+EXPIRE flower:academic:view-seen:20261130:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261130:AC-PVN297 academic:view:1005 academic:view:935 academic:view:865 academic:view:795 academic:view:725 academic:view:655 academic:view:585 academic:view:515 academic:view:445 academic:view:375 academic:view:347 academic:view:305 academic:view:235 academic:view:165 academic:view:95 academic:view:25
+EXPIRE flower:academic:view-seen:20261130:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261201:AC-H100 academic:view:962 academic:view:556
+EXPIRE flower:academic:view-seen:20261201:AC-H100 7776000
+SADD flower:academic:view-seen:20261201:AC-H101 academic:view:794
+EXPIRE flower:academic:view-seen:20261201:AC-H101 7776000
+SADD flower:academic:view-seen:20261201:AC-H119 academic:view:808 academic:view:654
+EXPIRE flower:academic:view-seen:20261201:AC-H119 7776000
+SADD flower:academic:view-seen:20261201:AC-H142 academic:view:836
+EXPIRE flower:academic:view-seen:20261201:AC-H142 7776000
+SADD flower:academic:view-seen:20261201:AC-H148 academic:view:262
+EXPIRE flower:academic:view-seen:20261201:AC-H148 7776000
+SADD flower:academic:view-seen:20261201:AC-H170 academic:view:374
+EXPIRE flower:academic:view-seen:20261201:AC-H170 7776000
+SADD flower:academic:view-seen:20261201:AC-H229 academic:view:766 academic:view:192
+EXPIRE flower:academic:view-seen:20261201:AC-H229 7776000
+SADD flower:academic:view-seen:20261201:AC-H246 academic:view:864
+EXPIRE flower:academic:view-seen:20261201:AC-H246 7776000
+SADD flower:academic:view-seen:20261201:AC-H45 academic:view:696 academic:view:682 academic:view:38
+EXPIRE flower:academic:view-seen:20261201:AC-H45 7776000
+SADD flower:academic:view-seen:20261201:AC-H49 academic:view:584 academic:view:458 academic:view:108
+EXPIRE flower:academic:view-seen:20261201:AC-H49 7776000
+SADD flower:academic:view-seen:20261201:AC-H63 academic:view:738 academic:view:122
+EXPIRE flower:academic:view-seen:20261201:AC-H63 7776000
+SADD flower:academic:view-seen:20261201:AC-H67 academic:view:388 academic:view:276
+EXPIRE flower:academic:view-seen:20261201:AC-H67 7776000
+SADD flower:academic:view-seen:20261201:AC-H70 academic:view:752 academic:view:24
+EXPIRE flower:academic:view-seen:20261201:AC-H70 7776000
+SADD flower:academic:view-seen:20261201:AC-H7182 academic:view:1032
+EXPIRE flower:academic:view-seen:20261201:AC-H7182 7776000
+SADD flower:academic:view-seen:20261201:AC-H81 academic:view:668
+EXPIRE flower:academic:view-seen:20261201:AC-H81 7776000
+SADD flower:academic:view-seen:20261201:AC-H86 academic:view:444
+EXPIRE flower:academic:view-seen:20261201:AC-H86 7776000
+SADD flower:academic:view-seen:20261201:AC-H98 academic:view:948 academic:view:416
+EXPIRE flower:academic:view-seen:20261201:AC-H98 7776000
+SADD flower:academic:view-seen:20261201:AC-H99 academic:view:892 academic:view:486
+EXPIRE flower:academic:view-seen:20261201:AC-H99 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN184 academic:view:1004 academic:view:906
+EXPIRE flower:academic:view-seen:20261201:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN199 academic:view:304
+EXPIRE flower:academic:view-seen:20261201:AC-PVN199 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN201 academic:view:66
+EXPIRE flower:academic:view-seen:20261201:AC-PVN201 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN205 academic:view:248
+EXPIRE flower:academic:view-seen:20261201:AC-PVN205 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN209 academic:view:514 academic:view:318
+EXPIRE flower:academic:view-seen:20261201:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN213 academic:view:346
+EXPIRE flower:academic:view-seen:20261201:AC-PVN213 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN214 academic:view:52
+EXPIRE flower:academic:view-seen:20261201:AC-PVN214 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN217 academic:view:542
+EXPIRE flower:academic:view-seen:20261201:AC-PVN217 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN222 academic:view:1046
+EXPIRE flower:academic:view-seen:20261201:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN226 academic:view:976
+EXPIRE flower:academic:view-seen:20261201:AC-PVN226 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN275 academic:view:206 academic:view:178
+EXPIRE flower:academic:view-seen:20261201:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN276 academic:view:402
+EXPIRE flower:academic:view-seen:20261201:AC-PVN276 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN280 academic:view:822
+EXPIRE flower:academic:view-seen:20261201:AC-PVN280 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN283 academic:view:1018 academic:view:234
+EXPIRE flower:academic:view-seen:20261201:AC-PVN283 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN285 academic:view:164
+EXPIRE flower:academic:view-seen:20261201:AC-PVN285 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN289 academic:view:878
+EXPIRE flower:academic:view-seen:20261201:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN290 academic:view:94
+EXPIRE flower:academic:view-seen:20261201:AC-PVN290 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN291 academic:view:626 academic:view:598
+EXPIRE flower:academic:view-seen:20261201:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN292 academic:view:934
+EXPIRE flower:academic:view-seen:20261201:AC-PVN292 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN293 academic:view:724
+EXPIRE flower:academic:view-seen:20261201:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN294 academic:view:612
+EXPIRE flower:academic:view-seen:20261201:AC-PVN294 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN295 academic:view:136
+EXPIRE flower:academic:view-seen:20261201:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN296 academic:view:528
+EXPIRE flower:academic:view-seen:20261201:AC-PVN296 7776000
+SADD flower:academic:view-seen:20261201:AC-PVN297 academic:view:990 academic:view:920 academic:view:850 academic:view:780 academic:view:710 academic:view:640 academic:view:570 academic:view:500 academic:view:472 academic:view:430 academic:view:360 academic:view:332 academic:view:290 academic:view:220 academic:view:150 academic:view:80 academic:view:10
+EXPIRE flower:academic:view-seen:20261201:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261202:AC-H03 academic:view:457
+EXPIRE flower:academic:view-seen:20261202:AC-H03 7776000
+SADD flower:academic:view-seen:20261202:AC-H101 academic:view:821
+EXPIRE flower:academic:view-seen:20261202:AC-H101 7776000
+SADD flower:academic:view-seen:20261202:AC-H105 academic:view:807
+EXPIRE flower:academic:view-seen:20261202:AC-H105 7776000
+SADD flower:academic:view-seen:20261202:AC-H106 academic:view:1031
+EXPIRE flower:academic:view-seen:20261202:AC-H106 7776000
+SADD flower:academic:view-seen:20261202:AC-H110 academic:view:373
+EXPIRE flower:academic:view-seen:20261202:AC-H110 7776000
+SADD flower:academic:view-seen:20261202:AC-H114 academic:view:597 academic:view:233
+EXPIRE flower:academic:view-seen:20261202:AC-H114 7776000
+SADD flower:academic:view-seen:20261202:AC-H119 academic:view:709
+EXPIRE flower:academic:view-seen:20261202:AC-H119 7776000
+SADD flower:academic:view-seen:20261202:AC-H142 academic:view:191
+EXPIRE flower:academic:view-seen:20261202:AC-H142 7776000
+SADD flower:academic:view-seen:20261202:AC-H143 academic:view:289
+EXPIRE flower:academic:view-seen:20261202:AC-H143 7776000
+SADD flower:academic:view-seen:20261202:AC-H148 academic:view:779 academic:view:751
+EXPIRE flower:academic:view-seen:20261202:AC-H148 7776000
+SADD flower:academic:view-seen:20261202:AC-H169 academic:view:737 academic:view:611
+EXPIRE flower:academic:view-seen:20261202:AC-H169 7776000
+SADD flower:academic:view-seen:20261202:AC-H170 academic:view:863 academic:view:723 academic:view:569
+EXPIRE flower:academic:view-seen:20261202:AC-H170 7776000
+SADD flower:academic:view-seen:20261202:AC-H225 academic:view:317
+EXPIRE flower:academic:view-seen:20261202:AC-H225 7776000
+SADD flower:academic:view-seen:20261202:AC-H228 academic:view:947
+EXPIRE flower:academic:view-seen:20261202:AC-H228 7776000
+SADD flower:academic:view-seen:20261202:AC-H229 academic:view:933 academic:view:247
+EXPIRE flower:academic:view-seen:20261202:AC-H229 7776000
+SADD flower:academic:view-seen:20261202:AC-H246 academic:view:121
+EXPIRE flower:academic:view-seen:20261202:AC-H246 7776000
+SADD flower:academic:view-seen:20261202:AC-H45 academic:view:177
+EXPIRE flower:academic:view-seen:20261202:AC-H45 7776000
+SADD flower:academic:view-seen:20261202:AC-H49 academic:view:163
+EXPIRE flower:academic:view-seen:20261202:AC-H49 7776000
+SADD flower:academic:view-seen:20261202:AC-H58 academic:view:331
+EXPIRE flower:academic:view-seen:20261202:AC-H58 7776000
+SADD flower:academic:view-seen:20261202:AC-H67 academic:view:401
+EXPIRE flower:academic:view-seen:20261202:AC-H67 7776000
+SADD flower:academic:view-seen:20261202:AC-H70 academic:view:37
+EXPIRE flower:academic:view-seen:20261202:AC-H70 7776000
+SADD flower:academic:view-seen:20261202:AC-H7182 academic:view:499
+EXPIRE flower:academic:view-seen:20261202:AC-H7182 7776000
+SADD flower:academic:view-seen:20261202:AC-H78 academic:view:93
+EXPIRE flower:academic:view-seen:20261202:AC-H78 7776000
+SADD flower:academic:view-seen:20261202:AC-H81 academic:view:639 academic:view:513
+EXPIRE flower:academic:view-seen:20261202:AC-H81 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN184 academic:view:849
+EXPIRE flower:academic:view-seen:20261202:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN188 academic:view:1017 academic:view:1003
+EXPIRE flower:academic:view-seen:20261202:AC-PVN188 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN196 academic:view:79
+EXPIRE flower:academic:view-seen:20261202:AC-PVN196 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN203 academic:view:471
+EXPIRE flower:academic:view-seen:20261202:AC-PVN203 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN209 academic:view:107
+EXPIRE flower:academic:view-seen:20261202:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN210 academic:view:303
+EXPIRE flower:academic:view-seen:20261202:AC-PVN210 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN212 academic:view:891 academic:view:583 academic:view:541
+EXPIRE flower:academic:view-seen:20261202:AC-PVN212 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN222 academic:view:793
+EXPIRE flower:academic:view-seen:20261202:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN226 academic:view:429
+EXPIRE flower:academic:view-seen:20261202:AC-PVN226 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN244 academic:view:51
+EXPIRE flower:academic:view-seen:20261202:AC-PVN244 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN275 academic:view:961 academic:view:877
+EXPIRE flower:academic:view-seen:20261202:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN279 academic:view:23
+EXPIRE flower:academic:view-seen:20261202:AC-PVN279 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN280 academic:view:387
+EXPIRE flower:academic:view-seen:20261202:AC-PVN280 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN281 academic:view:681 academic:view:653
+EXPIRE flower:academic:view-seen:20261202:AC-PVN281 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN284 academic:view:149
+EXPIRE flower:academic:view-seen:20261202:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN285 academic:view:527
+EXPIRE flower:academic:view-seen:20261202:AC-PVN285 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN289 academic:view:667
+EXPIRE flower:academic:view-seen:20261202:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN292 academic:view:919
+EXPIRE flower:academic:view-seen:20261202:AC-PVN292 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN293 academic:view:261
+EXPIRE flower:academic:view-seen:20261202:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN295 academic:view:443 academic:view:219 academic:view:9
+EXPIRE flower:academic:view-seen:20261202:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN296 academic:view:989
+EXPIRE flower:academic:view-seen:20261202:AC-PVN296 7776000
+SADD flower:academic:view-seen:20261202:AC-PVN297 academic:view:1045 academic:view:975 academic:view:905 academic:view:835 academic:view:765 academic:view:695 academic:view:625 academic:view:555 academic:view:485 academic:view:415 academic:view:359 academic:view:345 academic:view:275 academic:view:205 academic:view:135 academic:view:65
+EXPIRE flower:academic:view-seen:20261202:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261203:AC-H100 academic:view:22
+EXPIRE flower:academic:view-seen:20261203:AC-H100 7776000
+SADD flower:academic:view-seen:20261203:AC-H101 academic:view:778
+EXPIRE flower:academic:view-seen:20261203:AC-H101 7776000
+SADD flower:academic:view-seen:20261203:AC-H106 academic:view:36
+EXPIRE flower:academic:view-seen:20261203:AC-H106 7776000
+SADD flower:academic:view-seen:20261203:AC-H111 academic:view:652 academic:view:554
+EXPIRE flower:academic:view-seen:20261203:AC-H111 7776000
+SADD flower:academic:view-seen:20261203:AC-H114 academic:view:904 academic:view:596
+EXPIRE flower:academic:view-seen:20261203:AC-H114 7776000
+SADD flower:academic:view-seen:20261203:AC-H119 academic:view:988 academic:view:442
+EXPIRE flower:academic:view-seen:20261203:AC-H119 7776000
+SADD flower:academic:view-seen:20261203:AC-H129 academic:view:92
+EXPIRE flower:academic:view-seen:20261203:AC-H129 7776000
+SADD flower:academic:view-seen:20261203:AC-H148 academic:view:806 academic:view:638
+EXPIRE flower:academic:view-seen:20261203:AC-H148 7776000
+SADD flower:academic:view-seen:20261203:AC-H155 academic:view:302
+EXPIRE flower:academic:view-seen:20261203:AC-H155 7776000
+SADD flower:academic:view-seen:20261203:AC-H167 academic:view:792 academic:view:64
+EXPIRE flower:academic:view-seen:20261203:AC-H167 7776000
+SADD flower:academic:view-seen:20261203:AC-H170 academic:view:344
+EXPIRE flower:academic:view-seen:20261203:AC-H170 7776000
+SADD flower:academic:view-seen:20261203:AC-H228 academic:view:666 academic:view:386
+EXPIRE flower:academic:view-seen:20261203:AC-H228 7776000
+SADD flower:academic:view-seen:20261203:AC-H45 academic:view:1002 academic:view:568 academic:view:134
+EXPIRE flower:academic:view-seen:20261203:AC-H45 7776000
+SADD flower:academic:view-seen:20261203:AC-H49 academic:view:834 academic:view:414
+EXPIRE flower:academic:view-seen:20261203:AC-H49 7776000
+SADD flower:academic:view-seen:20261203:AC-H50 academic:view:694
+EXPIRE flower:academic:view-seen:20261203:AC-H50 7776000
+SADD flower:academic:view-seen:20261203:AC-H53 academic:view:876 academic:view:848 academic:view:358
+EXPIRE flower:academic:view-seen:20261203:AC-H53 7776000
+SADD flower:academic:view-seen:20261203:AC-H63 academic:view:946
+EXPIRE flower:academic:view-seen:20261203:AC-H63 7776000
+SADD flower:academic:view-seen:20261203:AC-H7182 academic:view:176
+EXPIRE flower:academic:view-seen:20261203:AC-H7182 7776000
+SADD flower:academic:view-seen:20261203:AC-H72 academic:view:8
+EXPIRE flower:academic:view-seen:20261203:AC-H72 7776000
+SADD flower:academic:view-seen:20261203:AC-H78 academic:view:932 academic:view:316
+EXPIRE flower:academic:view-seen:20261203:AC-H78 7776000
+SADD flower:academic:view-seen:20261203:AC-H86 academic:view:526 academic:view:456 academic:view:288 academic:view:218
+EXPIRE flower:academic:view-seen:20261203:AC-H86 7776000
+SADD flower:academic:view-seen:20261203:AC-H98 academic:view:162
+EXPIRE flower:academic:view-seen:20261203:AC-H98 7776000
+SADD flower:academic:view-seen:20261203:AC-H99 academic:view:512
+EXPIRE flower:academic:view-seen:20261203:AC-H99 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN196 academic:view:862 academic:view:372
+EXPIRE flower:academic:view-seen:20261203:AC-PVN196 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN200 academic:view:78
+EXPIRE flower:academic:view-seen:20261203:AC-PVN200 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN203 academic:view:582
+EXPIRE flower:academic:view-seen:20261203:AC-PVN203 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN207 academic:view:498
+EXPIRE flower:academic:view-seen:20261203:AC-PVN207 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN212 academic:view:1016
+EXPIRE flower:academic:view-seen:20261203:AC-PVN212 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN213 academic:view:204
+EXPIRE flower:academic:view-seen:20261203:AC-PVN213 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN222 academic:view:274
+EXPIRE flower:academic:view-seen:20261203:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN227 academic:view:974 academic:view:428
+EXPIRE flower:academic:view-seen:20261203:AC-PVN227 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN275 academic:view:736
+EXPIRE flower:academic:view-seen:20261203:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN280 academic:view:764
+EXPIRE flower:academic:view-seen:20261203:AC-PVN280 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN281 academic:view:232
+EXPIRE flower:academic:view-seen:20261203:AC-PVN281 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN284 academic:view:106
+EXPIRE flower:academic:view-seen:20261203:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN285 academic:view:624
+EXPIRE flower:academic:view-seen:20261203:AC-PVN285 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN289 academic:view:722 academic:view:484
+EXPIRE flower:academic:view-seen:20261203:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN293 academic:view:918 academic:view:708
+EXPIRE flower:academic:view-seen:20261203:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN294 academic:view:246 academic:view:148
+EXPIRE flower:academic:view-seen:20261203:AC-PVN294 7776000
+SADD flower:academic:view-seen:20261203:AC-PVN297 academic:view:1044 academic:view:1030 academic:view:960 academic:view:890 academic:view:820 academic:view:750 academic:view:680 academic:view:610 academic:view:540 academic:view:470 academic:view:400 academic:view:330 academic:view:260 academic:view:190 academic:view:120 academic:view:50
+EXPIRE flower:academic:view-seen:20261203:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261204:AC-H01 academic:view:931 academic:view:721
+EXPIRE flower:academic:view-seen:20261204:AC-H01 7776000
+SADD flower:academic:view-seen:20261204:AC-H03 academic:view:483
+EXPIRE flower:academic:view-seen:20261204:AC-H03 7776000
+SADD flower:academic:view-seen:20261204:AC-H100 academic:view:917 academic:view:371
+EXPIRE flower:academic:view-seen:20261204:AC-H100 7776000
+SADD flower:academic:view-seen:20261204:AC-H106 academic:view:567
+EXPIRE flower:academic:view-seen:20261204:AC-H106 7776000
+SADD flower:academic:view-seen:20261204:AC-H111 academic:view:1029 academic:view:819
+EXPIRE flower:academic:view-seen:20261204:AC-H111 7776000
+SADD flower:academic:view-seen:20261204:AC-H119 academic:view:189
+EXPIRE flower:academic:view-seen:20261204:AC-H119 7776000
+SADD flower:academic:view-seen:20261204:AC-H129 academic:view:497 academic:view:161
+EXPIRE flower:academic:view-seen:20261204:AC-H129 7776000
+SADD flower:academic:view-seen:20261204:AC-H130 academic:view:581 academic:view:147
+EXPIRE flower:academic:view-seen:20261204:AC-H130 7776000
+SADD flower:academic:view-seen:20261204:AC-H143 academic:view:973 academic:view:231
+EXPIRE flower:academic:view-seen:20261204:AC-H143 7776000
+SADD flower:academic:view-seen:20261204:AC-H148 academic:view:637
+EXPIRE flower:academic:view-seen:20261204:AC-H148 7776000
+SADD flower:academic:view-seen:20261204:AC-H167 academic:view:763
+EXPIRE flower:academic:view-seen:20261204:AC-H167 7776000
+SADD flower:academic:view-seen:20261204:AC-H194 academic:view:511
+EXPIRE flower:academic:view-seen:20261204:AC-H194 7776000
+SADD flower:academic:view-seen:20261204:AC-H225 academic:view:49
+EXPIRE flower:academic:view-seen:20261204:AC-H225 7776000
+SADD flower:academic:view-seen:20261204:AC-H228 academic:view:847 academic:view:623
+EXPIRE flower:academic:view-seen:20261204:AC-H228 7776000
+SADD flower:academic:view-seen:20261204:AC-H229 academic:view:469 academic:view:399
+EXPIRE flower:academic:view-seen:20261204:AC-H229 7776000
+SADD flower:academic:view-seen:20261204:AC-H50 academic:view:441
+EXPIRE flower:academic:view-seen:20261204:AC-H50 7776000
+SADD flower:academic:view-seen:20261204:AC-H53 academic:view:63 academic:view:21
+EXPIRE flower:academic:view-seen:20261204:AC-H53 7776000
+SADD flower:academic:view-seen:20261204:AC-H58 academic:view:287
+EXPIRE flower:academic:view-seen:20261204:AC-H58 7776000
+SADD flower:academic:view-seen:20261204:AC-H67 academic:view:273 academic:view:133
+EXPIRE flower:academic:view-seen:20261204:AC-H67 7776000
+SADD flower:academic:view-seen:20261204:AC-H70 academic:view:833 academic:view:77
+EXPIRE flower:academic:view-seen:20261204:AC-H70 7776000
+SADD flower:academic:view-seen:20261204:AC-H78 academic:view:707 academic:view:217
+EXPIRE flower:academic:view-seen:20261204:AC-H78 7776000
+SADD flower:academic:view-seen:20261204:AC-H86 academic:view:889 academic:view:679
+EXPIRE flower:academic:view-seen:20261204:AC-H86 7776000
+SADD flower:academic:view-seen:20261204:AC-H94 academic:view:539
+EXPIRE flower:academic:view-seen:20261204:AC-H94 7776000
+SADD flower:academic:view-seen:20261204:AC-H98 academic:view:119
+EXPIRE flower:academic:view-seen:20261204:AC-H98 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN184 academic:view:1001
+EXPIRE flower:academic:view-seen:20261204:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN188 academic:view:651
+EXPIRE flower:academic:view-seen:20261204:AC-PVN188 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN200 academic:view:1043 academic:view:609 academic:view:553
+EXPIRE flower:academic:view-seen:20261204:AC-PVN200 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN201 academic:view:777
+EXPIRE flower:academic:view-seen:20261204:AC-PVN201 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN207 academic:view:343
+EXPIRE flower:academic:view-seen:20261204:AC-PVN207 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN210 academic:view:959 academic:view:749 academic:view:413
+EXPIRE flower:academic:view-seen:20261204:AC-PVN210 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN214 academic:view:791
+EXPIRE flower:academic:view-seen:20261204:AC-PVN214 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN217 academic:view:427
+EXPIRE flower:academic:view-seen:20261204:AC-PVN217 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN226 academic:view:7
+EXPIRE flower:academic:view-seen:20261204:AC-PVN226 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN244 academic:view:91
+EXPIRE flower:academic:view-seen:20261204:AC-PVN244 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN275 academic:view:987
+EXPIRE flower:academic:view-seen:20261204:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN289 academic:view:357
+EXPIRE flower:academic:view-seen:20261204:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN291 academic:view:903 academic:view:301
+EXPIRE flower:academic:view-seen:20261204:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN292 academic:view:693 academic:view:329
+EXPIRE flower:academic:view-seen:20261204:AC-PVN292 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN295 academic:view:861
+EXPIRE flower:academic:view-seen:20261204:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN296 academic:view:203
+EXPIRE flower:academic:view-seen:20261204:AC-PVN296 7776000
+SADD flower:academic:view-seen:20261204:AC-PVN297 academic:view:1015 academic:view:945 academic:view:875 academic:view:805 academic:view:735 academic:view:665 academic:view:595 academic:view:525 academic:view:455 academic:view:385 academic:view:315 academic:view:259 academic:view:245 academic:view:175 academic:view:105 academic:view:35
+EXPIRE flower:academic:view-seen:20261204:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261205:AC-H01 academic:view:132
+EXPIRE flower:academic:view-seen:20261205:AC-H01 7776000
+SADD flower:academic:view-seen:20261205:AC-H03 academic:view:1014 academic:view:468
+EXPIRE flower:academic:view-seen:20261205:AC-H03 7776000
+SADD flower:academic:view-seen:20261205:AC-H105 academic:view:104
+EXPIRE flower:academic:view-seen:20261205:AC-H105 7776000
+SADD flower:academic:view-seen:20261205:AC-H106 academic:view:958 academic:view:832
+EXPIRE flower:academic:view-seen:20261205:AC-H106 7776000
+SADD flower:academic:view-seen:20261205:AC-H110 academic:view:748 academic:view:622
+EXPIRE flower:academic:view-seen:20261205:AC-H110 7776000
+SADD flower:academic:view-seen:20261205:AC-H114 academic:view:272
+EXPIRE flower:academic:view-seen:20261205:AC-H114 7776000
+SADD flower:academic:view-seen:20261205:AC-H116 academic:view:538
+EXPIRE flower:academic:view-seen:20261205:AC-H116 7776000
+SADD flower:academic:view-seen:20261205:AC-H119 academic:view:286
+EXPIRE flower:academic:view-seen:20261205:AC-H119 7776000
+SADD flower:academic:view-seen:20261205:AC-H130 academic:view:566 academic:view:384
+EXPIRE flower:academic:view-seen:20261205:AC-H130 7776000
+SADD flower:academic:view-seen:20261205:AC-H142 academic:view:34
+EXPIRE flower:academic:view-seen:20261205:AC-H142 7776000
+SADD flower:academic:view-seen:20261205:AC-H148 academic:view:608
+EXPIRE flower:academic:view-seen:20261205:AC-H148 7776000
+SADD flower:academic:view-seen:20261205:AC-H155 academic:view:356
+EXPIRE flower:academic:view-seen:20261205:AC-H155 7776000
+SADD flower:academic:view-seen:20261205:AC-H167 academic:view:706
+EXPIRE flower:academic:view-seen:20261205:AC-H167 7776000
+SADD flower:academic:view-seen:20261205:AC-H170 academic:view:916 academic:view:62
+EXPIRE flower:academic:view-seen:20261205:AC-H170 7776000
+SADD flower:academic:view-seen:20261205:AC-H225 academic:view:818 academic:view:636 academic:view:118
+EXPIRE flower:academic:view-seen:20261205:AC-H225 7776000
+SADD flower:academic:view-seen:20261205:AC-H228 academic:view:454
+EXPIRE flower:academic:view-seen:20261205:AC-H228 7776000
+SADD flower:academic:view-seen:20261205:AC-H53 academic:view:6
+EXPIRE flower:academic:view-seen:20261205:AC-H53 7776000
+SADD flower:academic:view-seen:20261205:AC-H61 academic:view:314
+EXPIRE flower:academic:view-seen:20261205:AC-H61 7776000
+SADD flower:academic:view-seen:20261205:AC-H63 academic:view:1028 academic:view:146
+EXPIRE flower:academic:view-seen:20261205:AC-H63 7776000
+SADD flower:academic:view-seen:20261205:AC-H71 academic:view:1042
+EXPIRE flower:academic:view-seen:20261205:AC-H71 7776000
+SADD flower:academic:view-seen:20261205:AC-H7182 academic:view:664 academic:view:76
+EXPIRE flower:academic:view-seen:20261205:AC-H7182 7776000
+SADD flower:academic:view-seen:20261205:AC-H72 academic:view:888
+EXPIRE flower:academic:view-seen:20261205:AC-H72 7776000
+SADD flower:academic:view-seen:20261205:AC-H94 academic:view:496 academic:view:412
+EXPIRE flower:academic:view-seen:20261205:AC-H94 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN203 academic:view:216
+EXPIRE flower:academic:view-seen:20261205:AC-PVN203 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN207 academic:view:986 academic:view:552
+EXPIRE flower:academic:view-seen:20261205:AC-PVN207 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN212 academic:view:972
+EXPIRE flower:academic:view-seen:20261205:AC-PVN212 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN214 academic:view:874 academic:view:188
+EXPIRE flower:academic:view-seen:20261205:AC-PVN214 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN217 academic:view:398
+EXPIRE flower:academic:view-seen:20261205:AC-PVN217 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN222 academic:view:902
+EXPIRE flower:academic:view-seen:20261205:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN227 academic:view:692
+EXPIRE flower:academic:view-seen:20261205:AC-PVN227 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN275 academic:view:762
+EXPIRE flower:academic:view-seen:20261205:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN279 academic:view:846 academic:view:482
+EXPIRE flower:academic:view-seen:20261205:AC-PVN279 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN280 academic:view:594
+EXPIRE flower:academic:view-seen:20261205:AC-PVN280 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN283 academic:view:244 academic:view:174
+EXPIRE flower:academic:view-seen:20261205:AC-PVN283 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN285 academic:view:678 academic:view:328
+EXPIRE flower:academic:view-seen:20261205:AC-PVN285 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN291 academic:view:524
+EXPIRE flower:academic:view-seen:20261205:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN292 academic:view:944 academic:view:776
+EXPIRE flower:academic:view-seen:20261205:AC-PVN292 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN293 academic:view:426 academic:view:342
+EXPIRE flower:academic:view-seen:20261205:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN294 academic:view:258
+EXPIRE flower:academic:view-seen:20261205:AC-PVN294 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN295 academic:view:48
+EXPIRE flower:academic:view-seen:20261205:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN296 academic:view:804 academic:view:734 academic:view:202
+EXPIRE flower:academic:view-seen:20261205:AC-PVN296 7776000
+SADD flower:academic:view-seen:20261205:AC-PVN297 academic:view:1000 academic:view:930 academic:view:860 academic:view:790 academic:view:720 academic:view:650 academic:view:580 academic:view:510 academic:view:440 academic:view:370 academic:view:300 academic:view:230 academic:view:160 academic:view:90 academic:view:20
+EXPIRE flower:academic:view-seen:20261205:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261206:AC-H03 academic:view:873
+EXPIRE flower:academic:view-seen:20261206:AC-H03 7776000
+SADD flower:academic:view-seen:20261206:AC-H101 academic:view:1013 academic:view:859 academic:view:747 academic:view:733 academic:view:593
+EXPIRE flower:academic:view-seen:20261206:AC-H101 7776000
+SADD flower:academic:view-seen:20261206:AC-H106 academic:view:831 academic:view:411
+EXPIRE flower:academic:view-seen:20261206:AC-H106 7776000
+SADD flower:academic:view-seen:20261206:AC-H116 academic:view:159
+EXPIRE flower:academic:view-seen:20261206:AC-H116 7776000
+SADD flower:academic:view-seen:20261206:AC-H130 academic:view:901 academic:view:299
+EXPIRE flower:academic:view-seen:20261206:AC-H130 7776000
+SADD flower:academic:view-seen:20261206:AC-H143 academic:view:817
+EXPIRE flower:academic:view-seen:20261206:AC-H143 7776000
+SADD flower:academic:view-seen:20261206:AC-H155 academic:view:243
+EXPIRE flower:academic:view-seen:20261206:AC-H155 7776000
+SADD flower:academic:view-seen:20261206:AC-H167 academic:view:579 academic:view:327
+EXPIRE flower:academic:view-seen:20261206:AC-H167 7776000
+SADD flower:academic:view-seen:20261206:AC-H169 academic:view:663
+EXPIRE flower:academic:view-seen:20261206:AC-H169 7776000
+SADD flower:academic:view-seen:20261206:AC-H194 academic:view:719 academic:view:467
+EXPIRE flower:academic:view-seen:20261206:AC-H194 7776000
+SADD flower:academic:view-seen:20261206:AC-H225 academic:view:971 academic:view:677 academic:view:509
+EXPIRE flower:academic:view-seen:20261206:AC-H225 7776000
+SADD flower:academic:view-seen:20261206:AC-H246 academic:view:187
+EXPIRE flower:academic:view-seen:20261206:AC-H246 7776000
+SADD flower:academic:view-seen:20261206:AC-H45 academic:view:649
+EXPIRE flower:academic:view-seen:20261206:AC-H45 7776000
+SADD flower:academic:view-seen:20261206:AC-H50 academic:view:481
+EXPIRE flower:academic:view-seen:20261206:AC-H50 7776000
+SADD flower:academic:view-seen:20261206:AC-H58 academic:view:257
+EXPIRE flower:academic:view-seen:20261206:AC-H58 7776000
+SADD flower:academic:view-seen:20261206:AC-H61 academic:view:229
+EXPIRE flower:academic:view-seen:20261206:AC-H61 7776000
+SADD flower:academic:view-seen:20261206:AC-H67 academic:view:313 academic:view:271
+EXPIRE flower:academic:view-seen:20261206:AC-H67 7776000
+SADD flower:academic:view-seen:20261206:AC-H70 academic:view:607
+EXPIRE flower:academic:view-seen:20261206:AC-H70 7776000
+SADD flower:academic:view-seen:20261206:AC-H71 academic:view:803 academic:view:383 academic:view:89
+EXPIRE flower:academic:view-seen:20261206:AC-H71 7776000
+SADD flower:academic:view-seen:20261206:AC-H78 academic:view:1027 academic:view:929 academic:view:117
+EXPIRE flower:academic:view-seen:20261206:AC-H78 7776000
+SADD flower:academic:view-seen:20261206:AC-H98 academic:view:369
+EXPIRE flower:academic:view-seen:20261206:AC-H98 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN184 academic:view:1041 academic:view:33
+EXPIRE flower:academic:view-seen:20261206:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN188 academic:view:103
+EXPIRE flower:academic:view-seen:20261206:AC-PVN188 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN200 academic:view:621
+EXPIRE flower:academic:view-seen:20261206:AC-PVN200 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN201 academic:view:341
+EXPIRE flower:academic:view-seen:20261206:AC-PVN201 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN205 academic:view:999
+EXPIRE flower:academic:view-seen:20261206:AC-PVN205 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN209 academic:view:47
+EXPIRE flower:academic:view-seen:20261206:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN210 academic:view:201
+EXPIRE flower:academic:view-seen:20261206:AC-PVN210 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN222 academic:view:957
+EXPIRE flower:academic:view-seen:20261206:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN226 academic:view:761
+EXPIRE flower:academic:view-seen:20261206:AC-PVN226 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN275 academic:view:19
+EXPIRE flower:academic:view-seen:20261206:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN276 academic:view:887 academic:view:523 academic:view:131
+EXPIRE flower:academic:view-seen:20261206:AC-PVN276 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN280 academic:view:551
+EXPIRE flower:academic:view-seen:20261206:AC-PVN280 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN283 academic:view:789
+EXPIRE flower:academic:view-seen:20261206:AC-PVN283 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN284 academic:view:453 academic:view:173
+EXPIRE flower:academic:view-seen:20261206:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN289 academic:view:397
+EXPIRE flower:academic:view-seen:20261206:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN291 academic:view:61
+EXPIRE flower:academic:view-seen:20261206:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN293 academic:view:691
+EXPIRE flower:academic:view-seen:20261206:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN294 academic:view:439
+EXPIRE flower:academic:view-seen:20261206:AC-PVN294 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN295 academic:view:943
+EXPIRE flower:academic:view-seen:20261206:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261206:AC-PVN297 academic:view:985 academic:view:915 academic:view:845 academic:view:775 academic:view:705 academic:view:635 academic:view:565 academic:view:537 academic:view:495 academic:view:425 academic:view:355 academic:view:285 academic:view:215 academic:view:145 academic:view:75 academic:view:5
+EXPIRE flower:academic:view-seen:20261206:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261207:AC-H101 academic:view:46
+EXPIRE flower:academic:view-seen:20261207:AC-H101 7776000
+SADD flower:academic:view-seen:20261207:AC-H106 academic:view:186
+EXPIRE flower:academic:view-seen:20261207:AC-H106 7776000
+SADD flower:academic:view-seen:20261207:AC-H114 academic:view:4
+EXPIRE flower:academic:view-seen:20261207:AC-H114 7776000
+SADD flower:academic:view-seen:20261207:AC-H116 academic:view:956
+EXPIRE flower:academic:view-seen:20261207:AC-H116 7776000
+SADD flower:academic:view-seen:20261207:AC-H129 academic:view:466 academic:view:354 academic:view:312
+EXPIRE flower:academic:view-seen:20261207:AC-H129 7776000
+SADD flower:academic:view-seen:20261207:AC-H143 academic:view:326
+EXPIRE flower:academic:view-seen:20261207:AC-H143 7776000
+SADD flower:academic:view-seen:20261207:AC-H167 academic:view:816
+EXPIRE flower:academic:view-seen:20261207:AC-H167 7776000
+SADD flower:academic:view-seen:20261207:AC-H170 academic:view:662 academic:view:368 academic:view:214
+EXPIRE flower:academic:view-seen:20261207:AC-H170 7776000
+SADD flower:academic:view-seen:20261207:AC-H194 academic:view:102
+EXPIRE flower:academic:view-seen:20261207:AC-H194 7776000
+SADD flower:academic:view-seen:20261207:AC-H228 academic:view:914
+EXPIRE flower:academic:view-seen:20261207:AC-H228 7776000
+SADD flower:academic:view-seen:20261207:AC-H246 academic:view:144
+EXPIRE flower:academic:view-seen:20261207:AC-H246 7776000
+SADD flower:academic:view-seen:20261207:AC-H45 academic:view:998 academic:view:158
+EXPIRE flower:academic:view-seen:20261207:AC-H45 7776000
+SADD flower:academic:view-seen:20261207:AC-H49 academic:view:732
+EXPIRE flower:academic:view-seen:20261207:AC-H49 7776000
+SADD flower:academic:view-seen:20261207:AC-H50 academic:view:228
+EXPIRE flower:academic:view-seen:20261207:AC-H50 7776000
+SADD flower:academic:view-seen:20261207:AC-H53 academic:view:984
+EXPIRE flower:academic:view-seen:20261207:AC-H53 7776000
+SADD flower:academic:view-seen:20261207:AC-H58 academic:view:606 academic:view:438
+EXPIRE flower:academic:view-seen:20261207:AC-H58 7776000
+SADD flower:academic:view-seen:20261207:AC-H61 academic:view:396 academic:view:382
+EXPIRE flower:academic:view-seen:20261207:AC-H61 7776000
+SADD flower:academic:view-seen:20261207:AC-H67 academic:view:802
+EXPIRE flower:academic:view-seen:20261207:AC-H67 7776000
+SADD flower:academic:view-seen:20261207:AC-H70 academic:view:578
+EXPIRE flower:academic:view-seen:20261207:AC-H70 7776000
+SADD flower:academic:view-seen:20261207:AC-H71 academic:view:648 academic:view:536
+EXPIRE flower:academic:view-seen:20261207:AC-H71 7776000
+SADD flower:academic:view-seen:20261207:AC-H78 academic:view:88
+EXPIRE flower:academic:view-seen:20261207:AC-H78 7776000
+SADD flower:academic:view-seen:20261207:AC-H86 academic:view:942
+EXPIRE flower:academic:view-seen:20261207:AC-H86 7776000
+SADD flower:academic:view-seen:20261207:AC-H94 academic:view:788
+EXPIRE flower:academic:view-seen:20261207:AC-H94 7776000
+SADD flower:academic:view-seen:20261207:AC-H98 academic:view:704
+EXPIRE flower:academic:view-seen:20261207:AC-H98 7776000
+SADD flower:academic:view-seen:20261207:AC-H99 academic:view:718 academic:view:172
+EXPIRE flower:academic:view-seen:20261207:AC-H99 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN184 academic:view:634
+EXPIRE flower:academic:view-seen:20261207:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN196 academic:view:242
+EXPIRE flower:academic:view-seen:20261207:AC-PVN196 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN200 academic:view:424
+EXPIRE flower:academic:view-seen:20261207:AC-PVN200 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN203 academic:view:886
+EXPIRE flower:academic:view-seen:20261207:AC-PVN203 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN205 academic:view:774
+EXPIRE flower:academic:view-seen:20261207:AC-PVN205 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN209 academic:view:18
+EXPIRE flower:academic:view-seen:20261207:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN210 academic:view:872
+EXPIRE flower:academic:view-seen:20261207:AC-PVN210 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN212 academic:view:564
+EXPIRE flower:academic:view-seen:20261207:AC-PVN212 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN213 academic:view:452
+EXPIRE flower:academic:view-seen:20261207:AC-PVN213 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN214 academic:view:116
+EXPIRE flower:academic:view-seen:20261207:AC-PVN214 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN222 academic:view:256
+EXPIRE flower:academic:view-seen:20261207:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN226 academic:view:1026
+EXPIRE flower:academic:view-seen:20261207:AC-PVN226 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN227 academic:view:522 academic:view:284
+EXPIRE flower:academic:view-seen:20261207:AC-PVN227 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN284 academic:view:74
+EXPIRE flower:academic:view-seen:20261207:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN289 academic:view:1012 academic:view:928
+EXPIRE flower:academic:view-seen:20261207:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN290 academic:view:298
+EXPIRE flower:academic:view-seen:20261207:AC-PVN290 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN291 academic:view:494
+EXPIRE flower:academic:view-seen:20261207:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN292 academic:view:508
+EXPIRE flower:academic:view-seen:20261207:AC-PVN292 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN294 academic:view:858 academic:view:746
+EXPIRE flower:academic:view-seen:20261207:AC-PVN294 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN296 academic:view:844 academic:view:592
+EXPIRE flower:academic:view-seen:20261207:AC-PVN296 7776000
+SADD flower:academic:view-seen:20261207:AC-PVN297 academic:view:1040 academic:view:970 academic:view:900 academic:view:830 academic:view:760 academic:view:690 academic:view:676 academic:view:620 academic:view:550 academic:view:480 academic:view:410 academic:view:340 academic:view:270 academic:view:200 academic:view:130 academic:view:60 academic:view:32
+EXPIRE flower:academic:view-seen:20261207:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261208:AC-H03 academic:view:563
+EXPIRE flower:academic:view-seen:20261208:AC-H03 7776000
+SADD flower:academic:view-seen:20261208:AC-H100 academic:view:31
+EXPIRE flower:academic:view-seen:20261208:AC-H100 7776000
+SADD flower:academic:view-seen:20261208:AC-H105 academic:view:577
+EXPIRE flower:academic:view-seen:20261208:AC-H105 7776000
+SADD flower:academic:view-seen:20261208:AC-H111 academic:view:843
+EXPIRE flower:academic:view-seen:20261208:AC-H111 7776000
+SADD flower:academic:view-seen:20261208:AC-H129 academic:view:59
+EXPIRE flower:academic:view-seen:20261208:AC-H129 7776000
+SADD flower:academic:view-seen:20261208:AC-H130 academic:view:213
+EXPIRE flower:academic:view-seen:20261208:AC-H130 7776000
+SADD flower:academic:view-seen:20261208:AC-H143 academic:view:633 academic:view:297
+EXPIRE flower:academic:view-seen:20261208:AC-H143 7776000
+SADD flower:academic:view-seen:20261208:AC-H148 academic:view:437
+EXPIRE flower:academic:view-seen:20261208:AC-H148 7776000
+SADD flower:academic:view-seen:20261208:AC-H169 academic:view:269
+EXPIRE flower:academic:view-seen:20261208:AC-H169 7776000
+SADD flower:academic:view-seen:20261208:AC-H170 academic:view:997
+EXPIRE flower:academic:view-seen:20261208:AC-H170 7776000
+SADD flower:academic:view-seen:20261208:AC-H228 academic:view:829
+EXPIRE flower:academic:view-seen:20261208:AC-H228 7776000
+SADD flower:academic:view-seen:20261208:AC-H45 academic:view:773 academic:view:521 academic:view:479
+EXPIRE flower:academic:view-seen:20261208:AC-H45 7776000
+SADD flower:academic:view-seen:20261208:AC-H49 academic:view:899 academic:view:3
+EXPIRE flower:academic:view-seen:20261208:AC-H49 7776000
+SADD flower:academic:view-seen:20261208:AC-H50 academic:view:409
+EXPIRE flower:academic:view-seen:20261208:AC-H50 7776000
+SADD flower:academic:view-seen:20261208:AC-H58 academic:view:241 academic:view:171 academic:view:87
+EXPIRE flower:academic:view-seen:20261208:AC-H58 7776000
+SADD flower:academic:view-seen:20261208:AC-H67 academic:view:283 academic:view:157
+EXPIRE flower:academic:view-seen:20261208:AC-H67 7776000
+SADD flower:academic:view-seen:20261208:AC-H71 academic:view:1011
+EXPIRE flower:academic:view-seen:20261208:AC-H71 7776000
+SADD flower:academic:view-seen:20261208:AC-H72 academic:view:787
+EXPIRE flower:academic:view-seen:20261208:AC-H72 7776000
+SADD flower:academic:view-seen:20261208:AC-H81 academic:view:451
+EXPIRE flower:academic:view-seen:20261208:AC-H81 7776000
+SADD flower:academic:view-seen:20261208:AC-H86 academic:view:801
+EXPIRE flower:academic:view-seen:20261208:AC-H86 7776000
+SADD flower:academic:view-seen:20261208:AC-H98 academic:view:423
+EXPIRE flower:academic:view-seen:20261208:AC-H98 7776000
+SADD flower:academic:view-seen:20261208:AC-H99 academic:view:759
+EXPIRE flower:academic:view-seen:20261208:AC-H99 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN184 academic:view:689
+EXPIRE flower:academic:view-seen:20261208:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN199 academic:view:731
+EXPIRE flower:academic:view-seen:20261208:AC-PVN199 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN201 academic:view:661
+EXPIRE flower:academic:view-seen:20261208:AC-PVN201 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN203 academic:view:353 academic:view:311
+EXPIRE flower:academic:view-seen:20261208:AC-PVN203 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN205 academic:view:507 academic:view:17
+EXPIRE flower:academic:view-seen:20261208:AC-PVN205 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN207 academic:view:913 academic:view:129
+EXPIRE flower:academic:view-seen:20261208:AC-PVN207 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN209 academic:view:871 academic:view:591
+EXPIRE flower:academic:view-seen:20261208:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN215 academic:view:549
+EXPIRE flower:academic:view-seen:20261208:AC-PVN215 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN222 academic:view:381
+EXPIRE flower:academic:view-seen:20261208:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN227 academic:view:941
+EXPIRE flower:academic:view-seen:20261208:AC-PVN227 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN244 academic:view:493
+EXPIRE flower:academic:view-seen:20261208:AC-PVN244 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN275 academic:view:703
+EXPIRE flower:academic:view-seen:20261208:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN276 academic:view:339
+EXPIRE flower:academic:view-seen:20261208:AC-PVN276 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN283 academic:view:927
+EXPIRE flower:academic:view-seen:20261208:AC-PVN283 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN284 academic:view:227
+EXPIRE flower:academic:view-seen:20261208:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN285 academic:view:717
+EXPIRE flower:academic:view-seen:20261208:AC-PVN285 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN289 academic:view:969 academic:view:199 academic:view:143
+EXPIRE flower:academic:view-seen:20261208:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN292 academic:view:619
+EXPIRE flower:academic:view-seen:20261208:AC-PVN292 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN293 academic:view:857 academic:view:367
+EXPIRE flower:academic:view-seen:20261208:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN294 academic:view:1039 academic:view:983 academic:view:73
+EXPIRE flower:academic:view-seen:20261208:AC-PVN294 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN295 academic:view:647 academic:view:101
+EXPIRE flower:academic:view-seen:20261208:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261208:AC-PVN297 academic:view:1025 academic:view:955 academic:view:885 academic:view:815 academic:view:745 academic:view:675 academic:view:605 academic:view:535 academic:view:465 academic:view:395 academic:view:325 academic:view:255 academic:view:185 academic:view:115 academic:view:45
+EXPIRE flower:academic:view-seen:20261208:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261209:AC-H01 academic:view:296
+EXPIRE flower:academic:view-seen:20261209:AC-H01 7776000
+SADD flower:academic:view-seen:20261209:AC-H100 academic:view:618
+EXPIRE flower:academic:view-seen:20261209:AC-H100 7776000
+SADD flower:academic:view-seen:20261209:AC-H101 academic:view:464
+EXPIRE flower:academic:view-seen:20261209:AC-H101 7776000
+SADD flower:academic:view-seen:20261209:AC-H105 academic:view:968
+EXPIRE flower:academic:view-seen:20261209:AC-H105 7776000
+SADD flower:academic:view-seen:20261209:AC-H111 academic:view:898 academic:view:184
+EXPIRE flower:academic:view-seen:20261209:AC-H111 7776000
+SADD flower:academic:view-seen:20261209:AC-H114 academic:view:366
+EXPIRE flower:academic:view-seen:20261209:AC-H114 7776000
+SADD flower:academic:view-seen:20261209:AC-H119 academic:view:338
+EXPIRE flower:academic:view-seen:20261209:AC-H119 7776000
+SADD flower:academic:view-seen:20261209:AC-H129 academic:view:702
+EXPIRE flower:academic:view-seen:20261209:AC-H129 7776000
+SADD flower:academic:view-seen:20261209:AC-H130 academic:view:268
+EXPIRE flower:academic:view-seen:20261209:AC-H130 7776000
+SADD flower:academic:view-seen:20261209:AC-H142 academic:view:912
+EXPIRE flower:academic:view-seen:20261209:AC-H142 7776000
+SADD flower:academic:view-seen:20261209:AC-H143 academic:view:576 academic:view:408
+EXPIRE flower:academic:view-seen:20261209:AC-H143 7776000
+SADD flower:academic:view-seen:20261209:AC-H148 academic:view:492
+EXPIRE flower:academic:view-seen:20261209:AC-H148 7776000
+SADD flower:academic:view-seen:20261209:AC-H155 academic:view:212
+EXPIRE flower:academic:view-seen:20261209:AC-H155 7776000
+SADD flower:academic:view-seen:20261209:AC-H167 academic:view:254
+EXPIRE flower:academic:view-seen:20261209:AC-H167 7776000
+SADD flower:academic:view-seen:20261209:AC-H170 academic:view:58
+EXPIRE flower:academic:view-seen:20261209:AC-H170 7776000
+SADD flower:academic:view-seen:20261209:AC-H194 academic:view:632 academic:view:394
+EXPIRE flower:academic:view-seen:20261209:AC-H194 7776000
+SADD flower:academic:view-seen:20261209:AC-H225 academic:view:142
+EXPIRE flower:academic:view-seen:20261209:AC-H225 7776000
+SADD flower:academic:view-seen:20261209:AC-H229 academic:view:226
+EXPIRE flower:academic:view-seen:20261209:AC-H229 7776000
+SADD flower:academic:view-seen:20261209:AC-H50 academic:view:1038 academic:view:1024 academic:view:534 academic:view:324
+EXPIRE flower:academic:view-seen:20261209:AC-H50 7776000
+SADD flower:academic:view-seen:20261209:AC-H53 academic:view:758
+EXPIRE flower:academic:view-seen:20261209:AC-H53 7776000
+SADD flower:academic:view-seen:20261209:AC-H63 academic:view:814 academic:view:44
+EXPIRE flower:academic:view-seen:20261209:AC-H63 7776000
+SADD flower:academic:view-seen:20261209:AC-H67 academic:view:86
+EXPIRE flower:academic:view-seen:20261209:AC-H67 7776000
+SADD flower:academic:view-seen:20261209:AC-H70 academic:view:156
+EXPIRE flower:academic:view-seen:20261209:AC-H70 7776000
+SADD flower:academic:view-seen:20261209:AC-H71 academic:view:282 academic:view:16
+EXPIRE flower:academic:view-seen:20261209:AC-H71 7776000
+SADD flower:academic:view-seen:20261209:AC-H7182 academic:view:674 academic:view:422
+EXPIRE flower:academic:view-seen:20261209:AC-H7182 7776000
+SADD flower:academic:view-seen:20261209:AC-H72 academic:view:828
+EXPIRE flower:academic:view-seen:20261209:AC-H72 7776000
+SADD flower:academic:view-seen:20261209:AC-H78 academic:view:436
+EXPIRE flower:academic:view-seen:20261209:AC-H78 7776000
+SADD flower:academic:view-seen:20261209:AC-H81 academic:view:856
+EXPIRE flower:academic:view-seen:20261209:AC-H81 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN188 academic:view:478
+EXPIRE flower:academic:view-seen:20261209:AC-PVN188 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN196 academic:view:562
+EXPIRE flower:academic:view-seen:20261209:AC-PVN196 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN199 academic:view:744
+EXPIRE flower:academic:view-seen:20261209:AC-PVN199 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN203 academic:view:786 academic:view:772
+EXPIRE flower:academic:view-seen:20261209:AC-PVN203 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN207 academic:view:646 academic:view:72
+EXPIRE flower:academic:view-seen:20261209:AC-PVN207 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN209 academic:view:996
+EXPIRE flower:academic:view-seen:20261209:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN212 academic:view:506
+EXPIRE flower:academic:view-seen:20261209:AC-PVN212 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN213 academic:view:926 academic:view:716
+EXPIRE flower:academic:view-seen:20261209:AC-PVN213 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN214 academic:view:548
+EXPIRE flower:academic:view-seen:20261209:AC-PVN214 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN222 academic:view:954
+EXPIRE flower:academic:view-seen:20261209:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN244 academic:view:688
+EXPIRE flower:academic:view-seen:20261209:AC-PVN244 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN275 academic:view:2
+EXPIRE flower:academic:view-seen:20261209:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN276 academic:view:884
+EXPIRE flower:academic:view-seen:20261209:AC-PVN276 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN281 academic:view:198
+EXPIRE flower:academic:view-seen:20261209:AC-PVN281 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN283 academic:view:128
+EXPIRE flower:academic:view-seen:20261209:AC-PVN283 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN290 academic:view:842
+EXPIRE flower:academic:view-seen:20261209:AC-PVN290 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN291 academic:view:982
+EXPIRE flower:academic:view-seen:20261209:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN292 academic:view:604 academic:view:352 academic:view:114
+EXPIRE flower:academic:view-seen:20261209:AC-PVN292 7776000
+SADD flower:academic:view-seen:20261209:AC-PVN297 academic:view:1010 academic:view:940 academic:view:870 academic:view:800 academic:view:730 academic:view:660 academic:view:590 academic:view:520 academic:view:450 academic:view:380 academic:view:310 academic:view:240 academic:view:170 academic:view:100 academic:view:30
+EXPIRE flower:academic:view-seen:20261209:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261210:AC-H100 academic:view:169
+EXPIRE flower:academic:view-seen:20261210:AC-H100 7776000
+SADD flower:academic:view-seen:20261210:AC-H101 academic:view:197
+EXPIRE flower:academic:view-seen:20261210:AC-H101 7776000
+SADD flower:academic:view-seen:20261210:AC-H106 academic:view:477 academic:view:141
+EXPIRE flower:academic:view-seen:20261210:AC-H106 7776000
+SADD flower:academic:view-seen:20261210:AC-H116 academic:view:953
+EXPIRE flower:academic:view-seen:20261210:AC-H116 7776000
+SADD flower:academic:view-seen:20261210:AC-H119 academic:view:981
+EXPIRE flower:academic:view-seen:20261210:AC-H119 7776000
+SADD flower:academic:view-seen:20261210:AC-H155 academic:view:309
+EXPIRE flower:academic:view-seen:20261210:AC-H155 7776000
+SADD flower:academic:view-seen:20261210:AC-H167 academic:view:813 academic:view:43
+EXPIRE flower:academic:view-seen:20261210:AC-H167 7776000
+SADD flower:academic:view-seen:20261210:AC-H169 academic:view:1
+EXPIRE flower:academic:view-seen:20261210:AC-H169 7776000
+SADD flower:academic:view-seen:20261210:AC-H170 academic:view:99
+EXPIRE flower:academic:view-seen:20261210:AC-H170 7776000
+SADD flower:academic:view-seen:20261210:AC-H228 academic:view:1009
+EXPIRE flower:academic:view-seen:20261210:AC-H228 7776000
+SADD flower:academic:view-seen:20261210:AC-H229 academic:view:561
+EXPIRE flower:academic:view-seen:20261210:AC-H229 7776000
+SADD flower:academic:view-seen:20261210:AC-H246 academic:view:911 academic:view:659 academic:view:113
+EXPIRE flower:academic:view-seen:20261210:AC-H246 7776000
+SADD flower:academic:view-seen:20261210:AC-H58 academic:view:743 academic:view:351
+EXPIRE flower:academic:view-seen:20261210:AC-H58 7776000
+SADD flower:academic:view-seen:20261210:AC-H67 academic:view:519
+EXPIRE flower:academic:view-seen:20261210:AC-H67 7776000
+SADD flower:academic:view-seen:20261210:AC-H71 academic:view:869
+EXPIRE flower:academic:view-seen:20261210:AC-H71 7776000
+SADD flower:academic:view-seen:20261210:AC-H7182 academic:view:393
+EXPIRE flower:academic:view-seen:20261210:AC-H7182 7776000
+SADD flower:academic:view-seen:20261210:AC-H72 academic:view:281
+EXPIRE flower:academic:view-seen:20261210:AC-H72 7776000
+SADD flower:academic:view-seen:20261210:AC-H78 academic:view:687
+EXPIRE flower:academic:view-seen:20261210:AC-H78 7776000
+SADD flower:academic:view-seen:20261210:AC-H94 academic:view:701
+EXPIRE flower:academic:view-seen:20261210:AC-H94 7776000
+SADD flower:academic:view-seen:20261210:AC-H98 academic:view:603
+EXPIRE flower:academic:view-seen:20261210:AC-H98 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN184 academic:view:617
+EXPIRE flower:academic:view-seen:20261210:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN188 academic:view:967
+EXPIRE flower:academic:view-seen:20261210:AC-PVN188 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN201 academic:view:1023 academic:view:407
+EXPIRE flower:academic:view-seen:20261210:AC-PVN201 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN203 academic:view:267 academic:view:71
+EXPIRE flower:academic:view-seen:20261210:AC-PVN203 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN205 academic:view:841
+EXPIRE flower:academic:view-seen:20261210:AC-PVN205 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN207 academic:view:421
+EXPIRE flower:academic:view-seen:20261210:AC-PVN207 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN213 academic:view:729 academic:view:673
+EXPIRE flower:academic:view-seen:20261210:AC-PVN213 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN214 academic:view:939
+EXPIRE flower:academic:view-seen:20261210:AC-PVN214 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN222 academic:view:1037 academic:view:211
+EXPIRE flower:academic:view-seen:20261210:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN226 academic:view:127
+EXPIRE flower:academic:view-seen:20261210:AC-PVN226 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN227 academic:view:799
+EXPIRE flower:academic:view-seen:20261210:AC-PVN227 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN244 academic:view:589
+EXPIRE flower:academic:view-seen:20261210:AC-PVN244 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN275 academic:view:183
+EXPIRE flower:academic:view-seen:20261210:AC-PVN275 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN276 academic:view:533 academic:view:491 academic:view:57
+EXPIRE flower:academic:view-seen:20261210:AC-PVN276 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN280 academic:view:757
+EXPIRE flower:academic:view-seen:20261210:AC-PVN280 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN281 academic:view:883
+EXPIRE flower:academic:view-seen:20261210:AC-PVN281 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN283 academic:view:631 academic:view:379
+EXPIRE flower:academic:view-seen:20261210:AC-PVN283 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN284 academic:view:547 academic:view:463
+EXPIRE flower:academic:view-seen:20261210:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN289 academic:view:897 academic:view:771
+EXPIRE flower:academic:view-seen:20261210:AC-PVN289 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN290 academic:view:323
+EXPIRE flower:academic:view-seen:20261210:AC-PVN290 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN291 academic:view:337
+EXPIRE flower:academic:view-seen:20261210:AC-PVN291 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN294 academic:view:827
+EXPIRE flower:academic:view-seen:20261210:AC-PVN294 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN295 academic:view:253 academic:view:29
+EXPIRE flower:academic:view-seen:20261210:AC-PVN295 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN296 academic:view:449 academic:view:239
+EXPIRE flower:academic:view-seen:20261210:AC-PVN296 7776000
+SADD flower:academic:view-seen:20261210:AC-PVN297 academic:view:995 academic:view:925 academic:view:855 academic:view:785 academic:view:715 academic:view:645 academic:view:575 academic:view:505 academic:view:435 academic:view:365 academic:view:295 academic:view:225 academic:view:155 academic:view:85 academic:view:15
+EXPIRE flower:academic:view-seen:20261210:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261211:AC-H03 academic:view:196
+EXPIRE flower:academic:view-seen:20261211:AC-H03 7776000
+SADD flower:academic:view-seen:20261211:AC-H101 academic:view:434
+EXPIRE flower:academic:view-seen:20261211:AC-H101 7776000
+SADD flower:academic:view-seen:20261211:AC-H105 academic:view:798
+EXPIRE flower:academic:view-seen:20261211:AC-H105 7776000
+SADD flower:academic:view-seen:20261211:AC-H106 academic:view:686
+EXPIRE flower:academic:view-seen:20261211:AC-H106 7776000
+SADD flower:academic:view-seen:20261211:AC-H114 academic:view:378
+EXPIRE flower:academic:view-seen:20261211:AC-H114 7776000
+SADD flower:academic:view-seen:20261211:AC-H119 academic:view:112
+EXPIRE flower:academic:view-seen:20261211:AC-H119 7776000
+SADD flower:academic:view-seen:20261211:AC-H130 academic:view:644
+EXPIRE flower:academic:view-seen:20261211:AC-H130 7776000
+SADD flower:academic:view-seen:20261211:AC-H142 academic:view:756 academic:view:84
+EXPIRE flower:academic:view-seen:20261211:AC-H142 7776000
+SADD flower:academic:view-seen:20261211:AC-H148 academic:view:924 academic:view:784
+EXPIRE flower:academic:view-seen:20261211:AC-H148 7776000
+SADD flower:academic:view-seen:20261211:AC-H155 academic:view:28
+EXPIRE flower:academic:view-seen:20261211:AC-H155 7776000
+SADD flower:academic:view-seen:20261211:AC-H167 academic:view:448
+EXPIRE flower:academic:view-seen:20261211:AC-H167 7776000
+SADD flower:academic:view-seen:20261211:AC-H170 academic:view:574
+EXPIRE flower:academic:view-seen:20261211:AC-H170 7776000
+SADD flower:academic:view-seen:20261211:AC-H194 academic:view:952 academic:view:742 academic:view:14
+EXPIRE flower:academic:view-seen:20261211:AC-H194 7776000
+SADD flower:academic:view-seen:20261211:AC-H225 academic:view:588 academic:view:168
+EXPIRE flower:academic:view-seen:20261211:AC-H225 7776000
+SADD flower:academic:view-seen:20261211:AC-H228 academic:view:672
+EXPIRE flower:academic:view-seen:20261211:AC-H228 7776000
+SADD flower:academic:view-seen:20261211:AC-H246 academic:view:294
+EXPIRE flower:academic:view-seen:20261211:AC-H246 7776000
+SADD flower:academic:view-seen:20261211:AC-H45 academic:view:1008 academic:view:938 academic:view:392
+EXPIRE flower:academic:view-seen:20261211:AC-H45 7776000
+SADD flower:academic:view-seen:20261211:AC-H50 academic:view:1036 academic:view:966
+EXPIRE flower:academic:view-seen:20261211:AC-H50 7776000
+SADD flower:academic:view-seen:20261211:AC-H53 academic:view:658 academic:view:532
+EXPIRE flower:academic:view-seen:20261211:AC-H53 7776000
+SADD flower:academic:view-seen:20261211:AC-H58 academic:view:882
+EXPIRE flower:academic:view-seen:20261211:AC-H58 7776000
+SADD flower:academic:view-seen:20261211:AC-H61 academic:view:812 academic:view:364
+EXPIRE flower:academic:view-seen:20261211:AC-H61 7776000
+SADD flower:academic:view-seen:20261211:AC-H70 academic:view:616
+EXPIRE flower:academic:view-seen:20261211:AC-H70 7776000
+SADD flower:academic:view-seen:20261211:AC-H71 academic:view:252
+EXPIRE flower:academic:view-seen:20261211:AC-H71 7776000
+SADD flower:academic:view-seen:20261211:AC-H7182 academic:view:56
+EXPIRE flower:academic:view-seen:20261211:AC-H7182 7776000
+SADD flower:academic:view-seen:20261211:AC-H72 academic:view:406 academic:view:42
+EXPIRE flower:academic:view-seen:20261211:AC-H72 7776000
+SADD flower:academic:view-seen:20261211:AC-H78 academic:view:546
+EXPIRE flower:academic:view-seen:20261211:AC-H78 7776000
+SADD flower:academic:view-seen:20261211:AC-H86 academic:view:826
+EXPIRE flower:academic:view-seen:20261211:AC-H86 7776000
+SADD flower:academic:view-seen:20261211:AC-H94 academic:view:126
+EXPIRE flower:academic:view-seen:20261211:AC-H94 7776000
+SADD flower:academic:view-seen:20261211:AC-H99 academic:view:854 academic:view:476 academic:view:238
+EXPIRE flower:academic:view-seen:20261211:AC-H99 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN184 academic:view:98
+EXPIRE flower:academic:view-seen:20261211:AC-PVN184 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN196 academic:view:1022
+EXPIRE flower:academic:view-seen:20261211:AC-PVN196 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN199 academic:view:154
+EXPIRE flower:academic:view-seen:20261211:AC-PVN199 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN201 academic:view:994
+EXPIRE flower:academic:view-seen:20261211:AC-PVN201 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN209 academic:view:224
+EXPIRE flower:academic:view-seen:20261211:AC-PVN209 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN217 academic:view:504 academic:view:182
+EXPIRE flower:academic:view-seen:20261211:AC-PVN217 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN222 academic:view:868
+EXPIRE flower:academic:view-seen:20261211:AC-PVN222 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN244 academic:view:728
+EXPIRE flower:academic:view-seen:20261211:AC-PVN244 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN276 academic:view:896
+EXPIRE flower:academic:view-seen:20261211:AC-PVN276 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN280 academic:view:266
+EXPIRE flower:academic:view-seen:20261211:AC-PVN280 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN284 academic:view:336
+EXPIRE flower:academic:view-seen:20261211:AC-PVN284 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN290 academic:view:322
+EXPIRE flower:academic:view-seen:20261211:AC-PVN290 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN293 academic:view:462 academic:view:308
+EXPIRE flower:academic:view-seen:20261211:AC-PVN293 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN294 academic:view:518
+EXPIRE flower:academic:view-seen:20261211:AC-PVN294 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN296 academic:view:714 academic:view:602
+EXPIRE flower:academic:view-seen:20261211:AC-PVN296 7776000
+SADD flower:academic:view-seen:20261211:AC-PVN297 academic:view:980 academic:view:910 academic:view:840 academic:view:770 academic:view:700 academic:view:630 academic:view:560 academic:view:490 academic:view:420 academic:view:350 academic:view:280 academic:view:210 academic:view:140 academic:view:70
+EXPIRE flower:academic:view-seen:20261211:AC-PVN297 7776000
+SADD flower:academic:view-seen:20261212:AC-PVN297 academic:view:0
+EXPIRE flower:academic:view-seen:20261212:AC-PVN297 7776000
+RPUSH flower:academic:recent:0b4a1e903255af7b4187c175 AC-H167 AC-PVN295 AC-PVN284 AC-PVN213 AC-PVN281 AC-PVN294 AC-H67 AC-PVN244 AC-PVN275 AC-PVN207
+EXPIRE flower:academic:recent:0b4a1e903255af7b4187c175 2592000
+RPUSH flower:academic:recent:12bc446c069866f0fc55bf1f AC-H225 AC-H114 AC-H105 AC-H45 AC-PVN281 AC-H143 AC-H100 AC-H72 AC-H50 AC-PVN209
+EXPIRE flower:academic:recent:12bc446c069866f0fc55bf1f 2592000
+RPUSH flower:academic:recent:1bb6cb59fa035235a33a0a1c AC-PVN184 AC-PVN293 AC-PVN294 AC-PVN244 AC-H45 AC-PVN283 AC-H119 AC-PVN214 AC-H53 AC-H105
+EXPIRE flower:academic:recent:1bb6cb59fa035235a33a0a1c 2592000
+RPUSH flower:academic:recent:238ef081c453bd73080ebc35 AC-PVN295 AC-PVN296 AC-H246 AC-H71 AC-H129 AC-H169 AC-H45 AC-PVN184 AC-H49 AC-H130
+EXPIRE flower:academic:recent:238ef081c453bd73080ebc35 2592000
+RPUSH flower:academic:recent:25e8769120f108e51b4ff3d7 AC-H106 AC-H58 AC-H229 AC-PVN289 AC-H119 AC-PVN222 AC-PVN209 AC-H86 AC-H71 AC-PVN210
+EXPIRE flower:academic:recent:25e8769120f108e51b4ff3d7 2592000
+RPUSH flower:academic:recent:333171a04a398910ebb5171a AC-PVN226 AC-PVN291 AC-PVN284 AC-PVN280 AC-PVN188 AC-H67 AC-PVN293 AC-H105 AC-H72 AC-H170
+EXPIRE flower:academic:recent:333171a04a398910ebb5171a 2592000
+RPUSH flower:academic:recent:395ecbc5ee8be570e43ebf15 AC-PVN276 AC-PVN203 AC-H106 AC-H78 AC-PVN289 AC-H58 AC-H143 AC-PVN205 AC-PVN285 AC-PVN283
+EXPIRE flower:academic:recent:395ecbc5ee8be570e43ebf15 2592000
+RPUSH flower:academic:recent:4554cf2294d67c84eb5d8d55 AC-H94 AC-PVN284 AC-H78 AC-H142 AC-H50 AC-H70 AC-H114 AC-H143 AC-PVN203 AC-PVN209
+EXPIRE flower:academic:recent:4554cf2294d67c84eb5d8d55 2592000
+RPUSH flower:academic:recent:475961059f5359e132eebee6 AC-H100 AC-PVN283 AC-PVN244 AC-PVN227 AC-H228 AC-PVN289 AC-H50 AC-PVN292 AC-PVN294 AC-PVN275
+EXPIRE flower:academic:recent:475961059f5359e132eebee6 2592000
+RPUSH flower:academic:recent:4804f9b02ab4a6e87c5e5558 AC-PVN297
+EXPIRE flower:academic:recent:4804f9b02ab4a6e87c5e5558 2592000
+RPUSH flower:academic:recent:51ac46d928a9733fbe7f6a76 AC-H7182 AC-PVN280 AC-H99 AC-H106 AC-PVN276 AC-H67 AC-H01 AC-PVN212 AC-PVN213 AC-PVN214
+EXPIRE flower:academic:recent:51ac46d928a9733fbe7f6a76 2592000
+RPUSH flower:academic:recent:51c57557733cd17723259e42 AC-H155 AC-H99 AC-H167 AC-H53 AC-PVN222 AC-H170 AC-H130 AC-PVN188 AC-PVN244 AC-H111
+EXPIRE flower:academic:recent:51c57557733cd17723259e42 2592000
+RPUSH flower:academic:recent:525ee3dfde55b4844d916385 AC-PVN297
+EXPIRE flower:academic:recent:525ee3dfde55b4844d916385 2592000
+RPUSH flower:academic:recent:6533802f92e94f268ba43936 AC-H142 AC-H246 AC-PVN217 AC-PVN296 AC-H148 AC-PVN292 AC-H50 AC-PVN199 AC-PVN222 AC-H129
+EXPIRE flower:academic:recent:6533802f92e94f268ba43936 2592000
+RPUSH flower:academic:recent:66a4aa87803e8c4ac87e0765 AC-PVN199 AC-H61 AC-H170 AC-H148 AC-PVN201 AC-H111 AC-H194 AC-PVN292 AC-H63 AC-H50
+EXPIRE flower:academic:recent:66a4aa87803e8c4ac87e0765 2592000
+RPUSH flower:academic:recent:86395406e7f97e6e2daaa9eb AC-PVN297
+EXPIRE flower:academic:recent:86395406e7f97e6e2daaa9eb 2592000
+RPUSH flower:academic:recent:8922692a66b5a9181848fea5 AC-PVN275 AC-H7182 AC-H98 AC-H167 AC-PVN201 AC-H49 AC-H130 AC-H143 AC-H111 AC-PVN184
+EXPIRE flower:academic:recent:8922692a66b5a9181848fea5 2592000
+RPUSH flower:academic:recent:8fbc173dd8e8b76abdff705d AC-H170 AC-H155 AC-H67 AC-PVN213 AC-PVN214 AC-PVN207 AC-PVN276 AC-PVN215 AC-H99 AC-PVN289
+EXPIRE flower:academic:recent:8fbc173dd8e8b76abdff705d 2592000
+RPUSH flower:academic:recent:a382833915785899bce66cdb AC-H169 AC-PVN222 AC-PVN207 AC-PVN283 AC-PVN205 AC-H100 AC-H58 AC-H81 AC-PVN201 AC-PVN209
+EXPIRE flower:academic:recent:a382833915785899bce66cdb 2592000
+RPUSH flower:academic:recent:ae00eb1e965c0c9a7dbac987 AC-PVN297
+EXPIRE flower:academic:recent:ae00eb1e965c0c9a7dbac987 2592000
+RPUSH flower:academic:recent:bddf81b6a35e7996e1827c6d AC-PVN217 AC-H45 AC-PVN296 AC-H61 AC-PVN196 AC-PVN275 AC-H155 AC-H7182 AC-H194 AC-PVN290
+EXPIRE flower:academic:recent:bddf81b6a35e7996e1827c6d 2592000
+RPUSH flower:academic:recent:bffa2802ad44e1312bc73fd8 AC-H246 AC-PVN290 AC-PVN276 AC-H58 AC-H116 AC-PVN289 AC-PVN203 AC-H03 AC-H45 AC-PVN294
+EXPIRE flower:academic:recent:bffa2802ad44e1312bc73fd8 2592000
+RPUSH flower:academic:recent:c058f3ec5311ad816dd4db33 AC-H194 AC-PVN209 AC-H101 AC-H130 AC-H99 AC-H63 AC-H167 AC-H7182 AC-PVN276 AC-PVN284
+EXPIRE flower:academic:recent:c058f3ec5311ad816dd4db33 2592000
+RPUSH flower:academic:recent:c19ad726862c9ece88376eeb AC-H03 AC-H72 AC-H70 AC-H86 AC-H50 AC-H71 AC-H229 AC-H78 AC-PVN207 AC-H81
+EXPIRE flower:academic:recent:c19ad726862c9ece88376eeb 2592000
+RPUSH flower:academic:recent:cbd30111e3e9ae9ed9dc0713 AC-H72 AC-H71 AC-PVN293 AC-H228 AC-H58 AC-PVN207 AC-H148 AC-H129 AC-H142 AC-H194
+EXPIRE flower:academic:recent:cbd30111e3e9ae9ed9dc0713 2592000
+RPUSH flower:academic:recent:d02182b9035bd442a0c993fe AC-PVN297
+EXPIRE flower:academic:recent:d02182b9035bd442a0c993fe 2592000
+RPUSH flower:academic:recent:d7fd20d02afe0ce3a766e2bf AC-PVN203 AC-H72 AC-PVN276 AC-H94 AC-H246 AC-PVN295 AC-H45 AC-PVN199 AC-PVN227 AC-PVN201
+EXPIRE flower:academic:recent:d7fd20d02afe0ce3a766e2bf 2592000
+RPUSH flower:academic:recent:de324fb8b1c36436d348be16 AC-H101 AC-PVN201 AC-PVN184 AC-PVN294 AC-PVN222 AC-PVN205 AC-PVN284 AC-H148 AC-PVN295 AC-PVN293
+EXPIRE flower:academic:recent:de324fb8b1c36436d348be16 2592000
+RPUSH flower:academic:recent:e62691c13ee84bcc22f0ac64 AC-PVN297
+EXPIRE flower:academic:recent:e62691c13ee84bcc22f0ac64 2592000
+RPUSH flower:academic:recent:fc84643e9cd0a62a3891e724 AC-H119 AC-PVN290 AC-H53 AC-H194 AC-H225 AC-PVN292 AC-PVN196 AC-PVN203 AC-PVN291 AC-H99
+EXPIRE flower:academic:recent:fc84643e9cd0a62a3891e724 2592000
+ZADD flower:academic:bestseller:20261128 2 AC-H106 2 AC-H143 2 AC-H53 2 AC-H63 1 AC-H67 2 AC-H98 2 AC-H99 1 AC-PVN207 1 AC-PVN210 2 AC-PVN213 1 AC-PVN275 1 AC-PVN283 2 AC-PVN294 2 AC-PVN296 22 AC-PVN297
+EXPIRE flower:academic:bestseller:20261128 7776000
+SADD flower:academic:bestseller-events:20261128 AC-HD-0014 AC-HD-0029 AC-HD-0044 AC-HD-0059 AC-HD-0074 AC-HD-0089 AC-HD-0104 AC-HD-0119 AC-HD-0134 AC-HD-0149 AC-HD-0164 AC-HD-0179 AC-HD-0194 AC-HD-0209
+EXPIRE flower:academic:bestseller-events:20261128 7776000
+ZADD flower:academic:bestseller:20261129 1 AC-H58 1 AC-H81 2 AC-PVN226 2 AC-PVN275 1 AC-PVN281 3 AC-PVN285 11 AC-PVN297
+EXPIRE flower:academic:bestseller:20261129 7776000
+SADD flower:academic:bestseller-events:20261129 AC-HD-0013 AC-HD-0043 AC-HD-0073 AC-HD-0103 AC-HD-0133 AC-HD-0163 AC-HD-0193
+EXPIRE flower:academic:bestseller-events:20261129 7776000
+ZADD flower:academic:bestseller:20261130 1 AC-H101 2 AC-H49 1 AC-H50 2 AC-H70 1 AC-H94 2 AC-PVN200 1 AC-PVN227 11 AC-PVN297
+EXPIRE flower:academic:bestseller:20261130 7776000
+SADD flower:academic:bestseller-events:20261130 AC-HD-0027 AC-HD-0057 AC-HD-0087 AC-HD-0117 AC-HD-0147 AC-HD-0177 AC-HD-0207
+EXPIRE flower:academic:bestseller-events:20261130 7776000
+ZADD flower:academic:bestseller:20261201 2 AC-H142 1 AC-H58 1 AC-H98 2 AC-PVN203 1 AC-PVN215 1 AC-PVN281 1 AC-PVN284 12 AC-PVN297
+EXPIRE flower:academic:bestseller:20261201 7776000
+SADD flower:academic:bestseller-events:20261201 AC-HD-0011 AC-HD-0041 AC-HD-0071 AC-HD-0101 AC-HD-0131 AC-HD-0161 AC-HD-0191
+EXPIRE flower:academic:bestseller-events:20261201 7776000
+ZADD flower:academic:bestseller:20261203 1 AC-H119 2 AC-H167 2 AC-H246 1 AC-H53 2 AC-H71 2 AC-H78 2 AC-H94 2 AC-H99 1 AC-PVN200 1 AC-PVN212 1 AC-PVN217 2 AC-PVN280 2 AC-PVN289 1 AC-PVN295 23 AC-PVN297
+EXPIRE flower:academic:bestseller:20261203 7776000
+SADD flower:academic:bestseller-events:20261203 AC-HD-0009 AC-HD-0024 AC-HD-0039 AC-HD-0054 AC-HD-0069 AC-HD-0084 AC-HD-0099 AC-HD-0114 AC-HD-0129 AC-HD-0144 AC-HD-0159 AC-HD-0174 AC-HD-0189 AC-HD-0204
+EXPIRE flower:academic:bestseller-events:20261203 7776000
+ZADD flower:academic:bestseller:20261204 2 AC-H03 2 AC-H155 1 AC-H229 1 AC-H58 2 AC-H70 2 AC-H94 2 AC-PVN227 11 AC-PVN297
+EXPIRE flower:academic:bestseller:20261204 7776000
+SADD flower:academic:bestseller-events:20261204 AC-HD-0023 AC-HD-0053 AC-HD-0083 AC-HD-0113 AC-HD-0143 AC-HD-0173 AC-HD-0203
+EXPIRE flower:academic:bestseller-events:20261204 7776000
+ZADD flower:academic:bestseller:20261205 1 AC-H100 2 AC-H129 1 AC-H246 1 AC-H67 2 AC-H78 1 AC-PVN244 2 AC-PVN276 11 AC-PVN297
+EXPIRE flower:academic:bestseller:20261205 7776000
+SADD flower:academic:bestseller-events:20261205 AC-HD-0007 AC-HD-0037 AC-HD-0067 AC-HD-0097 AC-HD-0127 AC-HD-0157 AC-HD-0187
+EXPIRE flower:academic:bestseller-events:20261205 7776000
+ZADD flower:academic:bestseller:20261206 1 AC-H100 1 AC-H110 2 AC-H143 1 AC-PVN203 2 AC-PVN207 2 AC-PVN280 1 AC-PVN289 9 AC-PVN297
+EXPIRE flower:academic:bestseller:20261206 7776000
+SADD flower:academic:bestseller-events:20261206 AC-HD-0021 AC-HD-0051 AC-HD-0081 AC-HD-0111 AC-HD-0141 AC-HD-0171 AC-HD-0201
+EXPIRE flower:academic:bestseller-events:20261206 7776000
+ZADD flower:academic:bestseller:20261208 1 AC-H03 2 AC-H100 2 AC-H105 2 AC-H106 1 AC-H114 3 AC-H148 1 AC-H225 1 AC-H229 2 AC-H58 2 AC-H81 1 AC-PVN207 2 AC-PVN209 21 AC-PVN297
+EXPIRE flower:academic:bestseller:20261208 7776000
+SADD flower:academic:bestseller-events:20261208 AC-HD-0004 AC-HD-0019 AC-HD-0034 AC-HD-0049 AC-HD-0064 AC-HD-0079 AC-HD-0094 AC-HD-0109 AC-HD-0124 AC-HD-0139 AC-HD-0154 AC-HD-0169 AC-HD-0184 AC-HD-0199
+EXPIRE flower:academic:bestseller-events:20261208 7776000
+ZADD flower:academic:bestseller:20261209 2 AC-H110 1 AC-H116 2 AC-H129 2 AC-H61 1 AC-PVN205 1 AC-PVN212 2 AC-PVN293 12 AC-PVN297
+EXPIRE flower:academic:bestseller:20261209 7776000
+SADD flower:academic:bestseller-events:20261209 AC-HD-0003 AC-HD-0033 AC-HD-0063 AC-HD-0093 AC-HD-0123 AC-HD-0153 AC-HD-0183
+EXPIRE flower:academic:bestseller-events:20261209 7776000
+ZADD flower:academic:bestseller:20261210 1 AC-H129 1 AC-H71 1 AC-H98 1 AC-PVN199 1 AC-PVN284 2 AC-PVN291 2 AC-PVN293 7 AC-PVN297
+EXPIRE flower:academic:bestseller:20261210 7776000
+SADD flower:academic:bestseller-events:20261210 AC-HD-0017 AC-HD-0047 AC-HD-0077 AC-HD-0107 AC-HD-0137 AC-HD-0167 AC-HD-0197
+EXPIRE flower:academic:bestseller-events:20261210 7776000
+ZADD flower:academic:bestseller:20261211 2 AC-H105 1 AC-H106 2 AC-H114 2 AC-H116 2 AC-H49 2 AC-H99 1 AC-PVN281 9 AC-PVN297
+EXPIRE flower:academic:bestseller:20261211 7776000
+SADD flower:academic:bestseller-events:20261211 AC-HD-0001 AC-HD-0031 AC-HD-0061 AC-HD-0091 AC-HD-0121 AC-HD-0151 AC-HD-0181
+EXPIRE flower:academic:bestseller-events:20261211 7776000
+ZADD flower:academic:bestseller:month:202611 1 AC-H101 2 AC-H106 2 AC-H143 2 AC-H49 1 AC-H50 2 AC-H53 1 AC-H58 2 AC-H63 1 AC-H67 2 AC-H70 1 AC-H81 1 AC-H94 2 AC-H98 2 AC-H99 2 AC-PVN200 1 AC-PVN207 1 AC-PVN210 2 AC-PVN213 2 AC-PVN226 1 AC-PVN227 3 AC-PVN275 1 AC-PVN281 1 AC-PVN283 3 AC-PVN285 2 AC-PVN294 2 AC-PVN296 44 AC-PVN297
+EXPIRE flower:academic:bestseller:month:202611 7776000
+SADD flower:academic:bestseller-events:month:202611 AC-HD-0013 AC-HD-0014 AC-HD-0027 AC-HD-0029 AC-HD-0043 AC-HD-0044 AC-HD-0057 AC-HD-0059 AC-HD-0073 AC-HD-0074 AC-HD-0087 AC-HD-0089 AC-HD-0103 AC-HD-0104 AC-HD-0117 AC-HD-0119 AC-HD-0133 AC-HD-0134 AC-HD-0147 AC-HD-0149 AC-HD-0163 AC-HD-0164 AC-HD-0177 AC-HD-0179 AC-HD-0193 AC-HD-0194 AC-HD-0207 AC-HD-0209
+EXPIRE flower:academic:bestseller-events:month:202611 7776000
+ZADD flower:academic:bestseller:month:202612 3 AC-H03 4 AC-H100 4 AC-H105 3 AC-H106 3 AC-H110 3 AC-H114 3 AC-H116 1 AC-H119 5 AC-H129 2 AC-H142 2 AC-H143 3 AC-H148 2 AC-H155 2 AC-H167 1 AC-H225 2 AC-H229 3 AC-H246 2 AC-H49 1 AC-H53 4 AC-H58 2 AC-H61 1 AC-H67 2 AC-H70 3 AC-H71 4 AC-H78 2 AC-H81 4 AC-H94 2 AC-H98 4 AC-H99 1 AC-PVN199 1 AC-PVN200 3 AC-PVN203 1 AC-PVN205 3 AC-PVN207 2 AC-PVN209 2 AC-PVN212 1 AC-PVN215 1 AC-PVN217 2 AC-PVN227 1 AC-PVN244 2 AC-PVN276 4 AC-PVN280 2 AC-PVN281 2 AC-PVN284 3 AC-PVN289 2 AC-PVN291 4 AC-PVN293 1 AC-PVN295 115 AC-PVN297
+EXPIRE flower:academic:bestseller:month:202612 7776000
+SADD flower:academic:bestseller-events:month:202612 AC-HD-0001 AC-HD-0003 AC-HD-0004 AC-HD-0007 AC-HD-0009 AC-HD-0011 AC-HD-0017 AC-HD-0019 AC-HD-0021 AC-HD-0023 AC-HD-0024 AC-HD-0031 AC-HD-0033 AC-HD-0034 AC-HD-0037 AC-HD-0039 AC-HD-0041 AC-HD-0047 AC-HD-0049 AC-HD-0051 AC-HD-0053 AC-HD-0054 AC-HD-0061 AC-HD-0063 AC-HD-0064 AC-HD-0067 AC-HD-0069 AC-HD-0071 AC-HD-0077 AC-HD-0079 AC-HD-0081 AC-HD-0083 AC-HD-0084 AC-HD-0091 AC-HD-0093 AC-HD-0094 AC-HD-0097 AC-HD-0099 AC-HD-0101 AC-HD-0107 AC-HD-0109 AC-HD-0111 AC-HD-0113 AC-HD-0114 AC-HD-0121 AC-HD-0123 AC-HD-0124 AC-HD-0127 AC-HD-0129 AC-HD-0131 AC-HD-0137 AC-HD-0139 AC-HD-0141 AC-HD-0143 AC-HD-0144 AC-HD-0151 AC-HD-0153 AC-HD-0154 AC-HD-0157 AC-HD-0159 AC-HD-0161 AC-HD-0167 AC-HD-0169 AC-HD-0171 AC-HD-0173 AC-HD-0174 AC-HD-0181 AC-HD-0183 AC-HD-0184 AC-HD-0187 AC-HD-0189 AC-HD-0191 AC-HD-0197 AC-HD-0199 AC-HD-0201 AC-HD-0203 AC-HD-0204
+EXPIRE flower:academic:bestseller-events:month:202612 7776000
+HSET flower:academic:metrics:cache catalog_hit 0 catalog_miss 0

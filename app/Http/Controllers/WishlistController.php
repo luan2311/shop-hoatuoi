@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Models\Product;
 use App\Models\Wishlist;
+use App\Services\NoSql\Outbox;
+use App\Services\NoSql\ReadCache;
 use App\Services\ProductLifecycle;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -45,8 +47,14 @@ class WishlistController extends Controller
                 $status = 'added';
             }
 
+            app(Outbox::class)->wishlist((string) $user->getKey(), $product->code, $status === 'added');
+
             return $status;
         }, attempts: 5);
+        if (config('nosql.strict_srs')) {
+            $cache = app(ReadCache::class);
+            $cache->soft(fn () => $cache->redis()->set('revision:recommend', bin2hex(random_bytes(16))));
+        }
 
         return response()->json([
             'status' => $status,

@@ -24,8 +24,8 @@ final class SafeFlowerImporter
         }
         $configured = config('database.connections.mongodb.database');
         if ($confirmedDatabase === '' || $confirmedDatabase !== $configured
-            || ! preg_match('/^shop_hoatuoi_(?:dung_dev(?:_[a-zA-Z0-9]+)*|test_[a-zA-Z0-9_]+)$/D', $confirmedDatabase)) {
-            throw new InvalidArgumentException('Database phải khớp cấu hình và thuộc shop_hoatuoi_dung_dev hoặc shop_hoatuoi_test_*. Database dùng chung bị từ chối.');
+            || ! preg_match('/^shop_hoatuoi_(?:nosql_demo|dung_dev(?:_[a-zA-Z0-9]+)*|test_[a-zA-Z0-9_]+)$/D', $confirmedDatabase)) {
+            throw new InvalidArgumentException('Database phải khớp cấu hình và là cơ sở dữ liệu demo hoặc kiểm thử được hỗ trợ. Database dùng chung bị từ chối.');
         }
         $uri = config('database.connections.mongodb.dsn', '');
         if (! is_string($uri) || parse_url($uri, PHP_URL_SCHEME) !== 'mongodb'

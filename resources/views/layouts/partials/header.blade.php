@@ -47,7 +47,7 @@
                     <div class="col-12 col-md-12 col-lg-4 header-mid">
                         <div class="list-top-item header_tim_kiem">
                             <form action="/products" method="get" class="header-search-form input-group search-bar position-relative" role="search" data-product-search data-endpoint="/api/products/search">
-                                <input name="q" value="{{ request('q') }}" required="" class="input-group-field auto-search search-auto form-control" placeholder="Tìm sản phẩm..." autocomplete="off" type="text">
+                                <input name="q" value="{{ request('q') }}" required="" class="input-group-field auto-search search-auto form-control" aria-label="Tìm sản phẩm" placeholder="Tìm sản phẩm..." autocomplete="off" type="text">
                                 <input type="hidden" name="type" value="product">
                                 <button type="submit" class="btn icon-fallback-text" aria-label="Tìm kiếm" title="Tìm kiếm">
                                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-search" viewBox="0 0 16 16">

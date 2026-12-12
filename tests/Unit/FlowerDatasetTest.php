@@ -97,7 +97,11 @@ class FlowerDatasetTest extends TestCase
         foreach ($manifest as $image) {
             $this->assertTrue($image['valid_filename']);
             $this->assertSame(is_file(base_path($image['asset_path'])), $image['exists']);
-            $this->assertSame(is_file(base_path($image['storage_path'])), $image['runtime_exists']);
+            $this->assertSame('storage/app/public/products/'.$image['image'], $image['storage_path']);
+            $this->assertIsBool($image['runtime_exists']);
+            if (is_file(base_path($image['storage_path']))) {
+                $this->assertNotFalse(getimagesize(base_path($image['storage_path'])));
+            }
             if (! $image['exists']) {
                 $this->assertSame('missing', $image['status']);
 

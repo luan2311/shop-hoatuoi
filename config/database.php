@@ -151,7 +151,7 @@ return [
 
     'redis' => [
 
-        'client' => env('REDIS_CLIENT', 'phpredis'),
+        'client' => env('REDIS_CLIENT', 'predis'),
 
         'options' => [
             'cluster' => env('REDIS_CLUSTER', 'redis'),
@@ -170,6 +170,18 @@ return [
             'backoff_algorithm' => env('REDIS_BACKOFF_ALGORITHM', 'decorrelated_jitter'),
             'backoff_base' => env('REDIS_BACKOFF_BASE', 100),
             'backoff_cap' => env('REDIS_BACKOFF_CAP', 1000),
+        ],
+
+        'flower' => [
+            'host' => env('NOSQL_REDIS_HOST', '127.0.0.1'),
+            'port' => (int) env('NOSQL_REDIS_PORT', 6389),
+            'password' => env('NOSQL_REDIS_PASSWORD'),
+            'database' => 0,
+            'prefix' => env('NOSQL_REDIS_PREFIX', 'flower:'),
+            'timeout' => 0.3,
+            'read_timeout' => 0.4,
+            'read_write_timeout' => 0.4,
+            'max_retries' => 0,
         ],
 
         'cache' => [

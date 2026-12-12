@@ -2,6 +2,9 @@
 
 namespace App\Http\Requests\Auth;
 
+use App\Models\User;
+use App\Services\NoSql\AuditTrail;
+use App\Services\NoSql\SecureState;
 use Illuminate\Auth\Events\Lockout;
 use Illuminate\Contracts\Validation\ValidationRule;
 use Illuminate\Foundation\Http\FormRequest;
@@ -42,8 +45,8 @@ class LoginRequest extends FormRequest
     public function rules(): array
     {
         return [
-            'email' => ['required', 'string'],
-            'password' => ['required', 'string'],
+            'email' => ['required', 'string', 'max:255'],
+            'password' => ['required', 'string', 'max:4096'],
         ];
     }
 
@@ -55,7 +58,12 @@ class LoginRequest extends FormRequest
      */
     public function authenticate(): void
     {
-        $this->ensureIsNotRateLimited();
+        $state = app(SecureState::class);
+        $strict = config('nosql.strict_srs');
+        $key = $state->limit('login', $this->throttleKey(), 5, 60);
+        if (! $strict) {
+            $this->ensureIsNotRateLimited();
+        }
 
         $loginInput = (string) $this->input('email');
         $password = (string) $this->input('password');
@@ -65,15 +73,23 @@ class LoginRequest extends FormRequest
             ? ['email' => $loginInput, 'password' => $password]
             : ['username' => $loginInput, 'password' => $password];
 
-        $authenticated = Auth::attempt($credentials, $this->boolean('remember'));
+        $remember = ! $strict && $this->boolean('remember');
+        $authenticated = Auth::attempt($credentials, $remember);
 
         // If attempt by username failed, try attempt by email as fallback
         if (! $authenticated && ! $isEmail) {
-            $authenticated = Auth::attempt(['email' => $loginInput, 'password' => $password], $this->boolean('remember'));
+            $authenticated = Auth::attempt(['email' => $loginInput, 'password' => $password], $remember);
         }
 
         if (! $authenticated) {
-            RateLimiter::hit($this->throttleKey());
+            if ($strict) {
+                $account = User::where($isEmail ? 'email' : 'username', $loginInput)->first();
+                app(AuditTrail::class)->record('LOGIN_FAILED', $account, outcome: 'FAILED',
+                    anonymousActor: 'anonymous:'.hash('sha256', $loginInput));
+            }
+            if (! $strict) {
+                RateLimiter::hit($this->throttleKey());
+            }
 
             throw ValidationException::withMessages([
                 'email' => trans('auth.failed'),
@@ -86,14 +102,22 @@ class LoginRequest extends FormRequest
             $this->session()->invalidate();
             $this->session()->regenerateToken();
 
-            RateLimiter::hit($this->throttleKey());
+            app(AuditTrail::class)->record('LOGIN_FAILED', $user, outcome: 'FAILED');
+            if (! $strict) {
+                RateLimiter::hit($this->throttleKey());
+            }
 
             throw ValidationException::withMessages([
                 'email' => 'Tài khoản của bạn đã bị vô hiệu hóa. Vui lòng liên hệ quản trị viên để biết thêm chi tiết.',
             ]);
         }
 
-        RateLimiter::clear($this->throttleKey());
+        if ($strict) {
+            $state->execute(fn () => $state->redis()->del($key));
+        } else {
+            RateLimiter::clear($this->throttleKey());
+        }
+        app(AuditTrail::class)->record('LOGIN', $user);
     }
 
     /**

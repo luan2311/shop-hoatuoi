@@ -1,0 +1,5 @@
+CREATE CONSTRAINT user_id IF NOT EXISTS FOR (n:User) REQUIRE n.id IS UNIQUE;
+CREATE CONSTRAINT product_code IF NOT EXISTS FOR (n:Product) REQUIRE n.code IS UNIQUE;
+CREATE CONSTRAINT category_code IF NOT EXISTS FOR (n:Category) REQUIRE n.code IS UNIQUE;
+CREATE CONSTRAINT purchase_order_code IF NOT EXISTS FOR (n:PurchaseOrder) REQUIRE n.code IS UNIQUE;
+CREATE CONSTRAINT wishlist_projection_key IF NOT EXISTS FOR (n:WishlistProjection) REQUIRE n.key IS UNIQUE;
